@@ -1,0 +1,22 @@
+module
+
+public import FiniteTopologyDeepEightFirstInsertionAudit
+public import FiniteTopologyDeepEightUpperEndpoint12Index042Data
+
+@[expose] public section
+
+namespace FiniteTopology.DeepEightCatalogue.UpperEndpoint12Index042Part005
+
+open DeepEightSeedForms
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 0
+
+
+def entries : List DownUpDescriptor := [⟨2048,1920⟩, ⟨2048,1928⟩, ⟨2048,1936⟩, ⟨2048,1944⟩, ⟨2048,1952⟩, ⟨2048,1960⟩, ⟨2048,1968⟩, ⟨2048,1976⟩, ⟨2048,1984⟩, ⟨2048,1992⟩, ⟨2048,2000⟩, ⟨2048,2008⟩, ⟨2048,2016⟩, ⟨2048,2024⟩, ⟨2048,2032⟩, ⟨2048,2040⟩, ⟨0,4088⟩]
+
+theorem checked : entries.all UpperEndpoint12Index042Data.check = true := by decide +kernel
+
+#print axioms checked
+
+end FiniteTopology.DeepEightCatalogue.UpperEndpoint12Index042Part005

@@ -1,0 +1,22 @@
+module
+
+public import FiniteTopologyR865FourRoofOriginalMarkedCoreDenial225MaskPermissionsOriginalData
+public import FiniteTopologyR865FourRoofOriginalMarkedCoreDenial225MaskPermissionsClauses
+
+@[expose] public section
+
+namespace FiniteTopology.ThirteenElevenActualRoof4MaximalOrdinaryThreeSourceCoreDenial225
+
+open Topology HomologyRowCertificate R865FirstLossMixedThreeRoofPilot.PureTree
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 90000
+
+
+theorem originalTreeClauseBinding :
+    certificate.witnesses.map BaseCocycleCoordinateWitness.anchors = originalTreeClauses := by
+  decide +kernel
+
+#print axioms originalTreeClauseBinding
+
+end FiniteTopology.ThirteenElevenActualRoof4MaximalOrdinaryThreeSourceCoreDenial225

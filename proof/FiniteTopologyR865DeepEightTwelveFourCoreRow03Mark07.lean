@@ -1,0 +1,31 @@
+module
+
+public import FiniteTopologyR865DeepEightTwelveFourCoreCheck
+public meta import Mathlib.Tactic.FinCases
+
+@[expose] public section
+
+namespace FiniteTopology.MarkedOrder.R865EndpointSpectrum.OrdinaryEight
+
+open Topology ThirteenNoBeatLayout.OneBeatCore WeakDeletionAddFiveTargetFloor WeakTwoBlockDrop
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+def descriptors03At07 : List DownUpDescriptor := descriptorsAt [4088, 4088, 4080, 3840, 0, 0, 0, 0, 0, 0, 0, 0] (7 : Fin 12)
+
+private theorem slice00 :
+    ((descriptors03At07.drop (12 * 0)).take 12).all (anchoredFloorFiveCheck [4088, 4088, 4080, 3840, 0, 0, 0, 0, 0, 0, 0, 0] 7) = true := by
+  decide +kernel
+
+theorem fixed_floor_03_07 :
+    descriptors03At07.all (anchoredFloorFiveCheck [4088, 4088, 4080, 3840, 0, 0, 0, 0, 0, 0, 0, 0] 7) = true := by
+  apply all_of_fixed_anchor_slices descriptors03At07 (anchoredFloorFiveCheck [4088, 4088, 4080, 3840, 0, 0, 0, 0, 0, 0, 0, 0] 7)
+    12 1 (by decide +kernel)
+  intro i
+  fin_cases i
+  · exact slice00
+
+#print axioms fixed_floor_03_07
+
+end FiniteTopology.MarkedOrder.R865EndpointSpectrum.OrdinaryEight

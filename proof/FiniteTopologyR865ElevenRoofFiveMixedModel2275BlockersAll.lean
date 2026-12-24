@@ -1,0 +1,38 @@
+module
+
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers000
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers001
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers002
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers003
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers004
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers005
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers006
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers007
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers008
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers009
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers010
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers011
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers012
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers013
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers014
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers015
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers016
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers017
+public import FiniteTopologyR865ElevenRoofFiveMixedModel2275Blockers018
+
+@[expose] public section
+
+namespace FiniteTopology.R865ElevenRoofFiveOriginalMixed.Model2275
+
+open Topology HomologyRowCertificate
+
+set_option maxRecDepth 55000
+set_option maxHeartbeats 0
+
+theorem all_fixed_blockers :
+    fixedBlockers.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  simp only [fixedBlockers, List.all_append, Bool.true_and, checked_000, checked_001, checked_002, checked_003, checked_004, checked_005, checked_006, checked_007, checked_008, checked_009, checked_010, checked_011, checked_012, checked_013, checked_014, checked_015, checked_016, checked_017, checked_018]
+
+#print axioms all_fixed_blockers
+
+end FiniteTopology.R865ElevenRoofFiveOriginalMixed.Model2275

@@ -1,0 +1,25 @@
+module
+
+public import FiniteTopologyOrder13LowerDomainCell10324Bundle10
+public import FiniteTopologyOrder13LowRanksHeavyCell0324Packed08LowerBundle10StaticCompactExactTargets
+public import FiniteTopologyOrder13LowRanksHeavyCell0324Packed08LowerBundle10StaticCompactCheckedBanks
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0324LowerBundle10StaticCompact
+
+theorem whole_geometry : OrientedWeakIncidenceCell 13 6 4 3 Order13.certificates middle := by
+  apply orientedWeakIncidenceCell_of_lowerRouteChecks order13Cell10324LowerBundle10Domain order13Cell10324LowerBundle10Checked
+  rw [exactTargets]
+  exact weakLowerOrbitBank_from_staticOrWeightedChecks checkedUppers (weakIncidenceBank_from_checked checkedWitnesses)
+
+#print axioms whole_geometry
+
+end Order13LowRanksHeavyCell0324LowerBundle10StaticCompact
+
+end FiniteTopology

@@ -1,0 +1,25 @@
+module
+
+public import FiniteTopologyDeepEightFirstInsertionAudit
+public import FiniteTopologyDeepEightPrincipalInsertionAudit
+public import FiniteTopologyDeepEightLastInsertionSlices
+
+@[expose] public section
+
+namespace FiniteTopology.DeepEightCatalogue.Middle6Principal026Data
+
+open DeepEightSeedForms
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 0
+
+
+def group : PrincipalInsertionGroup :=
+  ⟨⟨⟨[1020, 1020, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1276], [⟨true, 10, 12⟩, ⟨false, 12, 2⟩, ⟨false, 12, 3⟩, ⟨false, 12, 4⟩, ⟨false, 12, 5⟩, ⟨false, 12, 6⟩, ⟨false, 12, 7⟩, ⟨true, 11, 12⟩], []⟩,
+    [], [(10, 2)], []⟩,
+    none, none⟩
+
+def check : DownUpDescriptor → Bool :=
+  group.source.checkCandidate (group.source.old.filter (fun w => w.holds group.source.original.base 11))
+
+end FiniteTopology.DeepEightCatalogue.Middle6Principal026Data

@@ -1,0 +1,71 @@
+module
+
+public import FiniteTopologySharpRise435InitialPartition
+public import FiniteTopologySharpRise435GeometryBlock071
+public import FiniteTopologySharpRise435GeometryBlock072
+public import FiniteTopologySharpRise435GeometryBlock073
+public import FiniteTopologySharpRise435GeometryBlock074
+public import FiniteTopologySharpRise435GeometryBlock075
+public import FiniteTopologySharpRise435GeometryBlock076
+public import FiniteTopologySharpRise435GeometryBlock077
+public import FiniteTopologySharpRise435GeometryBlock078
+public import FiniteTopologySharpRise435GeometryBlock079
+public import FiniteTopologySharpRise435GeometryBlock080
+public import FiniteTopologySharpRise435GeometryBlock081
+public import FiniteTopologySharpRise435GeometryBlock082
+public import FiniteTopologySharpRise435GeometryBlock083
+public import FiniteTopologySharpRise435GeometryBlock084
+public import FiniteTopologySharpRise435GeometryBlock085
+public import FiniteTopologySharpRise435GeometryBlock086
+public import FiniteTopologySharpRise435GeometryBlock087
+public import FiniteTopologySharpRise435GeometryBlock088
+public import FiniteTopologySharpRise435GeometryBlock089
+public import FiniteTopologySharpRise435GeometryBlock090
+public import FiniteTopologySharpRise435GeometryBlock091
+public import FiniteTopologySharpRise435GeometryBlock092
+public import FiniteTopologySharpRise435GeometryBlock093
+public import FiniteTopologySharpRise435GeometryBlock094
+public import FiniteTopologySharpRise435GeometryBlock095
+public import FiniteTopologySharpRise435GeometryBlock096
+public import FiniteTopologySharpRise435GeometryBlock097
+public import FiniteTopologySharpRise435GeometryBlock098
+public import FiniteTopologySharpRise435GeometryBlock099
+public import FiniteTopologySharpRise435GeometryBlock100
+public import FiniteTopologySharpRise435GeometryBlock101
+public import FiniteTopologySharpRise435GeometryBlock102
+public import FiniteTopologySharpRise435GeometryBlock103
+public import FiniteTopologySharpRise435GeometryBlock104
+public import FiniteTopologySharpRise435GeometryBlock105
+public import FiniteTopologySharpRise435GeometryBlock106
+public import FiniteTopologySharpRise435GeometryBlock107
+public import FiniteTopologySharpRise435GeometryBlock108
+public import FiniteTopologySharpRise435GeometryBlock109
+public import FiniteTopologySharpRise435GeometryBlock110
+public import FiniteTopologySharpRise435GeometryBlock111
+public import FiniteTopologySharpRise435GeometryBlock112
+public import FiniteTopologySharpRise435GeometryBlock113
+public import FiniteTopologySharpRise435GeometryBlock114
+
+@[expose] public section
+
+namespace FiniteTopology.SortedLayerCatalogue.Shape435
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace FirstMiddle12
+
+def initials : List Rows := [
+  Block071.initial, Block072.initial, Block073.initial, Block074.initial, Block075.initial, Block076.initial, Block077.initial, Block078.initial,
+  Block079.initial, Block080.initial, Block081.initial, Block082.initial, Block083.initial, Block084.initial, Block085.initial, Block086.initial,
+  Block087.initial, Block088.initial, Block089.initial, Block090.initial, Block091.initial, Block092.initial, Block093.initial, Block094.initial,
+  Block095.initial, Block096.initial, Block097.initial, Block098.initial, Block099.initial, Block100.initial, Block101.initial, Block102.initial,
+  Block103.initial, Block104.initial, Block105.initial, Block106.initial, Block107.initial, Block108.initial, Block109.initial, Block110.initial,
+  Block111.initial, Block112.initial, Block113.initial, Block114.initial
+]
+
+theorem initials_exact : initial435WithFirstMiddleMask 12 = initials := by decide +kernel
+
+end FirstMiddle12
+
+end FiniteTopology.SortedLayerCatalogue.Shape435

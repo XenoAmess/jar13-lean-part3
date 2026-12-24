@@ -1,0 +1,27 @@
+module
+
+public import FiniteTopologyOrder13LowerDomainCell10047CachedInputs
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredTargetMap000
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredTargetMap001
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredTargetMap002
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredTargetMap003
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredTargetMap004
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0047CachedLowerUnfiltered
+
+theorem exactTargets : order13Cell10047LowerCachedTargets = (upperBank.map WeightedOrbitCertificate.bottoms).toArray := by
+  simp only [upperBank, List.map_append, upperGroup000_bottoms, upperGroup001_bottoms, upperGroup002_bottoms, upperGroup003_bottoms, upperGroup004_bottoms]
+  rfl
+
+#print axioms exactTargets
+
+end Order13LowRanksHeavyCell0047CachedLowerUnfiltered
+
+end FiniteTopology

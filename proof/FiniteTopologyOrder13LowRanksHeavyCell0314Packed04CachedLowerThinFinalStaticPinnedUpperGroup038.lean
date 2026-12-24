@@ -1,0 +1,23 @@
+module
+
+public import FiniteTopologyOrder13LowRanksHeavyCell0314Packed04CachedLowerThinFinalStaticPinnedUpper114
+public import FiniteTopologyOrder13LowRanksHeavyCell0314Packed04CachedLowerThinFinalStaticPinnedUpper115
+public import FiniteTopologyOrder13LowRanksHeavyCell0314Packed04CachedLowerThinFinalStaticPinnedUpper116
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0314CachedLowerThinFinalStaticPinned
+
+theorem upperGroup038_checked : upperGroup038.all (checkStaticOrPinnedLowerIncidence 13 4 3 middle options euler rows) = true := by
+  simp only [upperGroup038, List.all_append, upperPart456_checked, upperPart457_checked, upperPart458_checked, upperPart459_checked, upperPart460_checked, upperPart461_checked, upperPart462_checked, upperPart463_checked, upperPart464_checked, upperPart465_checked, upperPart466_checked, upperPart467_checked, Bool.true_and]
+
+#print axioms upperGroup038_checked
+
+end Order13LowRanksHeavyCell0314CachedLowerThinFinalStaticPinned
+
+end FiniteTopology

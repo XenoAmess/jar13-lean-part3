@@ -1,0 +1,23 @@
+module
+
+public import FiniteTopologyOrder13LowRanksHeavyCell0116Packed04CachedLowerThinFinalPinnedUpper102
+public import FiniteTopologyOrder13LowRanksHeavyCell0116Packed04CachedLowerThinFinalPinnedUpper103
+public import FiniteTopologyOrder13LowRanksHeavyCell0116Packed04CachedLowerThinFinalPinnedUpper104
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0116CachedLowerThinFinalPinned
+
+theorem upperGroup034_checked : upperGroup034.all (checkWeightedOrbitCertificate 13 5 3 middle options euler rows) = true := by
+  simp only [upperGroup034, List.all_append, upperPart408_checked, upperPart409_checked, upperPart410_checked, upperPart411_checked, upperPart412_checked, upperPart413_checked, upperPart414_checked, upperPart415_checked, upperPart416_checked, upperPart417_checked, upperPart418_checked, upperPart419_checked, Bool.true_and]
+
+#print axioms upperGroup034_checked
+
+end Order13LowRanksHeavyCell0116CachedLowerThinFinalPinned
+
+end FiniteTopology

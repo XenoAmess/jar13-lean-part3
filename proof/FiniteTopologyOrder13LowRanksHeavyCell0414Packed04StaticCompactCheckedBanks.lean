@@ -1,0 +1,37 @@
+module
+
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup000
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup001
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup002
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup003
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup004
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup005
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup006
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup007
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup008
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup009
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup010
+public import FiniteTopologyOrder13LowRanksHeavyCell0414Packed04StaticCompactUpperGroup011
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0414StaticCompact
+
+theorem checkedWitnesses : witnessBank.all
+    (fun item => checkWeakIncidenceCertificate 13 Order13.certificates item.1 item.2) = true := by
+  rfl
+
+theorem checkedUppers : upperBank.all (checkStaticOrWeightedLowerIncidence 13 4 3 middle rows) = true := by
+  simp only [upperBank, List.all_append, upperGroup000_checked, upperGroup001_checked, upperGroup002_checked, upperGroup003_checked, upperGroup004_checked, upperGroup005_checked, upperGroup006_checked, upperGroup007_checked, upperGroup008_checked, upperGroup009_checked, upperGroup010_checked, upperGroup011_checked, Bool.true_and]
+
+#print axioms checkedWitnesses
+#print axioms checkedUppers
+
+end Order13LowRanksHeavyCell0414StaticCompact
+
+end FiniteTopology

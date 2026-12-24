@@ -1,0 +1,22 @@
+module
+
+public import FiniteTopologyOrder13LowerDomainCell10127Cached
+public import FiniteTopologyOrder13LowRanksCell0127UpperBlockCoverExact
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0127.UpperBlockCover
+
+theorem whole_geometry : OrientedWeakIncidenceCell 13 5 4 4 Order13.certificates Order13LowRanksCell0127.blockMiddle :=
+  orientedWeakIncidenceCell_of_localOrbitBank order13Cell10127LowerCachedDomain order13Cell10127LowerCachedChecked lowerTargetsExact lowerRoster_covered
+
+#print axioms whole_geometry
+
+end Order13LowRanksCell0127.UpperBlockCover
+
+end FiniteTopology

@@ -1,0 +1,31 @@
+module
+
+public import FiniteTopologyTwelveSevenThreeArchivedRoutePinAssembly
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin00
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin01
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin02
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin03
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pins0405
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin06
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin07
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin08
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin09
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice16Parent14Pin10
+
+@[expose] public section
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+
+namespace FiniteTopology.MarkedOrder.TwelveSevenThreeParentRegrowth
+
+theorem slice16Parent14_coverage :
+    checkRegrowthRoster [slice16Parent14] Slice16Routes = true := by
+  apply checkRegrowthRoster_singleton_of_pins
+  · decide +kernel
+  · change ([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] : List (Fin 11)).all (checkRegrowthPin slice16Parent14 Slice16Routes) = true
+    simp only [List.all_cons, List.all_nil, checkRegrowthPin, slice16Parent14_pin00_coverage, slice16Parent14_pin01_coverage, slice16Parent14_pin02_coverage, slice16Parent14_pin03_coverage, slice16Parent14_pin04_coverage, slice16Parent14_pin05_coverage, slice16Parent14_pin06_coverage, slice16Parent14_pin07_coverage, slice16Parent14_pin08_coverage, slice16Parent14_pin09_coverage, slice16Parent14_pin10_coverage, Bool.true_and]
+
+#print axioms slice16Parent14_coverage
+
+end FiniteTopology.MarkedOrder.TwelveSevenThreeParentRegrowth

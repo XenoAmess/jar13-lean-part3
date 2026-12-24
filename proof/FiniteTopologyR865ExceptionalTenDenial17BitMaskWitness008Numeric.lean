@@ -1,0 +1,46 @@
+module
+
+public import FiniteTopologyR865ExceptionalTenDenial17BitMaskCoordinateTables
+public import FiniteTopologyR865CoordinateWitnessNoConstantsMask
+
+@[expose] public section
+
+namespace FiniteTopology.ThirteenExceptionalTenCoreMarkedSourceDenial17.BitMaskWitness008
+
+open Topology CategoricalFence HomologyRowCertificate R865PackedRowLabelOrder
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 90000
+
+
+open BitMaskTables
+
+def entry : PackedCoordinateWitness 133 32 := ⟨[4, 14, 24, 30], [1, 2, 8, 9, 10, 16, 18, 19, 21, 22, 29, 31, 32, 34, 36, 55, 56, 58, 59, 61, 62, 67, 68, 70, 71, 79, 80, 91, 92, 103, 104, 105, 107, 109, 111, 112, 115, 116, 118, 119, 124, 125, 130, 131], #[0, 2, 252201579132747788, 0, 0, 0, 0, 0, 256, 4194816, 8266158957861099539456, 0, 0, 0, 0, 0, 65536, 0, 4456448, 682892829947215162825028530029177864192, 0, 6291456, 4194304, 0, 0, 0, 0, 0, 0, 536870912, 0, 2722264127708932083948899080398746681344, 9297159013368657346560, 0, 8264141345245217423360, 0, 8264141345228037554176, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 252201579132747788, 252201579132747788, 0, 8266158957861099539456, 8266158957861099539456, 0, 682892829947215162825028530029177864192, 682892829947215162825028530029177864192, 0, 0, 0, 0, 9297159013368657346560, 9297159013368657346560, 0, 8264141345228037554176, 8264141345228037554176, 0, 0, 0, 0, 0, 0, 0, 4147199165784704813798801792905775165442, 2764799443856469875865867861937541357570, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4083396191563398125923348620597583151104, 2722264127708932083948899080398746681344, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21267658073768895958484390769397338112, 2764799443856469875865867861935393873920, 768254311996007111596704595625711271936, 0, 853034175667309394389987337460923760640, 0, 682892829947215162808887628964680433664, 0, 4083396191563398125923348620594898796544, 2722264127708932083948899080396599197696, 0, 0, 768254311996007111596704595625711271936, 768254311996007111596704595625711271936, 0, 682892829947215162808887628964680433664, 682892829947215162808887628964680433664, 0, 0, 0, 0, 4147199165784704813798801792903090810880, 2764799443856469875865867861935393873920, 0, 0, 0, 0, 4083396191563398125923348620594898796544, 2722264127708932083948899080396599197696, 0]⟩
+
+theorem originalAddress : certificate.witnesses[8]? = some (.coordinate entry) := rfl
+
+def pointInBox (x v : Fin 133) : Bool :=
+  ((entry.masks[x.val]?).getD 0).testBit v.val
+
+theorem anchorsChecked :
+    entry.support.all (fun x => entry.anchors.any (fun a => decide (labelLE subdivision x (anchor a)))) = true := by
+  decide +kernel
+
+theorem initialChecked : entry.support.all (fun x => pointInBox x x) = true := by
+  decide +kernel
+
+theorem constantsChecked : commonCoordinateImages entry.masks entry.support = 0 := by
+  decide +kernel
+
+theorem permissionsChecked :
+    entry.support.all (fun x => (List.finRange 133).all (entry.permissionMaskCheck subdivision lower upper x)) =
+      true := by
+  decide +kernel
+
+#print axioms originalAddress
+#print axioms anchorsChecked
+#print axioms initialChecked
+#print axioms constantsChecked
+#print axioms permissionsChecked
+
+end FiniteTopology.ThirteenExceptionalTenCoreMarkedSourceDenial17.BitMaskWitness008

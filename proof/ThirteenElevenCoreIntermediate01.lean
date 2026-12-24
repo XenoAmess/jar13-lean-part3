@@ -1,0 +1,50 @@
+module
+
+public import ThirteenElevenCoreIntermediate01Part00
+public import ThirteenElevenCoreIntermediate01Part01
+public import ThirteenElevenCoreIntermediate01Part02
+public import ThirteenElevenCoreIntermediate01Part03
+public import ThirteenElevenCoreIntermediate01Part04
+public import ThirteenElevenCoreIntermediate01Part05
+public import ThirteenElevenCoreIntermediate01Part06
+public import ThirteenElevenCoreIntermediate01Part07
+public import ThirteenElevenCoreIntermediate01Part08
+public import ThirteenElevenCoreShallowSeeds
+public meta import Mathlib.Tactic.FinCases
+
+@[expose] public section
+
+namespace ThirteenElevenCore.Intermediate.S01
+
+open FiniteTopology ThirteenNoBeatLayout.OneBeatCore
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 32000
+
+def origin : Rows := [2040, 2040, 56, 0, 0, 0, 0, 0, 0, 0, 0]
+def buckets : List (List IndexedCoreLink) := [Part00.entries, Part01.entries, Part02.entries, Part03.entries, Part04.entries, Part05.entries, Part06.entries, Part07.entries, Part08.entries]
+def linkBank : Array IndexedCoreLink := buckets.flatten.toArray
+def coversInBlock (start count : Nat) : Bool :=
+  ((((beatInsertionDescriptors 11 origin).drop start).take count).map (appendDownUp 11 origin)).all (hasCoreLink linkBank)
+
+theorem sound {item : IndexedCoreLink} (listed : item ∈ linkBank) : item.link.checked = true := by
+  have atList : item ∈ buckets.flatten := by simpa [linkBank] using listed
+  obtain ⟨piece,inside,hit⟩ := List.mem_flatten.mp atList
+  simp only [buckets,List.mem_cons,List.not_mem_nil,or_false] at inside
+  rcases inside with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact List.all_eq_true.mp Part00.verified item hit
+  · exact List.all_eq_true.mp Part01.verified item hit
+  · exact List.all_eq_true.mp Part02.verified item hit
+  · exact List.all_eq_true.mp Part03.verified item hit
+  · exact List.all_eq_true.mp Part04.verified item hit
+  · exact List.all_eq_true.mp Part05.verified item hit
+  · exact List.all_eq_true.mp Part06.verified item hit
+  · exact List.all_eq_true.mp Part07.verified item hit
+  · exact List.all_eq_true.mp Part08.verified item hit
+
+def coveredByLookup : Prop := ∀ d ∈ beatInsertionDescriptors 11 origin,
+  hasCoreLink linkBank (appendDownUp 11 origin d) = true
+
+#print axioms sound
+
+end ThirteenElevenCore.Intermediate.S01

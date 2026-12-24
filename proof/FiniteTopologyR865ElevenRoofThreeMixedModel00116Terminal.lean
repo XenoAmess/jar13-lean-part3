@@ -1,0 +1,183 @@
+module
+
+public import FiniteTopologyR865ElevenRoofThreeMixedModel00116Blockers009To012
+
+@[expose] public section
+
+namespace FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_012 : witnesses012.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses012.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_013 : witnesses013.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses013.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_014 : witnesses014.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses014.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_012
+#print axioms checked_013
+#print axioms checked_014
+
+end FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+namespace FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_015 : witnesses015.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses015.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_016 : witnesses016.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses016.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_017 : witnesses017.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses017.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_015
+#print axioms checked_016
+#print axioms checked_017
+
+end FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+namespace FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_018 : witnesses018.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses018.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_019 : witnesses019.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses019.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_020 : witnesses020.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses020.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_018
+#print axioms checked_019
+#print axioms checked_020
+
+end FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+namespace FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_021 : witnesses021.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses021.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_022 : witnesses022.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses022.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_021
+#print axioms checked_022
+
+end FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+namespace FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem all_fixed_blockers :
+    fixedBlockers.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  simp only [fixedBlockers, List.all_append, Bool.true_and, checked_000, checked_001, checked_002, checked_003, checked_004, checked_005, checked_006, checked_007, checked_008, checked_009, checked_010, checked_011, checked_012, checked_013, checked_014, checked_015, checked_016, checked_017, checked_018, checked_019, checked_020, checked_021, checked_022]
+
+#print axioms all_fixed_blockers
+
+end FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+namespace FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116
+
+open Topology HomologyRowCertificate
+open R865FirstLossMixedThreeRoofPilot.PureTree
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem support_exact :
+    cert.blockers.map FirstCoverCocycleBlocker.support = fixedMasks := by
+  decide +kernel
+
+theorem denies_at_original_order (actual : StrictOrder 11 rows) :
+    ¬ HasFirstMixedCocycleColouring (CategoryOrder actual) := by
+  have identified : actual = originalOrder := Subsingleton.elim _ _
+  subst actual
+  apply R865FirstLossMixedThreeRoofPilot.original_denial_of_monochromatic_clause originalOrder cert
+    (by decide +kernel)
+  · simpa only [cert, List.toList_toArray] using all_fixed_blockers
+  · have same : maskClauses cert.facets.length fixedMasks =
+          cert.blockers.map (PackedFirstMixedCocycleCertificate.supportedFacets cert.facets.length) := by
+      rw [← support_exact]
+      simp only [maskClauses, Array.map_map, Function.comp_def]; rfl
+    exact same ▸ MaskForcesClause.empty_colour_forces forces_000000
+
+#print axioms support_exact
+#print axioms denies_at_original_order
+
+end FiniteTopology.R865OriginalElevenRoofThree.Mixed.Model00116

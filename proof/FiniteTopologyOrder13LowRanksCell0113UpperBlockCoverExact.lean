@@ -1,0 +1,42 @@
+module
+
+public import FiniteTopologyOrder13LowerDomainCell10113CachedSecondInputs
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup000
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup001
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup002
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup003
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup004
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup005
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup006
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup007
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup008
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup009
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup010
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup011
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup012
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup013
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlockCoverGroup014
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0113.UpperBlockCover
+
+def lowerRoster : List Rows := group000 ++ group001 ++ group002 ++ group003 ++ group004 ++ group005 ++ group006 ++ group007 ++ group008 ++ group009 ++ group010 ++ group011 ++ group012 ++ group013 ++ group014
+
+theorem lowerRoster_covered : CoveredWeakLocalOrbitBank 13 5 3 Order13.certificates Order13LowRanksCell0113.blockMiddle lowerRoster := by
+  simpa only [lowerRoster, List.append_assoc] using CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (group000_covered) group001_covered) group002_covered) group003_covered) group004_covered) group005_covered) group006_covered) group007_covered) group008_covered) group009_covered) group010_covered) group011_covered) group012_covered) group013_covered) group014_covered
+
+theorem lowerTargetsExact : order13Cell10113LowerCachedSecondTargets = lowerRoster.toArray := by
+  rfl
+
+#print axioms lowerRoster_covered
+#print axioms lowerTargetsExact
+
+end Order13LowRanksCell0113.UpperBlockCover
+
+end FiniteTopology

@@ -1,0 +1,3574 @@
+module
+
+public import FiniteTopologyLSWeakDeletionSortedLayerSupportedUpperFibre
+public import FiniteTopologyLSWeakDeletionHighTargetLowDimensionalPairGraph
+public import FiniteTopologyLSWeakDeletionSortedLayerUpperMaskList
+public import FiniteTopologyLSWeakDeletionSortedLayerPrunedMixedSupport
+public import FiniteTopologyLSWeakDeletionHighTargetLowDim534IndexedBank
+public import FiniteTopologyLSWeakDeletionCheckedRankPrefixGate
+public import Batteries.Tactic.OpenPrivate
+import all FiniteTopologyLSWeakDeletionHighTargetLowDim534PilotScreenedFirstPair
+
+@[expose] public section
+namespace FiniteTopology.HighTarget
+
+open SortedLayerCatalogue ObstructionStructure
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 32768
+
+open private scanFilteredLast_mono from FiniteTopologyLSWeakDeletionHighTargetLowDim534PilotScreenedFirstPair
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower : Rows := [0, 0, 0, 0, 0, 15, 15, 63]
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options : List Nat := [3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255]
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache : Array Bool := #[false, true, true, false, true, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, false, true, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, true, true, false, true, false, false, false, true, false, false, false, false, false, false, false, false, true, true, false, true, false, false, false, true, false, false, false, false, false, false, false, false, true, true, false, true, false, false, false, true, false, false, false, false, false, false, false, false, true, true, false, true, false, false, false, true, false, false, false, false, false, false, false]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options_eq : upperChoices FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower = FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options := by
+  decide +kernel
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache_eq : commonCache FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower = FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache := by
+  decide +kernel
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Following (options : List Nat) (chosen : Nat) : List Nat :=
+  options.filter fun later => decide (chosen ≤ later) && compatible FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache chosen later
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After (prior : Rows) : List Nat :=
+  prior.foldl FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Following FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check (upper : Rows) : Bool :=
+  !(twiceCovered 8 (upper.foldl addCoverage (0,0))) ||
+    let above := transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ upper)
+    !(noPrincipalUpperList 12 above) || lowDimensionalPairPartitionCheck 2 12 above
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache_eq
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options_eq
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare : Rows → RelabelLower
+  | [19, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 2, 3, 4, 5, 6, 7]]⟩
+  | [21, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 2, 1, 3, 4, 5, 6, 7]]⟩
+  | [22, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[2, 0, 1, 3, 4, 5, 6, 7]]⟩
+  | [23, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 2, 3, 4, 5, 6, 7]]⟩
+  | [25, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 2, 3, 1, 4, 5, 6, 7]]⟩
+  | [26, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[2, 0, 3, 1, 4, 5, 6, 7]]⟩
+  | [27, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 3, 2, 4, 5, 6, 7]]⟩
+  | [28, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[2, 3, 0, 1, 4, 5, 6, 7]]⟩
+  | [29, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 3, 1, 2, 4, 5, 6, 7]]⟩
+  | [30, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[3, 0, 1, 2, 4, 5, 6, 7]]⟩
+  | [31, 111, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 2, 3, 4, 5, 6, 7]]⟩
+  | [63, 255, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 2, 3, 4, 5, 6, 7]]⟩
+  | [111, 127, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 2, 3, 4, 5, 6, 7]]⟩
+  | [127, 255, 255, 255] => ⟨8, [0, 0, 0, 0, 0, 15, 15, 63], [[0, 1, 2, 3, 4, 5, 6, 7]]⟩
+  | _ => ⟨8, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower, [List.range 8]⟩
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63ArchiveKeys : List Rows := [[19, 111, 255, 255], [21, 111, 255, 255], [22, 111, 255, 255], [23, 111, 255, 255], [25, 111, 255, 255], [26, 111, 255, 255], [27, 111, 255, 255], [28, 111, 255, 255], [29, 111, 255, 255], [30, 111, 255, 255], [31, 111, 255, 255], [63, 255, 255, 255], [111, 127, 255, 255], [127, 255, 255, 255]]
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Archived (upper : Rows) : Bool :=
+  FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63ArchiveKeys.any (fun row => upper == row)
+
+def FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck (upper : Rows) : Bool :=
+  FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Archived upper || FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check upper
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route0 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [19, 111, 255, 255])
+      [19, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [19, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [19, 111, 255, 255]) [19, 111, 255, 255] =
+      some ⟨934, #[0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 934 = some [4064, 4064, 3808, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route1 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [21, 111, 255, 255])
+      [21, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [21, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [21, 111, 255, 255]) [21, 111, 255, 255] =
+      some ⟨934, #[0, 2, 1, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 934 = some [4064, 4064, 3808, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route2 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [22, 111, 255, 255])
+      [22, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [22, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [22, 111, 255, 255]) [22, 111, 255, 255] =
+      some ⟨934, #[2, 0, 1, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 934 = some [4064, 4064, 3808, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route3 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [23, 111, 255, 255])
+      [23, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [23, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [23, 111, 255, 255]) [23, 111, 255, 255] =
+      some ⟨935, #[0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 935 = some [4064, 4064, 4064, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route4 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [25, 111, 255, 255])
+      [25, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [25, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [25, 111, 255, 255]) [25, 111, 255, 255] =
+      some ⟨934, #[0, 2, 3, 1, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 934 = some [4064, 4064, 3808, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route5 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [26, 111, 255, 255])
+      [26, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [26, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [26, 111, 255, 255]) [26, 111, 255, 255] =
+      some ⟨934, #[2, 0, 3, 1, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 934 = some [4064, 4064, 3808, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route6 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [27, 111, 255, 255])
+      [27, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [27, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [27, 111, 255, 255]) [27, 111, 255, 255] =
+      some ⟨935, #[0, 1, 3, 2, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 935 = some [4064, 4064, 4064, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route7 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [28, 111, 255, 255])
+      [28, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [28, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [28, 111, 255, 255]) [28, 111, 255, 255] =
+      some ⟨934, #[2, 3, 0, 1, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 934 = some [4064, 4064, 3808, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route8 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [29, 111, 255, 255])
+      [29, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [29, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [29, 111, 255, 255]) [29, 111, 255, 255] =
+      some ⟨935, #[0, 3, 1, 2, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 935 = some [4064, 4064, 4064, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route9 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [30, 111, 255, 255])
+      [30, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [30, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [30, 111, 255, 255]) [30, 111, 255, 255] =
+      some ⟨935, #[3, 0, 1, 2, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 935 = some [4064, 4064, 4064, 3808, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route10 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [31, 111, 255, 255])
+      [31, 111, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [31, 111, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [31, 111, 255, 255]) [31, 111, 255, 255] =
+      some ⟨936, #[0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 936 = some [4064, 4064, 4064, 4064, 3392, 3648, 3072, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route11 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [63, 255, 255, 255])
+      [63, 255, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [63, 255, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [63, 255, 255, 255]) [63, 255, 255, 255] =
+      some ⟨937, #[0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 937 = some [4064, 4064, 4064, 4064, 3904, 3904, 3584, 3584, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route12 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [111, 127, 255, 255])
+      [111, 127, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [111, 127, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [111, 127, 255, 255]) [111, 127, 255, 255] =
+      some ⟨938, #[0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 938 = some [4064, 4064, 4064, 4064, 3648, 3904, 3072, 3840, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route13 :
+    matchPrepared 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [127, 255, 255, 255])
+      [127, 255, 255, 255] (transposeRows (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower ++ [127, 255, 255, 255])) = true := by
+  have found : relabelTransition 12 lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare [127, 255, 255, 255]) [127, 255, 255, 255] =
+      some ⟨939, #[0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10, 11]⟩ := by rfl
+  have target : lowDim534IndexedBank.target? 939 = some [4064, 4064, 4064, 4064, 3904, 3904, 3584, 3840, 0, 0, 0, 0] := by rfl
+  simp only [matchPrepared, found, target]
+  decide +kernel
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Archive_sound {upper : Rows} (matched : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Archived upper = true) :
+    prunedMixedLeaf 8 12 (lowDimensionalPairPartitionCheck 2 12) lowDim534IndexedBank
+      (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare upper) FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower upper = true := by
+  obtain ⟨candidate, present, equal⟩ := List.any_eq_true.mp matched
+  have equation : upper = candidate := beq_iff_eq.mp equal
+  subst upper
+  simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63ArchiveKeys, List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route0, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route1, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route2, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route3, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route4, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route5, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route6, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route7, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route8, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route9, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route10, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route11, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route12, Bool.true_or, Bool.or_true]
+  · simp only [prunedMixedLeaf, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Route13, Bool.true_or, Bool.or_true]
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Archive_sound
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second3 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 3]) [3, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 3]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second7 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 7]) [7, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 7]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second11 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 11]) [11, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 11]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second12 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 12]) [12, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 12]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 15]) [15, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 19]) [19, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second20 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 20]) [20, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 20]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 23]) [23, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second24 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 24]) [24, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 24]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 27]) [27, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 28]) [28, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 31]) [31, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 63]) [63, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 95]) [95, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 111]) [111, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 127]) [127, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3, 255]) [255, 3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [3, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3]) [3] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [3] = [3, 7, 11, 12, 15, 19, 20, 23, 24, 27, 28, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second3
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second7
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second11
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second12
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second20
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second24
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second5 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 5]) [5, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 5]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second7 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 7]) [7, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 7]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second10 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 10]) [10, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 10]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second13 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 13]) [13, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 13]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 15]) [15, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second18 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 18]) [18, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 18]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 21]) [21, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 23]) [23, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second24 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 24]) [24, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 24]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 26]) [26, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 29]) [29, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 31]) [31, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 63]) [63, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 95]) [95, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 111]) [111, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 127]) [127, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5, 255]) [255, 5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [5, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5]) [5] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [5] = [5, 7, 10, 13, 15, 18, 21, 23, 24, 26, 29, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second5
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second7
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second10
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second13
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second18
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second24
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second6 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 6]) [6, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 6]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second7 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 7]) [7, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 7]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second9 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 9]) [9, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 9]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 14]) [14, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 15]) [15, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second17 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 17]) [17, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 17]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 22]) [22, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 23]) [23, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second24 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 24]) [24, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 24]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 25]) [25, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 30]) [30, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 31]) [31, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 63]) [63, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 95]) [95, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 111]) [111, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 127]) [127, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6, 255]) [255, 6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [6, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6]) [6] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [6] = [6, 7, 9, 14, 15, 17, 22, 23, 24, 25, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second6
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second7
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second9
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second17
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second24
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second7 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 7]) [7, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 7]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second11 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 11]) [11, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 11]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second13 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 13]) [13, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 13]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 14]) [14, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 15]) [15, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 19]) [19, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 21]) [21, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 22]) [22, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 23]) [23, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second24 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 24]) [24, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 24]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 27]) [27, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 29]) [29, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 30]) [30, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 31]) [31, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 63]) [63, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 95]) [95, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 111]) [111, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 127]) [127, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7, 255]) [255, 7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [7, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7]) [7] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [7] = [7, 11, 13, 14, 15, 19, 21, 22, 23, 24, 27, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second7
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second11
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second13
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second24
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second9 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 9]) [9, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 9]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second11 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 11]) [11, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 11]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second13 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 13]) [13, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 13]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 15]) [15, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second18 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 18]) [18, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 18]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second20 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 20]) [20, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 20]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 22]) [22, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 25]) [25, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 27]) [27, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 29]) [29, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 31]) [31, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 63]) [63, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 95]) [95, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 111]) [111, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 127]) [127, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9, 255]) [255, 9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [9, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9]) [9] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [9] = [9, 11, 13, 15, 18, 20, 22, 25, 27, 29, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second9
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second11
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second13
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second18
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second20
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second10 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 10]) [10, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 10]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second11 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 11]) [11, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 11]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 14]) [14, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 15]) [15, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second17 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 17]) [17, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 17]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second20 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 20]) [20, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 20]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 21]) [21, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 26]) [26, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 27]) [27, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 30]) [30, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 31]) [31, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 63]) [63, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 95]) [95, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 111]) [111, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 127]) [127, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10, 255]) [255, 10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [10, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10]) [10] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [10] = [10, 11, 14, 15, 17, 20, 21, 26, 27, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second10
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second11
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second17
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second20
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second11 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 11]) [11, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 11]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second13 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 13]) [13, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 13]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 14]) [14, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 15]) [15, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 19]) [19, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second20 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 20]) [20, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 20]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 23]) [23, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 25]) [25, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 26]) [26, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 27]) [27, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 29]) [29, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 30]) [30, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 31]) [31, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 63]) [63, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 95]) [95, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 111]) [111, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 127]) [127, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11, 255]) [255, 11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [11, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11]) [11] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [11] = [11, 13, 14, 15, 19, 20, 23, 25, 26, 27, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second11
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second13
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second20
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second12 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 12]) [12, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 12]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second13 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 13]) [13, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 13]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 14]) [14, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 15]) [15, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second17 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 17]) [17, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 17]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second18 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 18]) [18, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 18]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 19]) [19, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 28]) [28, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 29]) [29, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 30]) [30, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 31]) [31, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 63]) [63, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 95]) [95, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 111]) [111, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 127]) [127, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12, 255]) [255, 12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [12, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12]) [12] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [12] = [12, 13, 14, 15, 17, 18, 19, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second12
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second13
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second17
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second18
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second13 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 13]) [13, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 13]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 14]) [14, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 15]) [15, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second18 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 18]) [18, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 18]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 21]) [21, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 23]) [23, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 25]) [25, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 27]) [27, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 28]) [28, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 29]) [29, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 30]) [30, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 31]) [31, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 63]) [63, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 95]) [95, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 111]) [111, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 127]) [127, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13, 255]) [255, 13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [13, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13]) [13] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [13] = [13, 14, 15, 18, 21, 23, 25, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second13
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second18
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second14 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 14]) [14, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 14]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 15]) [15, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second17 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 17]) [17, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 17]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 22]) [22, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 23]) [23, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 26]) [26, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 27]) [27, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 28]) [28, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 29]) [29, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 30]) [30, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 31]) [31, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 63]) [63, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 95]) [95, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 111]) [111, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 127]) [127, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14, 255]) [255, 14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [14, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14]) [14] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [14] = [14, 15, 17, 22, 23, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second14
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second17
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second15 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 15]) [15, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 15]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 19]) [19, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 21]) [21, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 22]) [22, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 23]) [23, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 25]) [25, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 26]) [26, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 27]) [27, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 28]) [28, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 29]) [29, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 30]) [30, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 31]) [31, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 63]) [63, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 95]) [95, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 111]) [111, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 127]) [127, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15, 255]) [255, 15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [15, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15]) [15] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [15] = [15, 19, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second15
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second17 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 17]) [17, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 17]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 19]) [19, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 21]) [21, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 23]) [23, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 25]) [25, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 27]) [27, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 29]) [29, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 31]) [31, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 63]) [63, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 95]) [95, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 127]) [127, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17, 255]) [255, 17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [17, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17]) [17] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [17] = [17, 19, 21, 23, 25, 27, 29, 31, 63, 95, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second17
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second18 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 18]) [18, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 18]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 19]) [19, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 22]) [22, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 23]) [23, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 26]) [26, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 27]) [27, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 30]) [30, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 31]) [31, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 63]) [63, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 95]) [95, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 127]) [127, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18, 255]) [255, 18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [18, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18]) [18] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [18] = [18, 19, 22, 23, 26, 27, 30, 31, 63, 95, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second18
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second19 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 19]) [19, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 19]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 21]) [21, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 22]) [22, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 23]) [23, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 25]) [25, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 26]) [26, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 27]) [27, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 29]) [29, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 30]) [30, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 31]) [31, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 63]) [63, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 95]) [95, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 111]) [111, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 127]) [127, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19, 255]) [255, 19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [19, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19]) [19] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [19] = [19, 21, 22, 23, 25, 26, 27, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second19
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second20 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 20]) [20, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 20]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 21]) [21, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 22]) [22, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 23]) [23, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 28]) [28, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 29]) [29, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 30]) [30, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 31]) [31, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 63]) [63, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 95]) [95, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 127]) [127, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20, 255]) [255, 20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [20, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20]) [20] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [20] = [20, 21, 22, 23, 28, 29, 30, 31, 63, 95, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second20
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second21 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 21]) [21, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 21]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 22]) [22, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 23]) [23, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 25]) [25, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 27]) [27, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 28]) [28, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 29]) [29, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 30]) [30, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 31]) [31, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 63]) [63, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 95]) [95, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 111]) [111, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 127]) [127, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21, 255]) [255, 21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [21, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21]) [21] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [21] = [21, 22, 23, 25, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second21
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second22 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 22]) [22, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 22]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 23]) [23, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 26]) [26, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 27]) [27, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 28]) [28, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 29]) [29, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 30]) [30, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 31]) [31, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 63]) [63, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 95]) [95, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 111]) [111, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 127]) [127, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22, 255]) [255, 22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [22, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22]) [22] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [22] = [22, 23, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second22
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second23 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 23]) [23, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 23]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 25]) [25, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 26]) [26, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 27]) [27, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 28]) [28, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 29]) [29, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 30]) [30, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 31]) [31, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 63]) [63, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 95]) [95, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 111]) [111, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 127]) [127, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23, 255]) [255, 23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [23, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23]) [23] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [23] = [23, 25, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second23
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second24 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 24]) [24, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 24]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 25]) [25, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 26]) [26, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 27]) [27, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 28]) [28, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 29]) [29, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 30]) [30, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 31]) [31, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 63]) [63, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 95]) [95, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 127]) [127, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24, 255]) [255, 24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [24, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24]) [24] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [24] = [24, 25, 26, 27, 28, 29, 30, 31, 63, 95, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second24
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second25 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 25]) [25, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 25]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 26]) [26, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 27]) [27, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 28]) [28, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 29]) [29, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 30]) [30, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 31]) [31, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 63]) [63, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 95]) [95, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 111]) [111, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 127]) [127, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25, 255]) [255, 25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [25, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25]) [25] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [25] = [25, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second25
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second26 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 26]) [26, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 26]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 27]) [27, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 28]) [28, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 29]) [29, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 30]) [30, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 31]) [31, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 63]) [63, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 95]) [95, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 111]) [111, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 127]) [127, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26, 255]) [255, 26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [26, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26]) [26] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [26] = [26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second26
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second27 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 27]) [27, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 27]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 28]) [28, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 29]) [29, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 30]) [30, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 31]) [31, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 63]) [63, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 95]) [95, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 111]) [111, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 127]) [127, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27, 255]) [255, 27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [27, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27]) [27] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [27] = [27, 28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second27
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second28 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 28]) [28, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 28]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 29]) [29, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 30]) [30, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 31]) [31, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 63]) [63, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 95]) [95, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 111]) [111, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 127]) [127, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28, 255]) [255, 28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [28, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28]) [28] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [28] = [28, 29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second28
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second29 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 29]) [29, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 29]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 30]) [30, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 31]) [31, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 63]) [63, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 95]) [95, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 111]) [111, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 127]) [127, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29, 255]) [255, 29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [29, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29]) [29] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [29] = [29, 30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second29
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second30 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 30]) [30, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 30]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 31]) [31, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 63]) [63, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 95]) [95, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 111]) [111, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 127]) [127, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30, 255]) [255, 30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [30, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30]) [30] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [30] = [30, 31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second30
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second31 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31, 31]) [31, 31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [31, 31]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31, 63]) [63, 31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [31, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31, 95]) [95, 31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [31, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31, 111]) [111, 31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [31, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31, 127]) [127, 31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [31, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31, 255]) [255, 31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [31, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31]) [31] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [31] = [31, 63, 95, 111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second31
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second63 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [63, 63]) [63, 63] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [63, 63]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [63, 95]) [95, 63] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [63, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [63, 127]) [127, 63] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [63, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [63, 255]) [255, 63] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [63, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [63]) [63] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [63] = [63, 95, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second63
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Second95 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [95, 95]) [95, 95] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [95, 95]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [95, 127]) [127, 95] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [95, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [95, 255]) [255, 95] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [95, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [95]) [95] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [95] = [95, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Second95
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Second111 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [111, 111]) [111, 111] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [111, 111]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [111, 127]) [127, 111] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [111, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [111, 255]) [255, 111] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [111, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [111]) [111] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [111] = [111, 127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Second111
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Second127 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [127, 127]) [127, 127] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [127, 127]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [127, 255]) [255, 127] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [127, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [127]) [127] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [127] = [127, 255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Second127
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First255Second255 :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 2 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [255, 255]) [255, 255] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  refine scanFilteredLast_two_of_supported (width := 8) (earlier := [255, 255]) ?_ ?_
+  · decide +kernel
+  · intro c d sparse
+    simp only [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check, sparse, Bool.not_false, Bool.true_or, Bool.or_true]
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First255Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 3 (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [255]) [255] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro chosen present
+  have options : FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63After [255] = [255] := by decide +kernel
+  rw [options] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First255Second255
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First255Scanned
+
+private theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Scanned :
+    scanFilteredLast FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache 4 FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options [] FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63RouteCheck = true := by
+  rw [scanFilteredLast.eq_3]
+  apply List.all_eq_true.mpr
+  intro first present
+  change first ∈ [3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 63, 95, 111, 127, 255] at present
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at present
+  rcases present with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First3Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First5Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First6Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First7Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First9Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First10Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First11Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First12Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First13Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First14Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First15Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First17Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First18Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First19Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First20Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First21Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First22Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First23Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First24Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First25Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First26Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First27Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First28Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First29Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First30Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First31Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First63Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First95Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First111Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First127Scanned
+  · exact FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63First255Scanned
+
+theorem FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Verified
+    (witnesses : List RankPrefixWitness) :
+    scanFilteredLast (commonCache FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower) 4 (upperChoices FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower) []
+      (fun upper => rankPrefixRejects witnesses upper ||
+        prunedMixedLeaf 8 12 (lowDimensionalPairPartitionCheck 2 12)
+          lowDim534IndexedBank (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Prepare upper) FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Lower upper) = true := by
+  rw [FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Cache_eq, FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Options_eq]
+  refine scanFilteredLast_mono (fun upper accepted => ?_) FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Scanned
+  rcases Bool.or_eq_true_iff.mp accepted with archived | accepted
+  · exact Bool.or_eq_true_iff.mpr (Or.inr (FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Archive_sound archived))
+  unfold FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Check at accepted
+  unfold prunedMixedLeaf
+  simp only [noPrincipalUpper_eq_list]
+  simp only [Bool.or_eq_true_iff] at accepted ⊢
+  grind
+
+#print axioms FiniteTopologyR865OrdinaryFour534ForcedTop15_15_63Verified
+
+end FiniteTopology.HighTarget

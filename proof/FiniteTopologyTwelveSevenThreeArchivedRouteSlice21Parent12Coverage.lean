@@ -1,0 +1,43 @@
+module
+
+public import FiniteTopologyTwelveSevenThreeArchivedRouteSlice21Parent12Merged00
+public import FiniteTopologyTwelveSevenThreeArchivedRoutePinVeto
+public import FiniteTopologyTwelveSevenThreeArchivedRoutePinAssembly
+
+@[expose] public section
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+
+namespace FiniteTopology.MarkedOrder.TwelveSevenThreeParentRegrowth
+
+theorem slice21Parent12_pin09_coverage :
+    (beatInsertionDescriptorsAt 11 slice21Parent12 9).all (fun inserted =>
+      (parentRouteKeys slice21Parent12 Slice21Routes).contains
+        (candidateKey slice21Parent12 9 inserted) ||
+      !(TwelveDeepSevenFour.markedCandidateCheck 11 slice21Parent12 9 inserted)) = true := by
+  apply checkRegrowthPinVeto_sound
+  decide +kernel
+
+#print axioms slice21Parent12_pin09_coverage
+
+theorem slice21Parent12_pin10_coverage :
+    (beatInsertionDescriptorsAt 11 slice21Parent12 10).all (fun inserted =>
+      (parentRouteKeys slice21Parent12 Slice21Routes).contains
+        (candidateKey slice21Parent12 10 inserted) ||
+      !(TwelveDeepSevenFour.markedCandidateCheck 11 slice21Parent12 10 inserted)) = true := by
+  apply checkRegrowthPinVeto_sound
+  decide +kernel
+
+#print axioms slice21Parent12_pin10_coverage
+
+theorem slice21Parent12_coverage :
+    checkRegrowthRoster [slice21Parent12] Slice21Routes = true := by
+  apply checkRegrowthRoster_singleton_of_pins
+  · decide +kernel
+  · change ([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] : List (Fin 11)).all (checkRegrowthPin slice21Parent12 Slice21Routes) = true
+    simp only [List.all_cons, List.all_nil, checkRegrowthPin, slice21Parent12_pin00_coverage, slice21Parent12_pin01_coverage, slice21Parent12_pin02_coverage, slice21Parent12_pin03_coverage, slice21Parent12_pin04_coverage, slice21Parent12_pin05_coverage, slice21Parent12_pin06_coverage, slice21Parent12_pin07_coverage, slice21Parent12_pin08_coverage, slice21Parent12_pin09_coverage, slice21Parent12_pin10_coverage, Bool.true_and]
+
+#print axioms slice21Parent12_coverage
+
+end FiniteTopology.MarkedOrder.TwelveSevenThreeParentRegrowth

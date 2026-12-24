@@ -1,0 +1,27 @@
+module
+
+public import FiniteTopologyOrder13RankSevenCell0021UpperBlock007Check02Part00Item00
+public import FiniteTopologyOrder13RankSevenCell0021UpperBlock007Check02Part00Item01
+public import FiniteTopologyOrder13RankSevenCell0021UpperBlock007Check02Part00Item02
+public import FiniteTopologyOrder13RankSevenCell0021UpperBlock007Check02Part00Item03
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13RankSevenCell0021.UpperBlock007
+
+open Order13RankSevenCell0021
+
+theorem upperPart04_checked : upperPart04.all (checkUnfilteredWeightedOrbitCertificate 13 3 blockMiddle blockOptions blockEuler targets) = true := by
+  change ((checkUnfilteredWeightedOrbitCertificate 13 3 blockMiddle blockOptions blockEuler targets) (upperPart04[0]'(by decide)) && ((checkUnfilteredWeightedOrbitCertificate 13 3 blockMiddle blockOptions blockEuler targets) (upperPart04[1]'(by decide)) && ((checkUnfilteredWeightedOrbitCertificate 13 3 blockMiddle blockOptions blockEuler targets) (upperPart04[2]'(by decide)) && ((checkUnfilteredWeightedOrbitCertificate 13 3 blockMiddle blockOptions blockEuler targets) (upperPart04[3]'(by decide)) && (true))))) = true
+  simp only [upperPart04_item00_checked, upperPart04_item01_checked, upperPart04_item02_checked, upperPart04_item03_checked, Bool.true_and]
+
+#print axioms upperPart04_checked
+
+end Order13RankSevenCell0021.UpperBlock007
+
+end FiniteTopology

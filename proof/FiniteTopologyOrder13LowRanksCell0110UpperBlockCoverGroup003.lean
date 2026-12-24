@@ -1,0 +1,30 @@
+module
+
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock024
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock025
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock026
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock027
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock028
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock029
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock030
+public import FiniteTopologyOrder13LowRanksCell0110UpperBlock031
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0110.UpperBlockCover
+
+def group003 : List Rows := Order13LowRanksCell0110.UpperBlock024.bottomRoster ++ Order13LowRanksCell0110.UpperBlock025.bottomRoster ++ Order13LowRanksCell0110.UpperBlock026.bottomRoster ++ Order13LowRanksCell0110.UpperBlock027.bottomRoster ++ Order13LowRanksCell0110.UpperBlock028.bottomRoster ++ Order13LowRanksCell0110.UpperBlock029.bottomRoster ++ Order13LowRanksCell0110.UpperBlock030.bottomRoster ++ Order13LowRanksCell0110.UpperBlock031.bottomRoster
+
+theorem group003_covered : CoveredWeakLocalOrbitBank 13 5 3 Order13.certificates Order13LowRanksCell0110.blockMiddle group003 := by
+  simpa only [group003, List.append_assoc] using CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (Order13LowRanksCell0110.UpperBlock024.covered) Order13LowRanksCell0110.UpperBlock025.covered) Order13LowRanksCell0110.UpperBlock026.covered) Order13LowRanksCell0110.UpperBlock027.covered) Order13LowRanksCell0110.UpperBlock028.covered) Order13LowRanksCell0110.UpperBlock029.covered) Order13LowRanksCell0110.UpperBlock030.covered) Order13LowRanksCell0110.UpperBlock031.covered
+
+#print axioms group003_covered
+
+end Order13LowRanksCell0110.UpperBlockCover
+
+end FiniteTopology

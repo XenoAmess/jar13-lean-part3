@@ -1,0 +1,154 @@
+module
+
+public import FiniteTopologyTwelveSharpFourShape425WideBlock013Data
+
+@[expose] public section
+
+namespace FiniteTopology.SortedLayerCatalogue.Shape425WideBlock013
+
+set_option maxRecDepth 35000
+set_option maxHeartbeats 0
+
+theorem part_15_15_15 : scanMasks (upperChoices initial) 2 15 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 15 :: tail)) = true := by decide +kernel
+
+theorem part_15_15_31 : scanMasks (upperChoices initial) 2 31 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 31 :: tail)) = true := by decide +kernel
+
+theorem part_15_15_45 : scanMasks (upperChoices initial) 2 45 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 45 :: tail)) = true := by decide +kernel
+
+theorem part_15_15_46 : scanMasks (upperChoices initial) 2 46 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 46 :: tail)) = true := by decide +kernel
+
+theorem part_15_15_47 : scanMasks (upperChoices initial) 2 47 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 47 :: tail)) = true := by decide +kernel
+
+theorem part_15_15_62 : scanMasks (upperChoices initial) 2 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 62 :: tail)) = true := by decide +kernel
+
+theorem part_15_15_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_15 : scanMasks (upperChoices initial) 3 15 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 15 ≤ t)) = [15, 31, 45, 46, 47, 62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 15 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 15 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_15_15, part_15_15_31, part_15_15_45, part_15_15_46, part_15_15_47, part_15_15_62, part_15_15_63]
+
+theorem part_15_31_31 : scanMasks (upperChoices initial) 2 31 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: 31 :: tail)) = true := by decide +kernel
+
+theorem part_15_31_45 : scanMasks (upperChoices initial) 2 45 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: 45 :: tail)) = true := by decide +kernel
+
+theorem part_15_31_46 : scanMasks (upperChoices initial) 2 46 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: 46 :: tail)) = true := by decide +kernel
+
+theorem part_15_31_47 : scanMasks (upperChoices initial) 2 47 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: 47 :: tail)) = true := by decide +kernel
+
+theorem part_15_31_62 : scanMasks (upperChoices initial) 2 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: 62 :: tail)) = true := by decide +kernel
+
+theorem part_15_31_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_31 : scanMasks (upperChoices initial) 3 31 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 31 ≤ t)) = [31, 45, 46, 47, 62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 31 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 31 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_31_31, part_15_31_45, part_15_31_46, part_15_31_47, part_15_31_62, part_15_31_63]
+
+theorem part_15_45_45 : scanMasks (upperChoices initial) 2 45 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: 45 :: tail)) = true := by decide +kernel
+
+theorem part_15_45_46 : scanMasks (upperChoices initial) 2 46 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: 46 :: tail)) = true := by decide +kernel
+
+theorem part_15_45_47 : scanMasks (upperChoices initial) 2 47 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: 47 :: tail)) = true := by decide +kernel
+
+theorem part_15_45_62 : scanMasks (upperChoices initial) 2 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: 62 :: tail)) = true := by decide +kernel
+
+theorem part_15_45_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_45 : scanMasks (upperChoices initial) 3 45 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 45 ≤ t)) = [45, 46, 47, 62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 45 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 45 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_45_45, part_15_45_46, part_15_45_47, part_15_45_62, part_15_45_63]
+
+theorem part_15_46_46 : scanMasks (upperChoices initial) 2 46 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 46 :: 46 :: tail)) = true := by decide +kernel
+
+theorem part_15_46_47 : scanMasks (upperChoices initial) 2 47 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 46 :: 47 :: tail)) = true := by decide +kernel
+
+theorem part_15_46_62 : scanMasks (upperChoices initial) 2 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 46 :: 62 :: tail)) = true := by decide +kernel
+
+theorem part_15_46_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 46 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_46 : scanMasks (upperChoices initial) 3 46 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 46 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 46 ≤ t)) = [46, 47, 62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 46 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 46 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_46_46, part_15_46_47, part_15_46_62, part_15_46_63]
+
+theorem part_15_47_47 : scanMasks (upperChoices initial) 2 47 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 47 :: 47 :: tail)) = true := by decide +kernel
+
+theorem part_15_47_62 : scanMasks (upperChoices initial) 2 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 47 :: 62 :: tail)) = true := by decide +kernel
+
+theorem part_15_47_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 47 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_47 : scanMasks (upperChoices initial) 3 47 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 47 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 47 ≤ t)) = [47, 62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 47 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 47 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_47_47, part_15_47_62, part_15_47_63]
+
+theorem part_15_62_62 : scanMasks (upperChoices initial) 2 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 62 :: 62 :: tail)) = true := by decide +kernel
+
+theorem part_15_62_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 62 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_62 : scanMasks (upperChoices initial) 3 62 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 62 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 62 ≤ t)) = [62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 62 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 62 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_62_62, part_15_62_63]
+
+theorem part_15_63_63 : scanMasks (upperChoices initial) 2 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 63 :: 63 :: tail)) = true := by decide +kernel
+
+theorem part_15_63 : scanMasks (upperChoices initial) 3 63 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 63 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 63 ≤ t)) = [63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 63 ≤ t)).all (fun s => scanMasks (upperChoices initial) 2 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: 63 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_63_63]
+
+theorem part_15 : scanMasks (upperChoices initial) 4 15 (fun tail =>
+  doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: tail)) = true := by
+  have valid : ((upperChoices initial).filter (fun t => 15 ≤ t)) = [15, 31, 45, 46, 47, 62, 63] := by decide +kernel
+  change (((upperChoices initial).filter (fun t => 15 ≤ t)).all (fun s => scanMasks (upperChoices initial) 3 s (fun tail => doubleSupportLeaf 6 11 bank (prepare 4 2 initial) initial (15 :: s :: tail)))) = true
+  rw [valid]
+  simp only [List.all_cons, List.all_nil, Bool.true_and, part_15_15, part_15_31, part_15_45, part_15_46, part_15_47, part_15_62, part_15_63]
+
+#print axioms part_15
+
+end FiniteTopology.SortedLayerCatalogue.Shape425WideBlock013

@@ -1,0 +1,373 @@
+module
+
+public import FiniteTopologyR865FirstLossDecodedSemantic
+public import FiniteTopologyR865MixedEdgeWeightBank
+
+@[expose] public section
+
+namespace FiniteTopology.R865ElevenRoofFiveOriginalMixed.Model0452
+
+open Topology HomologyRowCertificate
+
+set_option maxRecDepth 55000
+set_option maxHeartbeats 0
+
+def rows : Rows := [896, 1408, 1472, 2016, 2016, 1536, 0, 0, 0, 0, 0]
+
+def facets : List Nat := [68, 72, 80, 129, 130, 132, 136, 144, 257, 258, 260, 264, 272, 513, 552, 560, 1026, 1028, 1064, 1072]
+
+def originalOrder : StrictOrder 11 rows := orderCheck_sound (by decide +kernel)
+
+def weights : List (List Nat) := [[40, 528, 544, 1040, 1056], [68], [129], [130], [72], [258], [136], [257], [132], [260]]
+
+def witnesses000 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨49158, ⟨[(3,5), (4,5), (3,6), (4,6)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨99, ⟨[(2,6), (3,6), (2,7), (3,7)], [68]⟩⟩,
+  .edge ⟨49344, ⟨[(3,5), (4,5), (3,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨540864, ⟨[(3,5), (4,5), (3,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨165, ⟨[(2,6), (4,6), (2,7), (4,7)], [68]⟩⟩,
+  .edge ⟨792, ⟨[(0,7), (1,7), (0,8), (1,8)], [129]⟩⟩,
+  .edge ⟨1584, ⟨[(1,7), (2,7), (1,8), (2,8)], [130]⟩⟩,
+  .edge ⟨1320, ⟨[(0,7), (2,7), (0,8), (2,8)], [129]⟩⟩
+]
+
+def witnesses001 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨543904, ⟨[(3,5), (4,5), (2,7), (4,7), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨3075, ⟨[(2,6), (3,6), (2,8), (3,8)], [68]⟩⟩,
+  .edge ⟨198, ⟨[(3,6), (4,6), (3,7), (4,7)], [72]⟩⟩,
+  .edge ⟨55296, ⟨[(3,5), (4,5), (3,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨546816, ⟨[(3,5), (4,5), (3,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨294918, ⟨[(3,5), (4,5), (3,6), (4,6)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨301056, ⟨[(3,5), (4,5), (3,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨54275, ⟨[(3,5), (4,5), (2,6), (3,6), (2,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses002 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨61696, ⟨[(3,5), (4,5), (0,8), (4,8), (0,9), (3,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨62504, ⟨[(3,5), (4,5), (0,7), (2,7), (2,8), (4,8), (0,9), (3,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨2376, ⟨[(0,7), (3,7), (0,8), (3,8)], [129]⟩⟩,
+  .edge ⟨198144, ⟨[(1,8), (2,8), (1,10), (2,10)], [258]⟩⟩,
+  .edge ⟨431104, ⟨[(3,5), (4,5), (2,8), (4,8), (2,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨365056, ⟨[(3,5), (4,5), (1,8), (4,8), (1,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨196757, ⟨[(2,6), (4,6), (1,7), (4,7), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨3269, ⟨[(2,6), (4,6), (3,7), (4,7), (2,8), (3,8)], [68]⟩⟩
+]
+
+def witnesses003 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨53811, ⟨[(3,5), (4,5), (2,6), (3,6), (1,7), (2,7), (1,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨6336, ⟨[(3,7), (4,7), (3,8), (4,8)], [136]⟩⟩,
+  .edge ⟨299571, ⟨[(3,5), (4,5), (2,6), (3,6), (1,7), (2,7), (1,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨45312, ⟨[(0,8), (4,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨24648, ⟨[(0,7), (3,7), (0,9), (3,9)], [129]⟩⟩,
+  .edge ⟨45592, ⟨[(0,7), (1,7), (1,8), (4,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨26880, ⟨[(0,8), (3,8), (0,9), (3,9)], [257]⟩⟩,
+  .edge ⟨2611, ⟨[(2,6), (3,6), (1,7), (2,7), (1,8), (3,8)], [68]⟩⟩
+]
+
+def witnesses004 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨25952, ⟨[(2,7), (3,7), (0,8), (2,8), (0,9), (3,9)], [132]⟩⟩,
+  .edge ⟨5125, ⟨[(2,6), (4,6), (2,8), (4,8)], [68]⟩⟩,
+  .edge ⟨4661, ⟨[(2,6), (4,6), (1,7), (2,7), (1,8), (4,8)], [68]⟩⟩,
+  .edge ⟨6150, ⟨[(3,6), (4,6), (3,8), (4,8)], [72]⟩⟩,
+  .edge ⟨1355, ⟨[(2,6), (3,6), (0,7), (3,7), (0,8), (2,8)], [68]⟩⟩,
+  .edge ⟨4752, ⟨[(1,7), (4,7), (1,8), (4,8)], [130]⟩⟩,
+  .edge ⟨1421, ⟨[(2,6), (4,6), (0,7), (4,7), (0,8), (2,8)], [68]⟩⟩,
+  .edge ⟨41096, ⟨[(0,7), (4,7), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses005 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨25859, ⟨[(2,6), (3,6), (0,8), (2,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨26053, ⟨[(2,6), (4,6), (3,7), (4,7), (0,8), (2,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨27160, ⟨[(0,7), (1,7), (1,8), (3,8), (0,9), (3,9)], [129]⟩⟩,
+  .edge ⟨42400, ⟨[(2,7), (4,7), (0,8), (2,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨42435, ⟨[(2,6), (3,6), (3,7), (4,7), (0,8), (2,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨42245, ⟨[(2,6), (4,6), (0,8), (2,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨1685, ⟨[(2,6), (4,6), (1,7), (4,7), (1,8), (2,8)], [68]⟩⟩,
+  .edge ⟨51856, ⟨[(3,5), (4,5), (1,7), (4,7), (1,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses006 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨41038, ⟨[(3,6), (4,6), (0,7), (3,7), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨540678, ⟨[(3,5), (4,5), (3,6), (4,6)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨696360, ⟨[(0,7), (2,7), (0,9), (4,9), (2,10), (4,10)], [129]⟩⟩,
+  .edge ⟨2710, ⟨[(3,6), (4,6), (1,7), (4,7), (1,8), (3,8)], [72]⟩⟩,
+  .edge ⟨41005, ⟨[(2,6), (4,6), (0,7), (2,7), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨49253, ⟨[(3,5), (4,5), (2,6), (4,6), (2,7), (3,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨4430, ⟨[(3,6), (4,6), (0,7), (3,7), (0,8), (4,8)], [72]⟩⟩,
+  .edge ⟨4397, ⟨[(2,6), (4,6), (0,7), (2,7), (0,8), (4,8)], [68]⟩⟩
+]
+
+def witnesses007 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨297616, ⟨[(3,5), (4,5), (1,7), (4,7), (1,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨41872, ⟨[(1,7), (4,7), (0,8), (1,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨28934, ⟨[(3,6), (4,6), (0,8), (4,8), (0,9), (3,9)], [72]⟩⟩,
+  .edge ⟨29029, ⟨[(2,6), (4,6), (2,7), (3,7), (0,8), (4,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨46120, ⟨[(0,7), (2,7), (2,8), (4,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨46155, ⟨[(2,6), (3,6), (0,7), (3,7), (2,8), (4,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨54368, ⟨[(3,5), (4,5), (2,7), (3,7), (2,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨52229, ⟨[(3,5), (4,5), (2,6), (4,6), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses008 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨51765, ⟨[(3,5), (4,5), (2,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨5280, ⟨[(2,7), (4,7), (2,8), (4,8)], [132]⟩⟩,
+  .edge ⟨5315, ⟨[(2,6), (3,6), (3,7), (4,7), (2,8), (4,8)], [68]⟩⟩,
+  .edge ⟨297989, ⟨[(3,5), (4,5), (2,6), (4,6), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨42525, ⟨[(2,6), (4,6), (0,7), (1,7), (1,8), (2,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨4488, ⟨[(0,7), (4,7), (0,8), (4,8)], [129]⟩⟩,
+  .edge ⟨29120, ⟨[(3,7), (4,7), (0,8), (4,8), (0,9), (3,9)], [136]⟩⟩,
+  .edge ⟨297525, ⟨[(3,5), (4,5), (2,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses009 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨41781, ⟨[(2,6), (4,6), (1,7), (2,7), (0,8), (1,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨43270, ⟨[(3,6), (4,6), (0,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨43550, ⟨[(3,6), (4,6), (0,7), (1,7), (1,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨2640, ⟨[(1,7), (3,7), (1,8), (3,8)], [130]⟩⟩,
+  .edge ⟨27688, ⟨[(0,7), (2,7), (2,8), (3,8), (0,9), (3,9)], [129]⟩⟩,
+  .edge ⟨24619, ⟨[(2,6), (3,6), (0,7), (2,7), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨2347, ⟨[(2,6), (3,6), (0,7), (2,7), (0,8), (3,8)], [68]⟩⟩,
+  .edge ⟨30765, ⟨[(2,6), (4,6), (0,7), (2,7), (3,8), (4,8), (0,9), (3,9)], [68]⟩⟩
+]
+
+def witnesses010 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨295104, ⟨[(3,5), (4,5), (3,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨1619, ⟨[(2,6), (3,6), (1,7), (3,7), (1,8), (2,8)], [68]⟩⟩,
+  .edge ⟨30856, ⟨[(0,7), (4,7), (3,8), (4,8), (0,9), (3,9)], [129]⟩⟩,
+  .edge ⟨24718, ⟨[(3,6), (4,6), (0,7), (4,7), (0,9), (3,9)], [72]⟩⟩,
+  .edge ⟨2446, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (3,8)], [72]⟩⟩,
+  .edge ⟨50773, ⟨[(3,5), (4,5), (2,6), (4,6), (1,7), (3,7), (1,8), (2,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨53840, ⟨[(3,5), (4,5), (1,7), (3,7), (1,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨3168, ⟨[(2,7), (3,7), (2,8), (3,8)], [132]⟩⟩
+]
+
+def witnesses011 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨49315, ⟨[(3,5), (4,5), (2,6), (3,6), (2,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨25424, ⟨[(1,7), (3,7), (0,8), (1,8), (0,9), (3,9)], [130]⟩⟩,
+  .edge ⟨25494, ⟨[(3,6), (4,6), (1,7), (4,7), (0,8), (1,8), (0,9), (3,9)], [72]⟩⟩,
+  .edge ⟨47176, ⟨[(0,7), (3,7), (3,8), (4,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨540835, ⟨[(3,5), (4,5), (2,6), (3,6), (2,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨25395, ⟨[(2,6), (3,6), (1,7), (2,7), (0,8), (1,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨47147, ⟨[(2,6), (3,6), (0,7), (2,7), (3,8), (4,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨542355, ⟨[(3,5), (4,5), (2,6), (3,6), (1,7), (4,7), (1,8), (2,8)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses012 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨661600, ⟨[(2,7), (3,7), (3,8), (4,8), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨26139, ⟨[(2,6), (3,6), (0,7), (1,7), (1,8), (2,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨6245, ⟨[(2,6), (4,6), (2,7), (3,7), (3,8), (4,8)], [68]⟩⟩,
+  .edge ⟨655520, ⟨[(2,7), (4,7), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨29214, ⟨[(3,6), (4,6), (0,7), (1,7), (1,8), (4,8), (0,9), (3,9)], [72]⟩⟩,
+  .edge ⟨4694, ⟨[(3,6), (4,6), (1,7), (3,7), (1,8), (4,8)], [72]⟩⟩,
+  .edge ⟨43427, ⟨[(2,6), (3,6), (2,7), (4,7), (0,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨43456, ⟨[(3,7), (4,7), (0,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses013 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨52384, ⟨[(3,5), (4,5), (2,7), (4,7), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨27789, ⟨[(2,6), (4,6), (0,7), (4,7), (2,8), (3,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨41814, ⟨[(3,6), (4,6), (1,7), (3,7), (0,8), (1,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨6307, ⟨[(2,6), (3,6), (2,7), (4,7), (3,8), (4,8)], [68]⟩⟩,
+  .edge ⟨50835, ⟨[(3,5), (4,5), (2,6), (3,6), (1,7), (4,7), (1,8), (2,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨792576, ⟨[(3,5), (4,5), (3,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨199171, ⟨[(2,6), (3,6), (1,8), (3,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨606288, ⟨[(3,5), (4,5), (1,7), (3,7), (1,10), (4,10)], [130]⟩⟩
+]
+
+def witnesses014 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨327760, ⟨[(1,7), (3,7), (1,10), (3,10)], [130]⟩⟩,
+  .edge ⟨671840, ⟨[(3,5), (4,5), (2,7), (3,7), (2,10), (4,10)], [132]⟩⟩,
+  .edge ⟨393312, ⟨[(2,7), (3,7), (2,10), (3,10)], [132]⟩⟩,
+  .edge ⟨201376, ⟨[(2,7), (4,7), (1,8), (4,8), (1,10), (2,10)], [132]⟩⟩,
+  .edge ⟨656718, ⟨[(3,6), (4,6), (0,7), (3,7), (0,8), (2,8), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨589910, ⟨[(3,6), (4,6), (1,7), (3,7), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨394568, ⟨[(0,7), (3,7), (0,8), (2,8), (2,10), (3,10)], [129]⟩⟩,
+  .edge ⟨201221, ⟨[(2,6), (4,6), (1,8), (4,8), (1,10), (2,10)], [68]⟩⟩
+]
+
+def witnesses015 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨697600, ⟨[(0,8), (2,8), (0,9), (4,9), (2,10), (4,10)], [257]⟩⟩,
+  .edge ⟨632112, ⟨[(1,7), (2,7), (0,8), (2,8), (0,9), (4,9), (1,10), (4,10)], [130]⟩⟩,
+  .edge ⟨630808, ⟨[(0,7), (1,7), (0,9), (4,9), (1,10), (4,10)], [129]⟩⟩,
+  .edge ⟨419072, ⟨[(0,8), (2,8), (0,9), (3,9), (2,10), (3,10)], [257]⟩⟩,
+  .edge ⟨42342, ⟨[(3,6), (4,6), (2,7), (3,7), (0,8), (2,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨589968, ⟨[(1,7), (4,7), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨655462, ⟨[(3,6), (4,6), (2,7), (3,7), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨545795, ⟨[(3,5), (4,5), (2,6), (3,6), (2,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses016 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨29835, ⟨[(2,6), (3,6), (0,7), (4,7), (2,8), (4,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨698720, ⟨[(2,7), (3,7), (0,8), (3,8), (0,9), (4,9), (2,10), (4,10)], [132]⟩⟩,
+  .edge ⟨633168, ⟨[(1,7), (3,7), (0,8), (3,8), (0,9), (4,9), (1,10), (4,10)], [130]⟩⟩,
+  .edge ⟨791555, ⟨[(3,5), (4,5), (2,6), (3,6), (2,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨549000, ⟨[(3,5), (4,5), (0,7), (4,7), (0,9), (3,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨553216, ⟨[(3,5), (4,5), (0,8), (4,8), (0,9), (3,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨196656, ⟨[(1,7), (2,7), (1,10), (2,10)], [130]⟩⟩,
+  .edge ⟨589877, ⟨[(2,6), (4,6), (1,7), (2,7), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses017 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨655365, ⟨[(2,6), (4,6), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨43365, ⟨[(2,6), (4,6), (2,7), (3,7), (0,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨396288, ⟨[(2,8), (3,8), (2,10), (3,10)], [260]⟩⟩,
+  .edge ⟨199760, ⟨[(1,7), (3,7), (2,8), (3,8), (1,10), (2,10)], [130]⟩⟩,
+  .edge ⟨44109, ⟨[(2,6), (4,6), (0,7), (3,7), (2,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨330240, ⟨[(1,8), (3,8), (1,10), (3,10)], [258]⟩⟩,
+  .edge ⟨199264, ⟨[(2,7), (3,7), (1,8), (3,8), (1,10), (2,10)], [132]⟩⟩,
+  .edge ⟨633416, ⟨[(0,7), (3,7), (1,8), (3,8), (0,9), (4,9), (1,10), (4,10)], [129]⟩⟩
+]
+
+def witnesses018 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨699464, ⟨[(0,7), (3,7), (2,8), (3,8), (0,9), (4,9), (2,10), (4,10)], [129]⟩⟩,
+  .edge ⟨591365, ⟨[(2,6), (4,6), (1,8), (2,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨592390, ⟨[(3,6), (4,6), (1,8), (3,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨658438, ⟨[(3,6), (4,6), (2,8), (3,8), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨592981, ⟨[(2,6), (4,6), (1,7), (3,7), (2,8), (3,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨631552, ⟨[(0,8), (1,8), (0,9), (4,9), (1,10), (4,10)], [257]⟩⟩,
+  .edge ⟨29091, ⟨[(2,6), (3,6), (2,7), (4,7), (0,8), (4,8), (0,9), (3,9)], [68]⟩⟩,
+  .edge ⟨674816, ⟨[(3,5), (4,5), (2,8), (3,8), (2,10), (4,10)], [260]⟩⟩
+]
+
+def witnesses019 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨608768, ⟨[(3,5), (4,5), (1,8), (3,8), (1,10), (4,10)], [258]⟩⟩,
+  .edge ⟨786438, ⟨[(3,5), (4,5), (3,6), (4,6)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨786595, ⟨[(3,5), (4,5), (2,6), (3,6), (2,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨786533, ⟨[(3,5), (4,5), (2,6), (4,6), (2,7), (3,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨201872, ⟨[(1,7), (4,7), (2,8), (4,8), (1,10), (2,10)], [130]⟩⟩,
+  .edge ⟨592485, ⟨[(2,6), (4,6), (2,7), (3,7), (1,8), (3,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨365616, ⟨[(3,5), (4,5), (1,7), (2,7), (2,8), (4,8), (1,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨393413, ⟨[(2,6), (4,6), (3,7), (4,7), (2,10), (3,10)], [68]⟩⟩
+]
+
+def witnesses020 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨554024, ⟨[(3,5), (4,5), (0,7), (2,7), (2,8), (4,8), (0,9), (3,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨393219, ⟨[(2,6), (3,6), (2,10), (3,10)], [68]⟩⟩,
+  .edge ⟨199365, ⟨[(2,6), (4,6), (3,7), (4,7), (1,8), (3,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨196691, ⟨[(2,6), (3,6), (1,7), (3,7), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨197912, ⟨[(0,7), (1,7), (0,8), (2,8), (1,10), (2,10)], [129]⟩⟩,
+  .edge ⟨226334, ⟨[(3,6), (4,6), (0,7), (1,7), (2,8), (4,8), (0,9), (3,9), (1,10), (2,10)], [72]⟩⟩,
+  .edge ⟨592576, ⟨[(3,7), (4,7), (1,8), (3,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨29742, ⟨[(3,6), (4,6), (0,7), (2,7), (2,8), (4,8), (0,9), (3,9)], [72]⟩⟩
+]
+
+def witnesses021 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨655555, ⟨[(2,6), (3,6), (3,7), (4,7), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨328520, ⟨[(0,7), (3,7), (0,8), (1,8), (1,10), (3,10)], [129]⟩⟩,
+  .edge ⟨353024, ⟨[(0,8), (1,8), (0,9), (3,9), (1,10), (3,10)], [257]⟩⟩,
+  .edge ⟨327731, ⟨[(2,6), (3,6), (1,7), (2,7), (1,10), (3,10)], [68]⟩⟩,
+  .edge ⟨328491, ⟨[(2,6), (3,6), (0,7), (2,7), (0,8), (1,8), (1,10), (3,10)], [68]⟩⟩,
+  .edge ⟨327830, ⟨[(3,6), (4,6), (1,7), (4,7), (1,10), (3,10)], [72]⟩⟩,
+  .edge ⟨328590, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (1,8), (1,10), (3,10)], [72]⟩⟩,
+  .edge ⟨393382, ⟨[(3,6), (4,6), (2,7), (4,7), (2,10), (3,10)], [72]⟩⟩
+]
+
+def witnesses022 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨352280, ⟨[(0,7), (1,7), (0,9), (3,9), (1,10), (3,10)], [129]⟩⟩,
+  .edge ⟨330008, ⟨[(0,7), (1,7), (0,8), (3,8), (1,10), (3,10)], [129]⟩⟩,
+  .edge ⟨417933, ⟨[(2,6), (4,6), (0,7), (4,7), (0,9), (3,9), (2,10), (3,10)], [68]⟩⟩,
+  .edge ⟨543112, ⟨[(3,5), (4,5), (0,7), (4,7), (0,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨395661, ⟨[(2,6), (4,6), (0,7), (4,7), (0,8), (3,8), (2,10), (3,10)], [68]⟩⟩,
+  .edge ⟨305408, ⟨[(3,5), (4,5), (0,8), (3,8), (0,9), (4,9)], [257]⟩⟩,
+  .edge ⟨297352, ⟨[(3,5), (4,5), (0,7), (4,7), (0,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨5222, ⟨[(3,6), (4,6), (2,7), (3,7), (2,8), (4,8)], [72]⟩⟩
+]
+
+def witnesses023 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨425989, ⟨[(3,5), (4,5), (2,6), (4,6), (2,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨360592, ⟨[(3,5), (4,5), (1,7), (4,7), (1,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨201814, ⟨[(3,6), (4,6), (1,7), (3,7), (2,8), (4,8), (1,10), (2,10)], [72]⟩⟩,
+  .edge ⟨426144, ⟨[(3,5), (4,5), (2,7), (4,7), (2,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨248325, ⟨[(3,5), (4,5), (2,6), (4,6), (1,8), (3,8), (1,10), (2,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨199334, ⟨[(3,6), (4,6), (2,7), (4,7), (1,8), (3,8), (1,10), (2,10)], [72]⟩⟩,
+  .edge ⟨657710, ⟨[(3,6), (4,6), (0,7), (2,7), (0,8), (3,8), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨197416, ⟨[(0,7), (2,7), (0,8), (1,8), (1,10), (2,10)], [129]⟩⟩
+]
+
+def witnesses024 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨225838, ⟨[(3,6), (4,6), (0,7), (2,7), (1,8), (4,8), (0,9), (3,9), (1,10), (2,10)], [72]⟩⟩,
+  .edge ⟨201318, ⟨[(3,6), (4,6), (2,7), (3,7), (1,8), (4,8), (1,10), (2,10)], [72]⟩⟩,
+  .edge ⟨395560, ⟨[(0,7), (2,7), (0,8), (3,8), (2,10), (3,10)], [129]⟩⟩,
+  .edge ⟨656776, ⟨[(0,7), (4,7), (0,8), (2,8), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨417832, ⟨[(0,7), (2,7), (0,9), (3,9), (2,10), (3,10)], [129]⟩⟩,
+  .edge ⟨590728, ⟨[(0,7), (4,7), (0,8), (1,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨201411, ⟨[(2,6), (3,6), (3,7), (4,7), (1,8), (4,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨304480, ⟨[(3,5), (4,5), (2,7), (3,7), (0,8), (2,8), (0,9), (4,9)], [132]⟩⟩
+]
+
+def witnesses025 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨607747, ⟨[(3,5), (4,5), (2,6), (3,6), (1,8), (2,8), (1,10), (4,10)], [68]⟩⟩,
+  .edge ⟨632147, ⟨[(2,6), (3,6), (1,7), (3,7), (0,8), (2,8), (0,9), (4,9), (1,10), (4,10)], [68]⟩⟩,
+  .edge ⟨591133, ⟨[(2,6), (4,6), (0,7), (1,7), (0,8), (2,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨696395, ⟨[(2,6), (3,6), (0,7), (3,7), (0,9), (4,9), (2,10), (4,10)], [68]⟩⟩,
+  .edge ⟨632395, ⟨[(2,6), (3,6), (0,7), (3,7), (1,8), (2,8), (0,9), (4,9), (1,10), (4,10)], [68]⟩⟩,
+  .edge ⟨590670, ⟨[(3,6), (4,6), (0,7), (3,7), (0,8), (1,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨671747, ⟨[(3,5), (4,5), (2,6), (3,6), (2,10), (4,10)], [68]⟩⟩,
+  .edge ⟨303176, ⟨[(3,5), (4,5), (0,7), (3,7), (0,9), (4,9)], [129]⟩⟩
+]
+
+def witnesses026 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨329312, ⟨[(2,7), (3,7), (1,8), (2,8), (1,10), (3,10)], [132]⟩⟩,
+  .edge ⟨202899, ⟨[(2,6), (3,6), (1,7), (4,7), (3,8), (4,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨607840, ⟨[(3,5), (4,5), (2,7), (3,7), (1,8), (2,8), (1,10), (4,10)], [132]⟩⟩,
+  .edge ⟨632360, ⟨[(0,7), (2,7), (1,8), (2,8), (0,9), (4,9), (1,10), (4,10)], [129]⟩⟩,
+  .edge ⟨633387, ⟨[(2,6), (3,6), (0,7), (2,7), (1,8), (3,8), (0,9), (4,9), (1,10), (4,10)], [68]⟩⟩,
+  .edge ⟨633139, ⟨[(2,6), (3,6), (1,7), (2,7), (0,8), (3,8), (0,9), (4,9), (1,10), (4,10)], [68]⟩⟩,
+  .edge ⟨698627, ⟨[(2,6), (3,6), (0,8), (3,8), (0,9), (4,9), (2,10), (4,10)], [68]⟩⟩,
+  .edge ⟨590637, ⟨[(2,6), (4,6), (0,7), (2,7), (0,8), (1,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses027 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨592158, ⟨[(3,6), (4,6), (0,7), (1,7), (0,8), (3,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨44078, ⟨[(3,6), (4,6), (0,7), (2,7), (2,8), (3,8), (0,9), (4,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨786624, ⟨[(3,5), (4,5), (3,7), (4,7)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨330800, ⟨[(1,7), (2,7), (2,8), (3,8), (1,10), (3,10)], [130]⟩⟩,
+  .edge ⟨360501, ⟨[(3,5), (4,5), (2,6), (4,6), (1,7), (2,7), (1,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨606259, ⟨[(3,5), (4,5), (2,6), (3,6), (1,7), (2,7), (1,10), (4,10)], [68]⟩⟩,
+  .edge ⟨545096, ⟨[(3,5), (4,5), (0,7), (3,7), (0,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨397645, ⟨[(2,6), (4,6), (0,7), (3,7), (0,8), (4,8), (2,10), (3,10)], [68]⟩⟩
+]
+
+def witnesses028 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨200989, ⟨[(2,6), (4,6), (0,7), (1,7), (0,8), (4,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨422149, ⟨[(2,6), (4,6), (0,8), (4,8), (0,9), (3,9), (2,10), (3,10)], [68]⟩⟩,
+  .edge ⟨225621, ⟨[(2,6), (4,6), (1,7), (3,7), (0,8), (4,8), (0,9), (3,9), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨791648, ⟨[(3,5), (4,5), (2,7), (3,7), (2,8), (4,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨356909, ⟨[(2,6), (4,6), (0,7), (2,7), (1,8), (4,8), (0,9), (3,9), (1,10), (3,10)], [68]⟩⟩,
+  .edge ⟨356661, ⟨[(2,6), (4,6), (1,7), (2,7), (0,8), (4,8), (0,9), (3,9), (1,10), (3,10)], [68]⟩⟩,
+  .edge ⟨332062, ⟨[(3,6), (4,6), (0,7), (1,7), (0,8), (4,8), (1,10), (3,10)], [72]⟩⟩,
+  .edge ⟨332294, ⟨[(3,6), (4,6), (1,8), (4,8), (1,10), (3,10)], [72]⟩⟩
+]
+
+def witnesses029 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨394638, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (2,8), (2,10), (3,10)], [72]⟩⟩,
+  .edge ⟨550304, ⟨[(3,5), (4,5), (2,7), (4,7), (0,8), (2,8), (0,9), (3,9)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨26022, ⟨[(3,6), (4,6), (2,7), (4,7), (0,8), (2,8), (0,9), (3,9)], [72]⟩⟩,
+  .edge ⟨353584, ⟨[(1,7), (2,7), (0,8), (2,8), (0,9), (3,9), (1,10), (3,10)], [130]⟩⟩,
+  .edge ⟨353832, ⟨[(0,7), (2,7), (1,8), (2,8), (0,9), (3,9), (1,10), (3,10)], [129]⟩⟩,
+  .edge ⟨202837, ⟨[(2,6), (4,6), (1,7), (3,7), (3,8), (4,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨591520, ⟨[(2,7), (4,7), (1,8), (2,8), (1,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨362144, ⟨[(3,5), (4,5), (2,7), (4,7), (1,8), (2,8), (1,10), (3,10)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def witnesses030 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨789664, ⟨[(3,5), (4,5), (2,7), (4,7), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨197451, ⟨[(2,6), (3,6), (0,7), (3,7), (0,8), (1,8), (1,10), (2,10)], [68]⟩⟩,
+  .edge ⟨543749, ⟨[(3,5), (4,5), (2,6), (4,6), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨789509, ⟨[(3,5), (4,5), (2,6), (4,6), (2,8), (3,8)], [40, 528, 544, 1040, 1056]⟩⟩,
+  .edge ⟨330901, ⟨[(2,6), (4,6), (1,7), (4,7), (2,8), (3,8), (1,10), (3,10)], [68]⟩⟩,
+  .edge ⟨199830, ⟨[(3,6), (4,6), (1,7), (4,7), (2,8), (3,8), (1,10), (2,10)], [72]⟩⟩,
+  .edge ⟨3238, ⟨[(3,6), (4,6), (2,7), (4,7), (2,8), (3,8)], [72]⟩⟩,
+  .edge ⟨198939, ⟨[(2,6), (3,6), (0,7), (1,7), (0,8), (3,8), (1,10), (2,10)], [68]⟩⟩
+]
+
+def witnesses031 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨659752, ⟨[(0,7), (2,7), (0,8), (4,8), (2,10), (4,10)], [40, 528, 544, 1040, 1056]⟩⟩
+]
+
+def fixedBlockers : List (FirstCoverCocycleBlocker 11) := witnesses000 ++ witnesses001 ++ witnesses002 ++ witnesses003 ++ witnesses004 ++ witnesses005 ++ witnesses006 ++ witnesses007 ++ witnesses008 ++ witnesses009 ++ witnesses010 ++ witnesses011 ++ witnesses012 ++ witnesses013 ++ witnesses014 ++ witnesses015 ++ witnesses016 ++ witnesses017 ++ witnesses018 ++ witnesses019 ++ witnesses020 ++ witnesses021 ++ witnesses022 ++ witnesses023 ++ witnesses024 ++ witnesses025 ++ witnesses026 ++ witnesses027 ++ witnesses028 ++ witnesses029 ++ witnesses030 ++ witnesses031
+
+def cert : PackedFirstMixedCocycleCertificate 11 := ⟨facets, fixedBlockers.toArray, "BZaXAg_NALqPAAFZAAAyAEHlAAIfAACgAAKnAAG0ABOVAANLAACuAAPjAAEUAAvRAASHAAAkAAmFAAdJAAWBAAAuAAYDAAAUAAcbAAbdAAA8AAGcAABkAAlbAAgBAAAuAAidAAA8AAkDAAAUAAGcAABkAAuBAApDAAASAAtdAAsbAAA8AABkAAAAAAEQABNbABEFAA7JAA0BAAAuAA2DAAAUAA6HAA5dAAA4AAGcAAHwABDHAA-BAAAuABADAAAUABCdAAA4AAGcAAHwABMBABHDAAASABLdABKHAAA4AAHwAAAAAAEQAAA2ACyRABRHAAAkACBLABqBABVDAAACABXFAAAIABpdABgTABbhAAEaABdJAACWABfbAAA8AAD0ABibAAA8ABoJABlhAADgABnjAADkAAAmAAA6AAAAACAFABtDAAAUAB_dAB2TABxhAAEaABzJAACWAB1bAAA8AAD0AB4bAAA8AB-JAB7hAADgAB9jAADkAAAmAAA6AAAeAABCACxbACcTACFdAAA8ACRDACIFAAAUACQBACLhAAEaACNJAACWACPjAAFCAAEMAABCACbBACaFACVhAAEaACXJAACWACZjAAE-AAEMAAAAAAAeACqBACpJACghAADgACojACjDAAFCAClFAAE-ACndAAA8AAAAAAAmAAAMACwFACtDAAAUACvdAAA8AAAeAABCAAB4AEGbADtBADKLAC3DAAACAC5jAADkAC7FAAAIADJdAC-HAAA4ADEJADBTAACWADDhAADgAAAmADITADHhAAEaAAFIAAAKAAAAADsHADfJADOhAADgADQdAAA4ADYDADTFAAAUADVTAACWADXjAAFCAAAmADeFADbTAACWADdjAAE-AAAmAAAAADnjADiFAAE-ADkDAAFCADmdAAA4AAAAADrTADqhAAEaAAEMAAAMAAAOAEFFADwDAAAUAEEdADzHAAA4AEDLAD8JAD3hAADgAD5TAACWAD7jAADkAAAmAECTAD_hAAEaAEBjAADkAAFIAAAKAAAOAAAeAABCAAA2AGJdAEKnAAAGAEMfAAAEAFmFAExVAEQBAAAuAESLAACuAEUDAAAUAEkJAEXTAACWAEfRAEaHAAAkAEejAEdhAAEWAAAqAAFCAEjhAEijAAEWAAFCAAAqAEwhAErHAEoRAAAkAEqbAAA4AAA2AEvTAEujAAAmAAFCAAA0AAFWAEzDAAAUAFLbAFCTAE3JAACWAFBjAFABAE7LAAAIAE9HAAA4AE_RAAA8AAAOAAEGAAAoAFKBAFFLAAAIAFHHAAA4AFJRAAA8AAAOAAEGAFljAFWLAFRhAFQBAAAIAAEGAFVTAFUBAAAIAAEGAAAqAFcJAFbHAFaRAAAkAAA2AAB4AFkhAFjHAFiBAFhRAAAkAAA2AAEGAAB4AAE8AAAoAF4BAF3DAFqVAAASAFsLAAACAFyHAFvRAAAkAFxbAAA4AAA2AF2bAF1RAAA8AAAOAAB4AAAaAGIVAF7LAACuAGHjAGCJAF_TAACWAGBhAAEWAAAqAGGhAGFTAAAmAABEAAEOAAEQAABCAIdDAGMFAAAUAHCBAGPLAAACAGRVAAASAGlbAGYfAGVRAADOAGXHAABOAAAOAGkjAGfhAGcTAADcAGeJAAFGAAAMAGjJAGiTAACWAAAqAAE8AAAoAG1HAGoRAAAkAG0fAGvhAGujAGtnAAFQAAEKAAD2AGzJAGyTAACWAAFUAAHWAAAgAHBfAHAjAG7hAG6nAAFQAAFAAG_JAG-TAACWAAHYAAFgAAGIAAAiAHsRAHrVAHGLAACuAHYJAHJHAAAkAHTjAHMhAAEWAHOTAACWAHSbAHRfAADOAAAqAAHIAHXbAHWfAADOAAFwAAGIAHkhAHbHAAAkAHjTAHejAAAmAHibAHhfAADOAAFwAAGIAABEAHqfAHnHAAAkAHpbAADOAAFgAAG4AABCAIIbAHxLAHwVAACuAABCAIHHAH0fAABOAH-JAH9jAH4TAACWAH8hAH7VAAEWAABCAAAqAAFwAIGhAIFTAIEjAIDVAAAmAABCAAFwAABEAAG4AABuAIcfAIbjAIOLAINVAACuAABCAIWhAIVVAISJAAEWAIUTAAAmAABEAABCAIaJAIZTAACWAAFUAAHKAAHCAAAgAK1FAJuBAIhVAAAuAIjLAAAIAJRbAI-TAInJAACWAI3hAIqnAAFMAIwHAItfAABOAIvjAAFEAAAoAI2RAIzfAADOAI1jAAFEAAAoAAAOAI9fAI6HAABOAI8RAADOAAAOAAE8AJQJAJJhAJCjAAAsAJIfAJFHAABOAJHRAADOAAAOAAAoAJPfAJMHAABOAJORAADOAAAOAAAqAAAMAJhHAJURAAAkAJgfAJbhAJajAJZnAAEQAAEKAAD2AJfJAJeTAACWAAFUAAHWAAAgAJtfAJsjAJnhAJmnAAEQAAFAAJrJAJqTAACWAAHYAAFgAAGIAAAiAKeVAJxLAACuAKLJAKKjAJ1hAAEWAJ_RAJ4HAAAkAJ-bAJ7fAADOAJ9TAACWAAAqAACaAKHbAKCTAACWAKGHAKFfAABOAAAqAAFYAKJTAACWAAFUAAFCAKdhAKQTAKPjAAAmAAFCAKcfAKXbAKUHAABOAKWRAADOAAAKAKbHAKaRAAAkAAC6AACaAAAwAAFWAK0nAKzfAKqbAKjRAADOAKlHAABOAKpLAKojAADGAAFCAAAOAKyRAKtHAAAkAKxLAKwjAADGAAFCAACaAABQAAAeAAD-ALpfALonALPbAK6RAADOALIhAK9HAABOALDLALATAAFMALCJAAD6AAAKALFJAAD6ALHTAAFMAAAKALKHAABOALOJALNTAACWAAHOAAHMALZhALSTAAFMALUJAAD6ALYHALXRAAAkAAB0AADIALnRALcHAAAkALiLALhTALgJAACWAAFgAAHOALmTALlJAACWAAFgAAHOAAB0AABiAAAAAWGLALtVAACuAO3ZAM4FALxDAABGALzBAADEAMjdAL2nAAAYAL4fAAAWAMKHAL7RAAAkAL9bAAA4AMJjAMEhAMBJAAEMAMDTAAEcAAByAMIJAMHTAACWAAEqAAD6AADwAMahAMVjAMOTAAEcAMQJAAEMAMURAMTbAAA8AABOAAAKAMZRAMYbAAA8AABOAAGGAMiJAMdTAACWAMhRAMgbAAA8AABOAAGKAAD6AMzjAMmlAADkAMonAADAAMuJAMrTAACWAMthAAEMAAGQAMyTAMxhAAEcAAD6AAC-AM3lAM2nAADaAAGcAAFCANcnAM7dAAAYAM9lAADaAM_jAADAANPDANCBAAACANKbANJfANGHAAC2ANIRAAA2AABMAAFwANOHANNRAAAkAAD2AAFkANbfANWbANTHAAC2ANVRAAA2AAHQANaRANZHAAAkAACmAAD2AAAAAN-fANflAAAcAN9DANiBAAACAN2HANtTANmJAACWANobAAC2ANsjANrhAAEcAAD6AAEQANvbAAC2AN1hAN0jANzJAAEMAABcAAEQAAEiAN8RAN5dAAAWAN7bAAA2AAEIAABMAAEyAOODAOBBAAACAONjAOIhAOFTAAEcAOHJAAEMAABcAOMJAOLTAACWAAEiAAD6AAEQAO2lAO1dAOghAOZHAOURAAAkAOWbAAA4AOYjAADkAADwAObjAADkAOfRAOebAAA8AABOAAGGAOoHAOjjAADkAOnTAOmJAACWAAD6AAAmAOwRAOvJAOsTAACWAOujAADkAAAmAAD6AO0JAOzTAACWAAGKAAD6AAAAAAAaASbJAQghAPtBAO8DAAACAO-lAADgAPQnAPBFAAEOAPDdAADeAPPfAPKRAPHbAAEEAPJHAAAkAACmAPOHAPNbAAD0AAB0AACKAAAAAPsFAPhRAPUTAACWAPWHAAAkAPcbAPZfAAESAPbjAAEMAAAoAPgfAPfdAABqAAEIAABOAPjjAAEMAPrfAPqHAPndAABqAPpbAABoAAD2AACKAAAoAAEyAQLRAPwlAADgAP8nAPzjAAEMAP7fAP2bAAEEAP6DAP5FAADqAABCAAFCAAAoAQKDAP_jAAEMAQJFAQIfAQDbAACSAQFHAAAkAQHdAAAAAAEIAAAoAABCAAEGAQNjAAEMAQPlAADgAQfFAQeDAQTnAADqAQZbAQYHAQXfAABgAAAoAACKAQdfAQcdAAAAAAD2AAAoAAFCAABCARSRAQjTAACWARRjAQmlAADkAQ2DAQpBAAACAQ1FAQsnAAD8AQ0fAQvbAACSAQxHAAAkAQzdAAAAAAEIAAAqAABCARQFARDBARCfAQ7bAAESAQ9dAABqAQ_HAAAkARBnAAEQAAEIAAAqARHdARGnAADiAAEGARPnAROfARLHAAAkARNbAAECAAEAAAAeAAD-AAHOAAAmARmBARVTAACWARljARYlAADkARaDAAACARkFARjfARiHARfbAABoARhdAABqAAFUAACKAAAqAAHOAAAmASaFAR5dAR4HARrbAAA4AR3fARuDAAAAAR0jARxlAADkARznAADiAAEGAR2TAACWAAAmAAA2AACKASRbASGDASFHAR-fAABgASATAACWASEjASDlAADkAAAqAAAmAACKASQnASPfASOHASLjAABkASNTAACWAAAmAACKAAAeAAD-ASZDASYfASVlAAAaASXTAACWAAFUAAAgAABQAABCATrRATShATRTASgHAAAkASijAAEcATCBASvbASmlAAEaASufASpFAAESASrnAAEqAStDAAACAAEyAAAoAS3nASyFAAE6AS0DAAACAS2dAAEwAACmAS5DAAACATBdATAfAS9FAABqAS_lAAEaAAEyAABOAAEIATElAAEaATQDATPFATOfATJdAAAAATLbAACSATNnAAEkAAEIAAAoAABCAAFCAABKATqjATVlAADkATdDATcnATZFAAD8ATbBAAACAABCAAD6ATpFATonATnfATibAAECATkdAADiATmHAAAkAAFgAAFyAAD6AAFaAAE4AWFHAVGbAUXBAUCjATxDAAACATzlAADkAT7FAT2fAABoAT6hAT5TAAEcAABKAAFyAUBhAUAnAT_TAAEcAABKAAEyAAFaAUWhAUPfAUGFAABoAUOTAUJDAAACAULlAAEaAUNnAAEeAAEyAABKAURDAAACAUVlAUUTAAEaAABKAAAoAAE4AUvjAUalAADkAUknAUjFAUedAAA4AUgfAABkAUiDAAD8AAAeAABCAUuDAUtFAUofAABgAUshAUrTAAEcAABKAAD6AABCAAEGAVFFAU6DAUzfAABgAU5hAU4TAU3lAAEaAAAoAABKAAE4AU8dAAA4AVEnAVDfAVCTAVBhAAEeAAE4AABKAAAeAAD-AABCAWEfAVvFAVinAVRjAVMDAAD8AVOBAAEQAVQdAADiAABQAVXDAVUdAAAAAVWlAAAaAAD2AVhTAVcBAVbhAAE6AAE4AVgdAVfhAAEwAAE4AABQAABKAVudAVlDAAAAAVthAVoBAABqAVslAVrTAAEaAABKAAEGAAD6AAEKAWDBAVyDAAACAWCdAV9hAV8TAV3jAAEcAV5lAAEaAV7nAAEwAAEyAABKAWBjAWAlAADkAAFaAAE4AAB0AABCAAA2AACKAbMZAY1fAWKlAAAcAWMdAAAWAW4DAWPFAABGAW3BAWkHAWTbAAC2AWVVAAASAWXRAAAkAWfhAWejAWbJAAFGAWdTAADcAAAMAAD2AWjJAWiTAACWAAFUAAHWAWmVAAASAW2RAWpbAAA2AWxhAWwjAWtJAAFGAWvTAADcAAAMAAGIAW1JAW0TAACWAAHYAAFgAAAOAAAIAYknAXpbAW8HAAC2AW-RAAA2AXWFAXDBAXCVAABCAAAOAXNJAXGTAACWAXMhAXLVAXKjAAEWAAFCAAAOAAFYAXVhAXUTAXTVAXSjAAAmAAFCAAAOAAAKAAFWAXojAXfJAXeVAXbTAACWAXdhAAEWAAFcAAAOAXnTAXmBAXlVAXkhAAAmAAFaAAAOAAAIAAAKAAFeAYLBAX0FAXtjAAEQAXvVAABCAXzHAXyRAAAkAAD2AAGIAYKHAX3RAAAkAYBJAYAVAX7TAACWAX_hAX-jAAEWAAFeAAFUAAHUAYJVAYIhAYHTAYGjAAAmAAFeAAC0AAFaAAHUAACmAYjHAYORAAAkAYYJAYXVAYWjAYTTAACWAYVhAAEWAAFUAAFCAABQAYiFAYhVAYghAYfTAYejAAAmAAFCAAC6AAFWAABQAAAIAACaAY0BAYzFAYoVAABCAYuHAYrRAAAkAYtbAAC2AAHSAYyRAYxbAAA2AAEIAAAOAABiAAC4AZZnAZCFAY5DAABGAY7dAAAYAY9lAADaAZBBAZAjAAEQAAF2AACwAZElAADaAZGdAAAYAZYDAZXBAZKVAAASAZShAZRjAZOJAAFGAZQTAADcAAAMAAF2AZWJAZVTAACWAAHeAAFyAAAIAAAAAaNFAaMjAZ3hAZeDAABGAZmBAZhJAAHaAZjVAABCAZlTAADuAAAMAZ2dAZ1lAZqJAADgAZwRAZtHAAAkAZvbAAA8AABOAZyTAAEaAZ0VAAEUAAAMAAE0AACwAaLJAZ6TAACWAaKVAZ9DAABGAZ_BAABCAaJdAaERAaDlAAEUAAE0AaIHAaHbAAA4AAEqAAGKAACwAAHcAAD6AADGAbLBAaeDAadjAaSVAAASAaYhAaVJAAFGAaXTAADcAAAMAacTAabJAACWAAD6AAHcAADGAbKlAbJdAa0hAarHAakRAAAkAamJAADgAaoTAAEaAaqbAAA4AAByAazbAauRAAA8AayVAaxjAAEUAADGAAAOAABOAa-bAa3RAAA8Aa5HAAA4Aa9TAa8JAACWAAD6AAGKAbIHAbBRAAAkAbHVAbGJAbFTAACWAAEqAAD6AABWAABOAAAAAAAaAAAIAg-VAeRjAcsBAbRDAAASAbTlAAEUAcTFAbWnAAEQAb2JAbnRAbaHAAAkAbcTAACWAbibAbffAABaAbhhAAEWAAAqAbmfAbldAAB-AAEIAABOAbpTAACWAbxbAbwHAbtfAAEYAbvhAAEWAAAqAACKAb1fAb0dAAB-AAEKAAA2AcGfAb_HAb6bAAEYAb-TAb9hAAAmAAD6AABKAcFRAcCdAAB-AcEbAABaAAEIAACKAcShAcNRAcKHAAAkAcMTAAAmAABKAcRbAcQTAAAmAABKAAA2AAD6AcnhAcYdAcXnAAEuAAEyAcmfAclnAcgbAcdHAAEgAcfRAADwAACKAciJAAEWAckTAAAmAABKAABiAAAAAcrJAcqTAACWAAHOAAFaAeEJAdXRAcwHAAAkAdEbAczdAAA8Ac1hAAEWAc_DAc-FAc5fAACSAc7lAAEUAc9TAACWAAAqAAAIAdDfAdCnAADwAAC4AACwAdGhAAEWAdWFAdPDAdKnAAEmAdOfAdNdAAAAAAEIAABOAdVdAdSlAAEUAdUnAAEuAAE0AACaAAAIAdZhAAEWAeDHAdsbAdddAAA4AdnDAdmFAdhfAABgAdjlAAEUAdlTAACWAAAqAAAIAdrfAdqnAAEgAAC4AACwAd4dAd3FAdwnAAEuAd2fAdzDAAAAAd1lAAEUAAE0AAA2AAAIAeCDAeBfAeAFAd9lAAAaAd_TAACWAAFUAAAIAAAgAAEsAACKAeQTAeHhAAAmAePnAeKlAAEUAeOFAeNDAAEmAAFWAAAIAAD6AABKAgLBAfeHAe3JAeWTAACWAeYRAAAkAeufAejFAeinAeddAAB-AeflAACGAehhAAEoAADmAADGAelDAAASAetlAeobAAGeAesdAerhAADgAADmAAB0AAFeAe2hAe1nAeyFAAEoAe0lAADgAAF2AADGAADmAfdhAe6RAAAkAfOfAfDFAfCnAe_DAAASAfBTAAEiAABKAADGAfFDAAASAfNnAfMTAfJbAAEeAfLdAAEwAAB0AABKAADGAfcbAfbnAfUFAfTTAAEiAABKAfWDAAASAfalAfZTAAEaAABKAAAaAADGAAA2AAEMAgKnAf1FAfmhAfjTAAEiAflJAAEoAABKAfwfAfpdAAB-AfrlAACGAfvTAfuJAACWAAEMAADmAf0TAfzlAAHmAAF2AADmAgBTAf4DAAASAgAlAf7hAAEaAf_RAf-JAACWAAEMAACKAAFeAgJhAgIJAgFDAAASAgHlAADgAAFeAABKAADmAADGAg9FAg8nAgjDAgUhAgRJAADqAgTTAAEkAABKAgefAgXdAAAAAgZlAAAaAgdTAgcJAACWAAEMAADmAgiTAghJAACWAAEMAADmAg1JAg0lAgnhAADgAgrRAgqTAACWAADmAgzHAgwbAgvTAACWAADmAgyTAACWAADmAACKAAFCAg7TAg6lAg5hAAEaAAEMAAFCAABKAADGAAAIAACCA8RlAtaDAj5FAhEfAAAaAhGnAAEyAisPAiFLAhKBAAAIAhMVAAHsAhmhAhPTAAEaAhbRAhSHAACoAhUJAAFaAhWZAABGAhabAhZdAAA8AACsAAA6AhdJAAFaAhfZAABGAhlbAhkHAhjdAACmAACsAAAKAAA2Ah0RAhpHAACoAhvJAhsTAABmAhujAAFeAAAmAhzbAhydAAA8AADeAAD0AiCbAh7JAh4TAABmAh6jAAFeAAAmAiBdAh-HAACmAiAjAAFeAAFIAADeAiEZAABGAAA2AiHZAABGAidRAiKHAACoAiYVAiNjAAEUAiTJAiSbAiRdAAA8AADiAABkAiXbAiWdAAA8AADiAABkAicbAibdAAA8AAB8AAB4AirbAimdAihHAACmAiljAikVAAEUAAAOAAHwAiqVAipjAAEUAADiAAB8AAA2Aj4dAjZbAiwRAAA8AjWHAjHLAi0VAACYAi-hAi3TAAEaAi5BAACaAi7JAAFgAi9ZAABGAABKAjGJAjBBAACaAjDTAABUAjFjAAGIAAAmAAD6AjNTAjKhAAEaAjMJAABUAAD6AjRVAjQjAAEUAADGAjVhAjUJAAFgAAAMAAHcAjYZAABGAACKAjbZAABGAj3HAj2RAjxLAjqJAjhhAAFiAjjVAAAOAjlBAACcAjnTAAAKAjpjAAGEAAAmAjsjAAGEAjwhAjvTAAEaAABKAAD6Aj1jAj0VAAEUAACCAADGAAA2AABOAAAEAppBAnEdAj9VAAASAllLAkqPAkBnAAC4AkDfAACwAkZRAkGHAACcAkOTAkJhAAEaAkLJAAA-AkNbAAA8AAD0AkQbAAA8AkWJAkThAAFWAkVjAAFCAAAmAkYZAADWAAA6AkbjAAFCAkpbAkeHAACaAkkJAkhTAAA-AkjhAAFWAAAmAkoTAknhAAEaAAFIAAAKAADwAlAhAktTAAEaAkvJAAFWAk_ZAkyfAAAWAk0nAAAYAk6HAk3RAACcAk5bAACaAAByAk-RAk9bAAA8AABOAAAKAABKAlYZAlDfAAAWAlFnAAAYAlPHAlIRAACcAlKbAACaAlOTAlNJAAA-AAD6AAEqAlXJAlSTAAA-AlWRAlVbAAA8AABOAAGKAAD6AlajAAFCAlkJAlfRAleTAAA-AAAmAljHAliTAAA-AAAmAACKAAE4AmFZAlofAAAWAlqnAAAYAlsjAAFCAl-RAl3hAlwbAAA8Al2HAlzJAAFiAl1PAACKAADGAABkAl9PAl6HAACKAl8bAAA8AABkAADGAmEHAmDbAmCPAACkAADGAADwAAAOAnDPAmmRAmZTAmKhAAEaAmMbAAA8AmSHAmPJAAAKAmRjAAFCAAEMAmYfAmVJAABeAmXjAAFCAAEMAAB4AmbbAAA8AmdjAAFCAmlJAmkhAmhHAAFiAmjfAAFyAAB4AAAmAAAMAnCHAm3TAmqhAAEaAmwbAmtJAABUAmvjAAFCAAEMAm2fAmzJAABeAm1jAAFCAAEMAAA2Am5jAAFCAnBhAnAJAm9bAAFgAm_fAAFyAAA2AAAMAAAmAAAOAACCAo0LAn9PAnIZAADWAniRAnLHAACcAnVJAnOhAAFWAnQVAAASAnSjAAFCAnUTAAA-AAAmAnXjAAFCAnhbAnafAADMAncnAAE0AngTAnfhAAEaAADeAACsAAA4AnknAAE0AnwJAnnhAAFWAnvbAnqTAAA-AnsjAAFCAnuVAAASAAAmAAEKAn8bAnzjAAFCAn7HAn6hAn3TAAEaAn5fAABOAACsAADeAAG8AAEKAodJAoAhAAFWAoQHAoDRAACcAoHZAoGfAAAcAAAEAoPbAoKVAAASAoMjAAFCAoOTAAA-AAAmAACMAocnAoTZAADaAobbAoWVAAASAoaRAoZfAAFqAAAEAACKAAA4AAAGAoznAogZAADaAooRAojHAACcAonfAombAAFqAAA4AAAEAoyTAoxbAosjAAFCAouhAAEaAowVAAASAAE4AACMAABKAAAGAo2VAAASApOZAo5nAADaApNPApATAo9fAAAcAo_jAAFCAADiApMhApHRApEfAAAcApGjAAFCAADiApLJApKjAAFCAADiAAAMAAGkAAAGApoPApnfApiRApZJApUhAAFyApWTAABwApYjAAFCAAAmApbjAAFCAphhApeHAAFsApgbAAFqAAA4AAEMApmHAplbAABOAABAAAAOAAB8AACCArjZApsfAAAcApunAADaAq8PAqfLApyVAACCAqGTAp1hAAEaAp3JAABKAp_HAp6RAACKAp-bAp9dAACkAADeAABaAqFRAqEbAqDdAAA8AADeAAD0AAGUAqehAqTRAqKHAACKAqOJAqNjAAEMAAEQAqSbAqRdAAA8AACqAACIAqdbAqYJAqXjAAEMAAEQAqcHAqbdAACkAACqAAAKAABaAAEiAq7dAqybAqjHAACkAqlRAAA8AqrTAqohAAEaAqqJAABKAAEOAqxhAqwVAqvjAAEUAAEQAAAOAAGuAq6HAq1RAACKAq5VAq4jAAEUAAEQAABaAABoAABqAridArhLArCVArBjAAEUAAEQArURArLhArIHArHjAAGEAAEQArKbAAA8AABOArTJArSTArPHAAAKArRbAAA8AABOAAEiAAD6ArgHArfbArchArZJAAFgArbTAAEaAABcArejAAGIAAEQAABaAABMAAAIAAAEAtZVAsiLArrPAronAAHgArqjAAEUAAEQAr5dArujAAEUAr0hArxTAAEaArzJAAG2AABKAr4JAr3TAAAMAADuAAAsAsNRAsEJAr9HAAAOAsDbAsAhAAG2AsCfAAFqAAAEAAA4AsGjAAEUAsMnAsLTAsKhAAEaAAAsAABKAAAGAshbAsYJAsRhAAG2AsXnAsUjAAEUAsWTAAAMAADuAAAGAsgnAsfTAschAAEaAsejAAEUAAAsAABKAAAGAACMAskjAAEUAtYPAs9RAs4JAstfAsqTAABwAsshAAFyAADuAs3dAs0HAsxhAAFiAszTAAAKAADuAs2bAAA8AABoAABqAs8hAs7TAAEaAABEAAEMAtXHAtSdAtNJAtGhAtDbAAFgAtFfAAFyAAA2AtMTAtJfAABeAtLbAABUAAA2AADuAtRhAtQTAAEaAABEAAEMAtWbAtVfAABOAABqAAB2AABuAAAIAABCA3udAxrZAtefAAAWAtgnAAAYAvYbAuPHAt6LAtlVAACYAtnPAACkAtzhAtqRAAA8AtsJAAFgAtwBAtvFAACeAAAUAtyTAAEaAACiAt5FAt2BAACeAt4jAAGIAAFQAAAUAt8PAACkAuOjAuFhAuATAAEaAuCVAAEUAuEJAAFgAAAMAuNFAuIVAAEUAuMJAuLTAABUAAHcAAD6AAAUAADGAuRRAAA8AunVAuUjAAEUAuiLAuXPAACCAudhAucBAubFAABCAAAUAAFQAuhBAugFAABCAAAUAAFQAumBAulFAABCAAD8AAACAvXBAu-TAuzPAuyLAutFAAAIAuvhAAEaAuxJAABKAADqAAAOAu9jAu2hAAEaAu8FAu7JAu6LAABEAAAOAAD6AAAUAAGGAvOhAvNLAvIFAvHJAvEPAAAIAvGjAAEMAAGGAAAKAvMjAvLJAAEMAAAKAADoAAAOAvWjAvVPAvUFAvTLAAAIAAAOAAGaAAGKAAAmAABIAw2PAvjVAvcLAACCAvejAAEUAviFAvhBAABCAAACAAD8AwPHAvmRAACKAvyTAvphAAEaAvrJAABKAvxBAvwLAvvFAAAIAADqAADyAAGSAwEFAwDhAv8BAv3LAAAIAv7JAv6jAAAsAADwAAAMAwCJAwBLAwAjAAEMAADwAAACAACiAAEqAwOBAwNJAwMjAwLLAwKhAAEMAAEqAAD4AADwAADUAABaAwhBAwgFAwTLAAAIAwbhAwWTAAEaAwaJAwZjAAAsAABkAAAMAwfJAweTAABKAAGmAAD0AABgAw1RAwqTAwpjAwmhAAEaAwoJAABKAAD0AAGWAw0hAwzLAwyFAwxJAwwjAAEMAAGWAACiAABgAAACAAGYAABIAxqFAxfjAw6VAAEUAxKRAxJHAw-LAAGEAxEJAxBhAAFiAxDTAAAKAAHcAxITAxHhAAEaAAD6AAAMAABOAxUhAxTBAxOTAADuAxSJAxRLAAEMAABWAAByAABYAxeJAxdHAxcLAxbBAxaTAABEAAEqAABYAABWAABOAAD6AxpBAxoLAxjVAABCAxnRAxmHAABuAABOAADwAADGAAFQAAAUAz9VAzSPAylLAxwnAAAQAxyfAADQAyMbAx1HAACYAx3RAAA8AyLFAyCJAx7hAAG2Ax9BAAAIAx_TAAAMAyBjAAEUAAHiAyKTAyFhAAEaAyHBAAAIAyJjAAEUAAFGAAAKAABsAyaJAyPhAAG2AyZRAySHAAAOAyYFAyVBAAAIAyXjAAEUAAGWAABgAAA2AyeHAydRAAAOAAA2AykFAyjTAyihAAEaAAD0AAA6AABgAynjAAEUAy5FAy4BAyrfAAB-AytnAAHkAyzHAywRAABMAyybAADSAAA2Ay3RAy2bAAA8AABkAAHwAAACAzBhAzAnAy9TAAEaAy_JAAD6AADKAAD8AzRJAzQTAzFfAABeAzLHAzIRAAAKAzKbAABUAAA2AzPbAzORAAA8AABsAABgAAGCAAEMAzUjAAEUAz8FAztBAzYfAAB-AzanAAHkAzsLAzhbAzeHAACYAzgRAAA8AACKAznJAzmRAzlHAAAOAABOAAA2AzrHAzqRAAAOAAA2AABOAADGAz1hAz0LAzxTAAEaAzzJAAG2AABKAAACAz7LAz6JAz5TAAAMAAGMAAFGAAACAAAUA2zPA1gHA01JA0OfA0DTAABeA0FhAAFyA0NjA0ILAAF2A0MBA0LFAAFwAAFuAAACAAAmA0iRA0RhAAFiA0XLA0UjAAGEA0WTAAAKAAAmA0hFA0abAAA8A0gBA0djAAFoA0fTAAAKAAAmAAACAAFuA00bA0lhAAFgA0rLA0ojAAGIA0qTAABUAAAmA0zFA0yBA0vjAAFkA0xTAABUAAAmAAACAAFuAAA2A1PLA0-jA05RAAGEA07bAAGIA09fAAF2AAA2A1KhA1BTAAEaA1JFA1GbA1FBAAAIAACiA1IBAAAIAACiAADKA1OFA1NBAAAIAAFGAAF0A1fFA1eBA1ZjA1URAAFoA1WbAAFkA1YfAAFwAAA2A1dhA1cTAAEaAAAMAAEMAAACAAFuA2SFA15BA1kLAAAIA14RA11fA1uTA1phAAEaA1rJAABeA1tjAAFwAAEMA1wjAAFwA10JA1zhAAFyAAAmAAAMA13bAAA8AAB4AAAOA2RRA18bAAA8A2QfA2HJA2ATAABeA2ChAAFyA2GLA2FjAAF2AAAmAAACA2PLA2KjAAF2A2OTA2NhAAEaAAFGAACiAAACAAB6AABIA2yRA2hTA2WbAAA8A2gfA2ZJAABeA2bhAAEaA2fLA2ejAAF2AAF0AAFuAABgA2xJA2wLA2phA2mfAAFyA2obAAA8AABgA2vjA2sbAAA8A2ufAAF2AABgAAAmAAFuAADKAABsA3tBA3sLA3rFA3MhA25TAAEaA3LJA3EHA29bAAFgA2_jAAEMA3BRAAFiA3DfAAG4AAA2A3GfAAG4A3KRA3JbAAA8AABOAACKAABKA3ajA3PfAAFwA3VHA3SRAAGEA3UbAAGIAAA2A3ZRA3YbAAA8AABOAACKA3qJA3pTA3efAACAA3kRA3hHAAAKA3jbAAA8AABOA3oHA3nbAABUAAA2AACKAAAmAAE4AAAUAACCAACEA60fA6VnA3yZAAAcA5aPA4ZLA32VAAHgA34jAADGA3-JA37hAAD6A39TAABwAAAmA4QHA4LTA4CRAAFsA4IBA4FFAAAIA4HbAABOAAB0A4KbAABOAABQA4PBA4OFAAAIAADKAACiA4URA4TbAAFqAAA4A4YBA4XFAAAIAABsAABIA5ZBA4-FA4dVAACGA4tJA4ghAAD6A4mRA4jHAAFsA4lbAAFqAAA4A4ojAAEQA4sHA4rTAABwAAAmAAAOA41RA4wjAAEQA40TA4zhAAEaAAEMAAAMA43jAAEQA49HA48TA47bAABOAABAAAAMAAAOA5ORA5HJA5ChAAD6A5EHAAFsA5GbAAFqAAA4A5NTA5KHAAFsA5MbAAFqAAA4AADKA5YHA5VJA5ShAAD6A5UbAABOAAB0A5XbAABOAAB0AABsAAACA6UFA5tBA5eVAACGA5sLA5hjAAEQA5nJA5khAAEOA5mTAACOAAAmA5rTA5qhAAEaAAE4AABKAACCA6TVA5-RA59LA5yjAAEUA54hA51JAAG2A53TAAEaAABKA58JA57TAAAMAAGMAAFGAAACA6SbA6JTA6ChAAEaA6ILA6FjAAEUA6HJAAAMAAFGAAACA6LjAAEUA6RhA6QJA6PHAAD0AACKAABKAAGMAACMAACEAAAUA6zPA6YZAAAcA6yFA6rBA6cLAAAIA6kRA6fVAACGA6hHAAFsA6jbAAFqAAA4A6mVAACGA6qHA6pbAABOAABAAAAOA6xLA6wVA6vjAAEUAAGcAAD-AAACAABiAAAGA8QPA8PFA7qBA7XVA66nAAHmA68ZAABCA7KRA6_HAABMA7FJA7CLAAAIA7EjAAEUAADiA7JhA7ITAAEaAACsAADeA7WbA7RJA7OLAAAIA7QjAAEUAADiA7VTA7UhAAEaAADeAACsAAAgA7ZLAAAIA7pZA7cnAADaA7khA7jjA7gTAADuA7iJAAAsAAAMAADiA7oJA7nTAABKAAGkAADeAAB8A7yVA7xLA7unAAHgA7wjAAEUAAGcAAACA8OZA71nAADaA8NLA8IhA75TAAEaA8BHA78RAACKA8AJA7_jAAEMAAGcAACiA8HbA8GJA8FjAAEMAAGcAACiAAA4A8MJA8LTAABKAAGQAADeAAACAAAeAAAAAAAEBRNPBHELBCzDA-mdA83BA8YVAAASA8aZAADWA8cnAAC4A8efAACwA8ybA8hHAACaA8pTA8kJAAA-A8ojA8nhAADcAADgAAAoA8xhA8wjA8tJAAEMA8vRAAA8AAAKAAAoAAAqA82RA81HAACcAAGeAAA2A9jVA86nAAAQA88FAAHsA8-fAADQA9ijA9RhA9CZAACCA9IHA9FRAAAOA9HbAACYAAA2A9QbA9LJAAEMA9NRAAA8A9PTAAAmAAAKAAGeA9ZHA9UZAACCA9WRAAAOA9YbAACYAAA2A9hJA9cTAAAMA9gRA9fZAACCAAAqAAFSAADgAAEQA-BFA9mZAABGA9ofAAAAA9qnAABiA98bA9tHAACmA9vRAAA8A97jA92TA9zJAABmA91hAAF6AADgA96hA95JAAEMAAAKAAAqAAAoA-ARA9_HAACoAAGeAAA2A-lZA-EnAAAYA-GfAAAWA-kjA-XhA-SbA-LHAACkA-NJAAEMA-PRAAA8A-RTAADmAAAKA-WHA-VRAACKAABaAAGeA-fbA-aHAACkA-eJA-dTAABKAAEiAADgA-jHA-iRAACKAABaAAGeAAEQAABCA_2FA-pVAAHsA_LHA-sRAACoA-uZAABGA--bA-xfAABOA-5hA-4jA-1JAAEMA-3TAAF6AACsAAAoA-9JA-8TAABmAAAqAADgA_KjA_FhA_CJAAEMA_ETAAF6AACyA_JTA_IJAABmAADgAAFUAAD2A_jJA_OTAABmA_ahA_RjAAEMA_ZbA_UZAABGA_YRA_XfAACSAAAoAADsAAA4A_iRA_hbA_efAACSA_gZAABGAAAqAAA4AAFSA_1hA_mZAABGA_0bA_vjA_qTAAF6A_uRA_tfAACSAACsAAAKA_zRA_yfAACSAAAoAADsAAA4AADgBBEZBAXHA_6RAACKA_8BAADWA_-VAACCBASjBAJJBAChAAEMBAETAABKBAIbBAHnAADGAAEiAAFUBARhBAMTAADmBAQbBAPfAABOAACqAACyAADgBAWbBAVfAABOAAFwAAD2BAvJBAaTAABKBAcVAACCBAmjBAfhAAEMBAlbBAiBAADWBAknAADGAAEiAAA4BAuRBApBAADWBAtbBAsfAAA2AAFwAAA4AADsBBDhBAyVAACCBBCbBA1BAADWBA9jBA4TAADmBA8RBA7fAAA2AACqAAAKBBBRBBAfAAA2AAFwAADsAAA4AADgBB0RBBLHBBIBAACcBBKVAAAOAABCBBzbBBiBBBPfAADMBBZJBBSTAAA-BBYhBBVjAAEMBBXVAAASAAAoAAAqBBhhBBgTBBdVAAASBBfjAADcAAAoAACsAADgBByVBBlfAABWBBxjBBshBBpJAAEMBBrTAAAmAACsBBwJBBvTAAAMAAAqAADgAAFwAABCAAA4BCgbBCTjBCGhBB5nAADGBB7JAAEMBCBTBB-BAADcBCAVAAAmAABCBCFHBCEfAABOAACsAAAKBCSJBCNTBCKBAAA-BCMVAAAMAABCBCRHBCQfAABOAAAqAAFSAADgBCbBBCWVAAASBCaHBCZfAABOAAAoAADsBCfHBCefAABOAAFwAAG-BCyfBCtjBCmhBClnAADGAAEKBCsJBCrTBCqnAADGAAEKAAFUAADgBCxBBCwVAAASAAD2AAHCAAAgBEtdBDqnBC3VAAAQBC5ZAAAYBC7jAADGBDXhBDKHBDJfBDAbAABOBDCTAAEwBDIBBDFFAAAIBDHJAAD6AADKAAFCAAAoBDWBBDVfBDOJAAD6BDURBDRTAAEwBDTFAAAIAADKAADsAAAoAAFCBDbFBDaBAAAIAAFCBDpTBDiHBDhJBDgfAABeAAAaAADgBDoRBDnfBDmJAABeAADgAAAaAABsAAAmBEsFBDtBAAAIBENVBDwfAADQBD4HBDzZAACCBD1RAAAOBD3bAACYAAA2BEMbBEDJBD8TAAAMBEAhBD_jAAEMAAFCBECRAAA8AAFSBELhBEKjBEHTAAAmBEJRAAA8AAAKAAFCAADgAAGeBErZBEkHBERbAACkBEdJBEUTAABKBEcjBEXRAACKBEZfAAAWBEbhAAEMAAEqAAFCBEjhBEijBEhTAADmAACiAAFCAADgBEqRBEnfAAAWBEpbAAA8AAGeAABIAAEGAAEyBF5FBEwBAAAIBFoVBFnjBFKhBE1TAAAmBE3JAAEMBFBHBE6RAAAOBFAbBE9fAABOBE_ZAACCAACsAACyBFJbBFIRBFFfAABWBFHZAACCAACsAAAKAAA4BFaHBFNRAAAOBFZJBFQZAACCBFWbBFTfAABOBFVTAAAMAAAqBFYTAAAMAAFUAADgBFmJBFdTAAAMBFlbBFkRBFhfAABWBFjZAACCAAAqAAFSAAA4AADgAAFCBF4jBFrnAADGBF3ZBFyJBFvTAABKBFxhAAEMAAGQBF2hBF1TAADmAACiAADeAAD-AAFCBHDnBHCfBGhHBF-bAABOBGURBGBjAADGBGJJBGETAAAKBGGZAACKBGIhAAD6AAHOBGThBGMVAAAOBGSBBGPTAAGKBGRZAACKAADKAAFCAADgBGgZBGbJBGYVAACCBGajAADGAAD2BGdVAACCBGfjAADGAAD2AAB0BG1RBG0bBGlVAABWBGtJBGoTAAByBGqhAAD6BGsZAAA2AAHOBGvZAAA2BGzhBGyTAAEqAADKAADgAAA4BHBZBG8JBG5VAACCBG7jAADGAADsBG-VAACCBHAjAADGAADsAABsAAAAAABiBLMdBI9DBHmFBHJnAABiBHLZAABGBHlVBHOfAAAABHgbBHRHAACmBHTRAAA8BHfjBHaTBHXJAABmBHZhAAAmAADgBHehBHdJAAHqAAAKAAAqAADkBHkHBHjRAACoAAA2AAGeAAHGBIenBHpZAAAYBHtVBHsjAAEuAADkBIDhBH4HBHxTAAEwBHzbAAEIBH3BBH2jAAGcAADkAABCBICRBH7bAAA8BIBfBH-TAAEwBIAJAAD6AAAMAAB4AAAOBIdjBIQfBIPTBIMHBIJbAABOBILJAABeAADgBIOBAAGcAABCAAGgBIYbBIXJBIUHAAEIBIWRAAA8AAAOAADgBIcHBIbRAAFmAAA2AAB4AADkBI8BBIhVAAASBI7ZBI0RBIlbAAA8BItJBIoTAABKBIshBIrjAAGiAADkAAGgBIzhBIwHAACKBIyfAAAWAAGeAADgBI6HBI3bAACkBI5fAAAWAAGOAAAOAAHGAAE2BKNnBJAZAAAYBKMBBJlVBJEFAAHkBJUhBJNHBJIRAAFmBJKTAAEwBJMJAAD6AADKBJTfBJQTAAEwBJSJAAD6AADKAAAaBJkTBJfHBJeJBJZRAAAKBJbbAABUBJdfAABeAAAaAADgBJjfBJiJAABeAADgAAAaAAHOBJ3hBJsHBJpTAAEwBJrJAAD6AAAMBJ2RBJzfBJwTAAEwBJyJAAD6AAAMBJ1bAAA8AAB4AAAOBKLTBKCHBKBJBJ8bAABUBJ-RAAAKBKAfAABeAAA2AADgBKGfBKFJAABeAADgBKKFBKJjAAEQAAAoAAAaAAGgAAACBLLFBLKBBKvVBKSfAAB-BKaHBKVZAABCBKXRAABMBKZbAADSAAA2BKujBKlhBKeJAAAsBKgTAAAmBKkbBKjRAAA8AAAKAAGeBKtJBKoTAABcBKsRBKrZAABCAAAqAAFSAADgAADkBLJZBLCRBKzbAAA8BK7JBK2TAABKBK6hBK5jAAAsAADkAAGgBLBhBK-fAAAWBLAHAACKAAGeAADgBLIHBLFfAAAWBLHbAACkAAGOAAAOAAHGAAACAAEyBOiDBNHVBNGjBL_FBLohBLTJAAHqBLVTAAAmBLfRBLYHAACoBLebBLbfAACSBLdZAABGAACsAAA4BLhZAABGBLnbBLmHBLlfAABOAACsAAAKAACyBL-JBLrTAABmBL1RBLuHAACoBL0bBLxfAACSBLzZAABGAAAqAAA4BL3ZAABGBL9bBL8HBL7fAABOAAAqAAFSAAFUAADgBMBBAAASBMlhBMWHBMHRBMGnAAGGAAE2BMRZBMKJAAE4BMMTAAAmBMQbBMPfAABOAABqAACyBMVbBMUfAABOAABqAAB2BMkbBMZTAAAmBMdJBMcnAAD6AAE2BMjZBMiRBMhfAAA2AABqAAAKAABEAAA4BNFJBM4HBMvRBMufBMrbAABOBMtnAAGGAAE2AABqBMzbBMyfAABOAABqBM3ZBM2TAABKAAFUAAB2BNEbBM_RBM-fBM9nAADwAAE2AABqBNDTBNCZAABKAABuAAFSAAA4AADgAADkBONbBN2ZBNbJBNMTAABKBNahBNZjBNQFAABGBNSBAAGiBNYfBNVHAABOBNXRAAA2AAAOAABqAADkAAGgBN1hBNoRBNfFAABGBNhfAAA2BNnBBNmjBNlTAADcAAAMAADkAABqBN0jBNzTBNsFAABGBNuBAADcBNyHBNxfAABOAABqAAAOAAAMAADkAADgBOMfBOLnBOChBN7HAABOBOBRBN-TAAEqBOAJAAD6AAAMAAAOBOKTBOJJBOGRAAByBOIHAABOAAAOAADgAAGgAAHGAAB8BOhRBOgHBORZAACKBObhBOanBOVFAACoBOXJAAD6BOZTAAGKAAAMAAHGBOfJBOeTAAAKAAGgAADgAAA4AABABRMBBP_FBPWVBPVjBO-hBOpJAAAsBOrTAAAmBO1RBOuHAABMBO0bBOxfAABaBOzZAABCAACsAAA4BO9bBO8HBO5ZAABCBO7fAABOAACsAAAKAACyBPUJBPBTAABcBPLRBPEHAABMBPKbBPHfAABaBPJZAABCAAAqAAA4BPTbBPSHBPPZAABCBPRfAABOAAAqAAFSAAFUAADgAADkBP-jBPrhBPiZBPbJAAAsBPfRBPeTAADuAAAMBPhTAADuAAAMBPmbBPlnAAEQAAHGBPqfBPpnAAEQAAHGAAB8BP1bBP0TBPzJBPwZAABKBPynAAEQAAHGAADgAAGgBP9RBP8HBP7JBP6TAAAKAAGgAADgAAA4AABAAADkBRLnBRKfBQnbBQWhBQFHAABOBQNRBQITAAEqBQKJAAD6BQMZAAA2AADKBQVVBQQJAAD6BQUTBQTjAAAmAADkAAAKAAAOBQgTBQfJBQaRAAByBQcHAABOBQeZAABKAABsAADgBQmZBQjRAAA2BQlHAABOAAFSAAHOBRJHBQ4RBQxJBQsTAAAKBQuhAAD6BQwZAACKAAHOBQ3hBQ0TAAGKBQ2ZAACKAADKAADgBRIVBRBhBQ8JAAD6BRATBQ_jAAAmAADkAACyBRHTBRGJBRFZAABKAAB0AADgAAFUAABAAAA4AAAAAABiAAACBZZnBZYfBSPdBRSZAAAWBRsFBRVDAAAABRnBBRYVAAB-BRmLBRfhBRcTAAEwBReJAAEOAABKBRlJBRiTAACABRkjAAEQAAAmAADgAACCBRrVBRqjAAEuAAFCAACEBSODBSJBBRwVAAASBSILBR3hBR0JAAG6BR2TAAEwAABKBSHJBSAHBR7bAACaBR9TAAA-BR_jAAGcAAAmBSGRBSDTAAA-BSFjAAGcAAAmAACKAADgAACCBSNjBSMVAAEuAABCAAE-AAAUBXDDBU-bBTTFBSURAACSBS2HBSpLBSYBAABoBSaVAAGyBSiJBSdTAACUBSfhAAD0BShjAABkAAAmBSohBSlTAAEkBSnZAABGAABKAADgBS1jBSsVAAEmBSwTBSvZAABGAACCBS0JBSzZAABGAACCAAAMAADkBTCVBS_TBS6BAAASBS8hAAEkBS-ZAABGAACKBTBZAABGAACKBTSLBTLhBTGTAAEkBTKJBTJjAAEMAADsAAAKBTRJBTQTBTPZAABGAACKAAFSAADgAAAOBUjBBUOLBTpHBTYRAACcBTiJBTbTAAA-BTdVAAASBTfhAAD0BThjAABkAAAmBTohBTlTAAGoBTnZAAC8AABKAADgBT7RBT0JBTthAAGqBTvVAAASBTxTAAA-BTzjAAGsAAAmBT6hBT3TAAEqBT5ZAAA2AABKAADgBUFJBT-TAAA-BUAVAAASBUEhBUDjAAEMAADsAAFSBUNTBUIVAAASBUMhBULjAADcAADsAADgAAAKBUQVAAASBUijBUTRAAGsBUhHBUcJBUXhAAD0BUbTBUaZAAA6AACCAAGgBUgTBUfhAADcAADgAAAMAAAOAADkBU9LBU8jBUnHAABkBUtRBUqVAADwBUsZAAA2AABCBU1JBU0VBUxTAAAMBUzhAAEMAAFSAABMBU7TBU6VBU5hAAAmAADgAABMAAAKAAE-AAAIBWCRBWBHBViLBVDBAACcBVVFBVGjAAF8BVOJBVJTAAAKBVLVAAAOBVNhAAGwAAAmBVUhBVRTAAEkBVTZAABGAABKAADgBVhjBVcJBVZVAAAOBVbZAAHwAABCBVeVAAAOBVgZAAHwAABCAAE-BWAjBVxFBVmVAAEmBVshBVpJAAGwBVrTAAEkAAAMBVwJBVvTAAAKAAGgAADgBV_BBV0VAAASBV6JBV3TAAAKBV5hAAHuAAGgBV-TBV9hAADcAADgAAAMAAAIAADkAAA4BWiVBWFBAAASBWPFBWKTBWJZAABGAACMBWOHBWNZAABGAACMAAA4BWhjBWgZBWZTBWUhAAAmBWYJBWXLAAAMAAAIAADgBWfJBWehBWdLAAEMAAAIAAFUAACyAACMAAE-BXCLBXBHBWwFBWpTBWoZAABGAACMBWvJBWuhBWtjAAEMAAD2AAFUAACyBXABBW5TBW0JAAA-BW4hBW3jAADcAAD2AADgBW_JBW-hBW9jAAEMAAD2AAFUAACyAABSAAA4AABABZXFBYaBBXzbBXsLBXJHAABoBXbRBXMVAABaBXUJBXPTAACQBXRhAAEOBXTjAAEQAAAmBXahBXXTAAEqBXZZAAA2AABKAADgBXjJBXehAAEOBXiTBXhZAABEAACKAAFSBXrTBXqhBXnVAAEiBXpjAAEQAADsAADgAAAKBXwVBXvjAAEQAADkBXyjAAEQAADkBX1jAAEQBYZLBYKRBYJHBYAJBX7TAAAKBX9VAAAOBX_hAAEOAAAmBYCVAAAOBYIhBYFTAAGuBYHZAABuAABKAADgAAA4BYQJBYPVBYOZAABCAACMAAD2BYYHBYXTBYWVBYVZAABCAACMAAD2AACyAAA4AADkBZWLBY1bBY0jBYfHAABkBYlRBYiVAADwBYkZAAA2AACEBYtJBYsVBYpTAAAMBYrhAAEMAAFSAABIBYzTBYyVBYxhAAAmAADgAABIAAAKAAFCBZFRBZEHBZDjBY-JBY7VAAAOBY9ZAAHwAACEBZAVAAAOBZCZAAHwAACEAAFCAAA4BZVVBZOJBZJTAAAMBZNhBZMjAAEMAAFCAAFUBZUTBZThBZSjAAAmAAFCAADgAACyAABQAAACAAAUAACgAAG0CR2NB2llBhqPBZfnAAG0BZhfAACgBgrdBb4DBZlFAAAUBajBBZoLAAACBaKbBZ7RBZsVAABQBZ0JBZvTAACyBZxhAADgBZzjAAFCAAAmBZ6TBZ3hAAFUBZ5jAAFCAAEMAAAMBZ9HAAA4BZ_jAAFCBaFJBaEVBaDZAACEAAHwAAAOBaJVBaIZAACEAAHwAAAOBaMjAAFCBaiHBadRBaWJBaRTAAAKBaTVAABIBaVhAADgAAAmBaYVAABIBacTBabhAAFSAAEMAAAMBahVBagZAACEAAA2AADwAABkBbLbBbKjBanLAADkBa3RBayJBarHAAA4BatTAACyBavVAAD2BaxZAACMAABCBa0VAAD2Ba2ZAACMAABCBa5HAAA4BbDJBbCVBa9hAADgBbBTBbAZAABKAABuAAGuAAAOBbJTBbIVBbHhAAAmAAEOAAAOAAAKAAEQBbTLBbQVBbPjAADkAAEQBbSjAADkAAEQBb3HBbmRBbfJBbYTAAAKBbahAADgBbeVBbdjAADsAAEQAAEiBblhBbiTAAFSBbkZAACKAABEAAEOBb2VBbvJBbqhAADgBbuTBbtZAABKAAA2AAEqBb1TBb0hBbzjAAAmAAEQAAEOAACQAABaAABoBd-bBc7RBccVBb9LAABABb_HAAA4BcRFBcCBAABSBcKTBcFJAACyBcHhAAFUBcJjAAD2AAEMBcQJBcNhAADgBcPjAAD2AADcAAA-BcZTBcUJAACyBcWhAAFUBcYjAAD2AAEMBcbZAACMAABGBc6BBcxFBcgjAAE-BciZAACMBcqTBclJAACyBcnhAAFUBcpLAAAIAAEMBcwhBctJAADgBcvLAAAIAAAMAAAmBc3TBc0HAAA4Bc2ZAACMAABGBc5ZAACMAABGAAASBc9HAAA4BddLBdAjAADkBdQFBdDBAAAIBdPVBdKJBdHTAAAMBdJhAADgAADcBdOTBdNhAAGgAAHuAAAKAAASBdcVBdXhBdUJAADgBdWTAAGgAAAKBdbJBdaTAAAMAAEkAAGwAAEmBd9BBdsFBdhjAAE-BdnJBdmVBdlZAABCAAHwAAAOBdrVBdqZAABCAAHwAAAOBd8jBd1JBdwhAADgBd0TBdzZAABKAABGAAEkBd7TBd6VBd5hAAAmAAGwAAAOAAAKAAF8AACcBfqFBebBBeCLAAAIBeEjAAE-BeaHBeVRBeOJBeJTAAAKBeLVAABMBeNhAADgAAAmBeQVAABMBeUTBeThAAFSAAEMAAAMBeZVBeYZAABCAAA2AADwAABkBexLBewVBefjAADkBevRBeiHAAAOBeoJBelTAAAMBenhAADgAADcBeuhBerTAAGgBetZAACCAAA6AAD0AAGsAAASBfXHBfGRBe9JBe2TAAAKBe8VBe5hAADgBe7jAADsAADcAAASBfFTBfEVBfBhAAFSBfDjAADsAAEMAAASAAA-BfOJBfJhAADgBfNTBfMZAABKAAA2AAEqBfWhBfVVBfUTBfTjAAAmAAGsAAA-AAASAAGqBfpRBfgJBfbhAADgBffTBfeZAABKAAC8AAGoBfoTBfnVBfmhBfljAAAmAABkAAD0AAASAAA-AACcBgqRBgJHBf-VBfvLAAAOBf3hBfyJAADgBf0TAAFSBf2ZAACKAABGBf9TBf6JAAAKBf8jAADsAAEMAAEkBgCTBgBZAACKAABGBgIBBgHhBgGZAACKAABGAAEkAAASBgXLBgMjAADkBgWVBgTTBgQJAAAMBgSZAACCAABGBgVZAACCAABGAAEmBgpBBgoVBghJBgchAADgBggTBgfZAABKAABGAAEkBgnTBgmhBgljAAAmAABkAAD0AACUAAGyAABoAACSBhpZBhQFBgvDAAAUBg1BBgyjAAE-Bg0VAABCAAEuBhPVBg4LAACCBhKhBg7JAADgBhDHBg-RAACKBhCTBhBjAAAmAAGcAAA-BhJbBhITBhHjAAAmAAGcAAA-AACaBhOJBhNTAABKAAEwAAG6AAASBhoDBhXBBhUVAACEBhWjAAFCAAEuBhnVBhaLAACCBhihBhdJAADgBhhTBhgjAAAmAAEQAACABhmTBhlJAABKAAEOAAEwAAB-AAAAAAAWBr0LBntdBkYDBhvBAAACBi9FBhynAABiBh0fAAAABiYbBh3HAAA4BiJRBh6VAABABiChBh9TAAFUBh_JAADgBiBZAAB0AABKBiIJBiFTAACyBiHjAADkAAAmAAD6BiRJBiMhAADgBiQTBiPZAADKAACKAAGKBiXTBiWhBiVZAAHOAACKAAD6AAAKBiqhBihTBicZAAHOBigRBifHAAFSAABOAAA2BijJAADgBipRBioHBinZAABsAABKAABOAAByBi8HBi1RBiuVAAAOBi0JBixTAAAKBizjAADkAAAmAAD6Bi7TBi6JBi5ZAADKAAA2AAD6AAEqAABOBjnVBjAjAADkBjUhBjLbBjERAABABjGHAAA4BjIJAADgBjKTAAGgAAAKBjNTAAGgBjPJAADgBjTZBjSnAAHGAAEQAABKBjeZBjbbBjYfAAB8BjanAAHGAAEQBjdnAAHGAAEQBjmJBjjRBjiTAAAMAADuBjlTAAAMAADuAAAsBjpjAADkBkBhBjsJAADgBkATBj3RBjwbAAFUBjyHAAFSBj2ZBj1fAAAqAABOAABCBj_HBj6bAAA4Bj-fBj9ZAAAqAABCAABaAABMAABcBkXJBkWTBkNRBkGbAACyBkIHAAAKBkMZBkLfAACsAABOAABCBkVHBkQbAAA4BkUfBkTZAACsAABCAABaAABMAAAmAAAsBl0VBkvbBkcRAABABkeHAAA4BkuZBklhBkiJAADgBkkTAAGgAAAKBknnAAHGBktFBksJBkrTAAAMAAGKAAD6AACoAACKBlHZBkyfAAB8Bk0nAAHGBk-hBk3TAAGgBk5JAADgBk9RBk8HAAAOAABOAAByBlGHBlBRAAAOBlFTBlEJAAAMAAD6AAEqAABOBljJBlKhAADgBlYRBlNjAADkBlPTAAAMBlXFBlWBBlTHAAAOBlVfAABqAABOAADcAABGBliFBlhfBlcBAABqBlejAADkBlgTAAAMAADcAAA2AABGBlzTBlmhAAGgBlojAADkBlyFBlxBBlsfAABqBlwHBlvRAAAOAAA2AABOAAGiAABGAABKBl2jAADkBm-FBm9BBmahBl7JAADgBmJHBl-bAAA4BmERBmBTAAFSBmDZAABuAABKBmGfAABqBmInAAE2AADwBmTRBmQbBmNZAAB2BmPTAAFUAABKBmSfAABqAABOBmVfAABqBmZbBmYnAAE2AAGGAABOBmqHBmdbAAA4BmpTBmmJBmhZAABEBmjRAAAKBmlfAABqAAA2BmonAAE2AAD6AAAmBm6RBmxZBmubAAB2BmwfAABqAABOBm5JBm4TBm1bAACyBm3fAABqAABOAAAmAAE4Bm8nAAE2AAGGAAASBnWhBnBJAADgBnVTBnMRBnLZBnGbAAFUBnIHAAFSBnKfAAAqAABOAABGBnUHBnPbAAA4BnTfBnSZAAAqAABGAACSAACoAABmBnsJBnrTBniRBnhZBncbAACyBneHAAAKBngfAACsAABOAABGBnqHBnlbAAA4BnpfBnoZAACsAABGAACSAACoAAAmAAHqBp9DBounBnxFAAEyBnzBAAACBoPVBn2ZAAHGBn-RBn5HAAAOBn9fBn8bAAGOAACkAAAWBoObBoHJBoChAADgBoGfBoFHAAGeAACKAAAWBoNTBoKhAAGgBoMjAADkAAAsAABKAAA8BotfBomHBoTjAADkBodhBoWJAADgBocTBoZRAAFSBobZAAAqAABCAABcBolJBokTBohbAAGeBojRAAAKAAA8AAAmAAAsBosZBorRBoqbAAA2AADSAABMAABCAAB-Bp8ZBoxBAAACBpZVBpIhBo1TAAGgBo_HBo8fBo5FAAAaBo7jAAAoAAEQBo-JAADgAABeBpBJAADgBpHbBpGRBpFfAAA2AABeAAAKAABUBpUHBpLRAAAOBpPfBpObAAB4AAA8BpTTBpSJAAAMAAD6AAEwBpYTBpXJAAAMAAD6AAEwBp7FBpshBpdTAAHOBpjHBpgfAAAaBpiJAADgAABeBplJAADgBprRBpqbBppfAAAaAABeAABUAAAKBp0HBpvfAAAaBpzTBpyJAADKAAD6AAEwBp6RBp5TBp4JAADKAAD6AAEwAAFmAAHkAAAYBrVFBqenBqBBAAE2BqdVBqEZAAHGBqMRBqHHAAAOBqLbBqKfAAGOAAAWAACkBqcbBqVJBqQhAADgBqUHBqTfAAGeAAAWAACKBqbTBqYhAAGgBqajAADkAAGiAABKAAA8AAASBrUZBrRVBq8hBqjjAADkBqxfBqqbBqnHAAB4BqpRAAA2AAFmBqsJAADgBqwHBqvRAAAOAAA8AAEIBqzTAAGgBq3HBq2BAABCAAGcBq7bBq6JAADgAABeAABOBrIHBq_RAAAOBrHbBrCfAAB4BrGTBrFJAAAMAAD6AAEwAAA8BrQTBrPbBrMBAABCBrOjAADkAAGcAAEIAAEwBrTjAADkAAEuAAAYBrznBryZBrZVAAHGBrxfBrgbBrdHAAGeBrfRAAA2AACoBrwHBrvRBrkjAADkBrqTBrnhAAAqBrpJAAAKAAHqBruJBrthAADgAAAmAABmAAA8AACmAAAAAABGAABiBwGDBuNdBtCFBr5nAABiBr7fAAAABsdHBsKRBr_ZAABsBsFJBsEVBsDjAADsAADGAACCBsJVBsIjAADsAADGAACCBsMbAAA4BscVBsVJBsUZBsRhAADgBsTTAADKAAEqAAA2BsbTBsahBsZZAAHOAAA2AAD6AAByAABWBtBbBssRBshZAAB0BsnJBsmVBsljAAD2AADGAACCBsrVBsqjAAD2AADGAACCBtAjBs5JBswhAADgBs4VBszBAAFCBs3TBs2ZAADKAACKAAGKAAAOBs_TBs-ZBs9hAAHOAAD6AACKAAAKAADGAABOBuMBBtVVBtGjAAFCBtUnBtJZAAD-BtPJBtMhAADeBtOTAACiAADmBtTTBtShAAGQAAEMAABKAADGBtXjAAFCBt1hBtmHBtbJAADgBtlTBtebAAA4BtgRAAFSBtkfBtjZAAAqAACCAABWAAAMBt0RBtpJAADgBtzZBtubBttTAAFUAAAMBtyfBtxTAAAqAAAMAABOAACCAAAOBuLTBuKJBuBHBt6bAAA4Bt8RAAAKBuAfBt_ZAACsAACCAABWBuJRBuEbAACyBuIfBuHZAACsAACCAABOAAAOAAEMAAAmAAAIBvRnBuQFAAEyBvQBBuxVBuUZAAEGBucHBuXRAABIBubfBuabAAGeAAA8AAAWBuwbBulJBughAADgBuijAAFCBukTAACiAADmBuvTBuojAAFCBuuRButfBushAAEqAAEMAAAWAACKAABKAACkBvPfBvIHBu1bAAGeBu_JBu4hAADgBu6jAAFCBu-TBu9RAAAKAAA8AAAmBvHTBvEhBvDRAAFSAAA8BvGjAAFCAAEMAAAMBvOZBvNRBvMbAAA2AACYAAAOAACCAADQAAAIBwFVBwEZBwDjBvohBvlFBvYTAAAmBvgHBvbRAABsBvdfAAAaBvfJAADgAABeBviJAADgBvkfAAAaAABeBvnBAAFCAAAIBv2HBvrBAAFCBvtfAAAoBv1JBvwRAADsBv0TBvzFAADKAAAIAAEwAAD6Bv4fAAAoBwCbBwBTBv8BAAFCBwAFBv_JAADKAAD6AAAIAAEwAABOAADGAAAYAAAQB0UdBzFFBx4ZBxJRBwebBwNfAAAgBwTjBwQBAAHCBwSVAAD2AAASBwbhBwWJAADgBwYTAAFUBwanAAEKAADGBwdnAAEKAADGBwsjBwlBBwiHAAG-BwkfAAFwAABOBwrVBwoHAADsBwqfAAAoAABOAAASBw6hBwvJAADgBw1TBwyHAAFSBw0fAAAqAABOBw5BBw4VAABCAAAMAAA-BxInBxHJBxCTBw_HAAAKBxBfAACsAABOBxGBBxFVAABCAAAmAADcAAEMAADGBxzHBxMbAAA4BxeBBxPVAABCBxdfBxSjAAFwBxYhBxVJAADgBxXTAAAqAAAMBxcJBxbTAACsAAAmAAEMAABWBxyfBxpJBxihAADgBxkTAACsBxoVBxnjAAAoAADcAAASBxxTBxshAAAqBxwjBxvVAAAoAAASAAEMAAA-AADMBx3BBx2VAABCAAAOAACcBymHByPJBx8hAADgByOVBx_bAAA4ByNBByGjByDRAADsByFfAAFwAAA2ByMTByJRAAAKByLfAACqAAA2AADmAADWAACCBylTBykVBybjByURAADsByaBByXbAAA4ByZfAAFwAAA2AADWByjhByebAAA4ByiBByhnAAEiAADGAADWAAEMAACCAABKBzERBzDBBzCVByvjBysbAAD2ByufAAFwAABOBy5JByyhAADgBy4TBy1bAACyBy3fAACqAABOAADmBzBhBzATBy9bAAFUBy_nAAEiAADGAABKAAEMAACCAADWAACKB0TVBzyHBzbJBzKhAADgBzaZBzNbAAA4BzTjBzQRAADsBzSfAAAoAACSBzZTBzWRAAAKBzYfAACsAACSAAF6AABGBzxTBzmhBzfRAAFSBzhbAAA4BzlfBzkZAAAqAABGAACSBzwjBzpbAAA4BzvZBzsRAADsBzufAAAoAACSAABGAAEMAABmB0SRB0RZB0CbBz3jAAD2Bz9hBz6TAAFUBz8JAADgAABmB0BJB0ATAACyAAF6AAEMB0QfB0JhB0GJAADgB0ITAAAqAABmB0LjAAAoB0PJB0OTAACsAAF6AAEMAABOAABGAACoAAHsB2EBB1ZVB08FB0ZZAABCB07nB06fB0djAAEQB0rhB0kbB0hHAAGeB0jRAABaAACKB0qHB0nJAADgB0pTAAEiAABKAACkB0xbB0uHAAGeB0wRAABaAACKB05HB04JB03RB02TAAAKAADmAAA8AAEMAACkAAAWAAAYB1YZB1XfB1WnB1FbB1CRAAA2B1EHAAGeAACoB1VHB1URB1JjAAAoB1PTB1MhAAAqB1OJAAAKAAEMB1TJB1ShAADgAAF6AABmAAA8AACmAABiAAAAAABGB2DnB2CFB2BfB1ejAAEQB1whB1pHB1iJAADgB1oTB1lRAAFSB1nZAAAqAACCAAAMB1vZB1uRB1tbAAA2AACYAAAOAACCB2AZB17HB10bAAGeB16JB15RB14TAAAKAAAmAAA8AAEMB1_RB1-bAAA2AACYAAAOAACCAADQAAHsAAAQB2kVB2jZB2inB2hfB2ObB2LRAAA2B2NHAAGeAACcB2gHB2ZTB2ShAAAqB2UjAAAoB2YJB2XRAAAKAAA8AAEMB2fJB2cjAAAoB2ehAADgAADcAAA-AACaAACwAAC4AADWAAASCFdDB7KdB4FfB2qPAAAEB2sFAAAAB3SBB3LVB2wZAAAeB3KnB2zLAAACB25hB22JAADeB24TAAGQAABKB3JTB3CHB29bAAA4B2_JAACiB3BjAAGcAAEMB3IRB3FJAACiB3HjAAGcAAEMAACKAAEaAADaB3NLAAACB3RnB3QjAAGcAAEUAAHgB3mVB3lLB3WZAAB8B3knB3dhB3aJAADeB3cTAAGkAABKB3fjAADiB3jTB3iJAAAMAAAsAADuAADaAAAIB4EnB4DZB32RB3rbAAAgB3xJB3uTAACsB3whAADeAAEaB31LB30jAADiAAEUAAAIB4CHB39JB36hAADeB38TAACsAAEaB4BLB4AjAADiAAEUAAAIAABMAABCAAHmB4lnB4IPAAAGB4kZB4LFAABiB4TBB4OLAAACB4QVAAD-B4SjAAGcAAEUB4jLB4cRB4bVB4YHAAAOB4abAABAAABOAACGB4iVB4hHB4gbAAA4AAFqAAFsAACGAAAIAAAcB7JZB5iPB4pFAAAUB5RBB4sVAACEB5CRB4vbAACMB45TB44jB4zhAAGMB41JAABKB43HAACKAAD0AAEUB5BhB48LAAACB5AjB4_JAAFGAAAMAAEUAAEaB5ELAAACB5QjB5LhB5IJAAFGB5KTAAGMAAAMB5PJB5OTAABKAAEaAAG2AAEUB5hVB5ULAACCB5gjB5bJB5YTAABKB5ahAAE4AAEaB5fhB5eTAAAmAACOAAEOAAEQAACGB6kLB5lBAAACB6BFB5yRB5pHAABsB5tJB5sbAAB0AABOB5xhB5wbAAB0AABOAAD6B56JB51TAADKB55HB54bAAA4AAFqAAFsB6AhB5_HB5-bAAA4AAFqAAFsAAD6B6jVB6UJB6NRB6MjB6HHAAAOB6JTAAAMB6LbAABAAABOAAEQB6TjB6QTAAAMB6ShAAEMAAEaAAEQB6ihB6dRB6cjB6ZHAAAOB6bTAAAmAABwAAEQB6hHB6gbAAA4AAFqAAFsAAD6AACGB7IVB7HjB7CJB6xHB6uRB6rBAABIB6tFAABsAAAIB6wbAAA4AAFqB63TB60BAACiB62FAADKAAAIB7BRB68BB67bAABQAABOB7AFB6_bAAB0AABOAAAIAAFsB7GhB7FTAAAmAABwAAD6AADGAAHgAAAcCBOZB-9VB8IPB7PBAACEB7RLAACCB7TFAAAUB7zhB7mjB7XJAAE4B7ZTAAAmB7lfB7gRB7dHAACKB7fbAAA2AABUB7kHB7jbAABOAAA8AAAKAACAB7yfB7tHB7qRAACKB7sbAABOAAA8B7xRB7wbAAA2AAGIAAGEAAFwB8HTB72JAABKB7-HB79fB76RAACKB78bAABOAAA8AAG4B8GbB8FjB8ERB8DfAAA2AAG4AAFiAAEMAAFgAAEaB9cHB8rFB8MRAABsB8eTB8PJAADKB8RLAAFuB8ZhB8UjAAAmB8YbB8XfAABgAAF2AAA8B8dfB8cbAABgAAA8AAFyB8qbB8hfAABgB8pJB8ohB8lLAAFuB8njAAF0AAF2AAEaAABeAAA8B9FBB8uRAABIB9EbB8xfAAB6B87JB80LAAACB86jB83TAACiB85hAAFGAAEaAAF2B9DTB9ChB8_LAAACB9BjAAAmAAF2AAFyAABeAAA8B9bLB9IRAAAOB9MfB9LbAAB4AAA8B9UTB9TjB9QJAAAMB9ShAAAmAAFyAAFwB9ahB9ZJB9YjAAEMAAFwAABeAAEaAAAIB-IJB9vLB9gFAAFuB9iBAAACB9ojB9lhAAEMB9nTAAAMAAEaB9uRB9tbB9sfAAA2AAFwAAFkAAFoB-BjB92hB9zFAAF0B91BAAFGAAAIB-ATB95FAADKB99bB98BAACiAAAIB9_BAACiAAAIAAEaB-HRB-GbB-FfAAA2AAF2AAGIAAGEB-wfB-dRB-MbAAA2B-chB-XLB-QFAAFuB-SBAAACB-WjB-VTAAAmAABUAAFkB-bjB-aTAAAmAABUAAGIAAFgB-vhB-qLB-hFAAFuB-pbB-kBAAACB-ojB-nTAAAmAAAKAAFoAAA8B-ujB-tTAAAmAAAKAAGEAAFiB-8TB-7hB-0jAAAmB-6LB-3BAAACB-5FAAFuAAFwAAF2AAFyAABeB_pPB_ojB_BFAAAUB_RBB_KhB_FLAAACB_HJAAFGB_JTAAGMAAAMB_MLAAACB_QTB_PJAABKAAG2AAEaB_nfB_mnB_VLAADGB_hbB_cJB_ZHAABOB_bRAAA2AAAOB_eRAAA2B_gHAABOAAAOB_lHB_kRAACKAAA8AACYAAHkAAB-AAEUCAXLCAWjCAFFB_-hB_vJAAEMB_xTAAGCB_9fB_4HB_1bAABgB_3RAABsAAA8B_8RB_7bAAA2AABUAAAKAABeCAAnAAD8CAETCADJAADKAAD6AAEaCAHBAAACCAVfCAUnCAPHCAMRAAHwCAObAABkAAA8CATRCASbAAA2AADSAABMAAHkAAB-AAEUCBNnCBMfCAzbCAmJCAjHCAeFAABgCAgTAAA6CAihAAD0AAEaCAlRAAA2AAAOCAyhCApRAAA2CAxHCAsFAABgCAwBCAvjAAGWAAEUAAAIAAAOAAG2CBLHCBKRCA3FAABsCBBJCA6TAAAKCBAhCA_BCA-jAAFGAAEUAAAIAAEaCBJhCBIBCBHTCBGjAAHiAAEUAAAMAAAIAAG2AAA8AACYAADQAAAQCFcfCFbnCDkbCCHPCBUFAAAUCBgjCBXBAAFQCBZLAADGCBfVCBcRAADwCBeHAABOAABuAABCCCGVCB3RCBuhCBlJAAD6CBnHAABOCBpLAABWCBrBAABYCBtTAAEqAABECBwBAABYCB2TCBzJAAByCB1LAABWAAEMAADuCB5HAABOCCFLCCAJCB9TAAAMCB_hAAD6AAEaCCEhCCDTAAHcAAAKAAFiAAGEAAEUCDbVCCwHCCfBCCMRAABICCYTCCPhAAGYCCRLAAACCCTFAABgCCVJAACiCCXjAAGWAAEMCCajAAGWCCehCCdJAAD0AABKAAEaCChFAABgCCvLCCohCClJAAD0CCnTAAGmAABKCCuTCCrJAAAMCCtjAABkAAAsAAEaAAAICDaRCDPTCC-FCC1BAABaCC3JAADUCC5jAADwCC7LAAD4CC9hAAEqAAEMCDAhAAEqCDIBCDDJAACiCDFLAAACCDHjAADwAAEMCDOLCDLJAAAMCDNjAADwAAAsAAAICDZhCDYJCDTBAAGSCDVLAADyCDXFAADqAAAIAABKAAEaAACKCDjLCDijCDfFAAD8CDhBAAACAABCAAEUAACCCEuHCEtRCEYVCDpBAABICEDTCD0hCDtjAAAmCDvPAAGKCDxFAAGaCDzLAAAOAAAICD2LAAAOCD8FCD5jAADoCD7JAAAKAAEMCD-JAAAKCECPCEBjAAGGAAEMAAAICEPPCEGjAAGGCEOhCEJFAAAUCELJAAD6CENLAAAOAABEAAEaCERLAAAOCEXFCEWhCEVJAADqAABKAAEaAAAICEsjCEfLCEcBAAACCEeFAAD8AABCCErPCEmhCEjBAAFQCElFAAAUAABCCEoBAAFQCEqFAAAUAABCAACCAAEUAAA8CFELCFDPCEyjAADGCE8hCE1FAAAUCE7VCE4JAAD6CE6TAAHcAABUAAEUCFCTCFBVCFAJAAAMAAFgAAEUAAEaAACkCFaVCFZPCFOhCFJFAAAUCFNBCFMjAAFQAAGIAACeCFYRCFXJCFUBCFTTAACiAAEaCFWFAAAUAACeAAFgAAA8AACkAACYAAAYAAAWCO_FCJQBCHXZCFiVAABCCGaLCGZjCFmPAAAICGCRCFpHAABuCFvdCFsbAAB2CFufAABqAABOCF1JCFyhAAEMCF0TAABEAAEaCF9hCF4TAADuCF8fCF7bAAA2AABUAABeCGBbCGAfAAA2AAFyAAFgCGIJCGFhAAEMCGHTAABEAAEaCGUfCGLdAABqCGPHCGObAABoAAA8CGThCGSTAADuAAAKAAFiCGYTCGXhAADuAAFyAABwAAEUCHSPCHFdCGyRCGfbAACMCGpJCGinAAAGCGkTAABKCGohCGnjAAAsAAEUAAEaCGxhCGsnAAAGCGwjCGvTAADuAAAMAAEUAAG2CG8JCG7jCG2nAAAGCG4TAABKCG6hAAAsAAEaAAEUCHEHCG_bAAA4CHDhCHCfAAAEAAFqAAG2AAAOCHRjCHMhCHJJAAAsCHLTAADuAAAMCHQTCHPJAABKAAG2AAEaAAEUCHWnCHVjAAEQAAEUAAHgCJPfCJOnCIBPCHcdAAAECHeLAAAICH-VCHtRCHiHAABMCHkbAABaCHohCHnjAAEQAAGICHsJCHrTAABcAAEaAAFgCH3hCHwJAAD6CHyTAAEiCH2HCH1bAABOAAA8AAAKCH7HCH6bAABOAAA8CH9jAAEQAAGECIAjAAEQAAEUCIfLCIEdAABqCIObCIHHAABoCINRCIKVAABaCIMjAAEQAAEUAACKCIeHCIdRCIYTCIThAAGuCIVVAAAOCIXjAAEQAAEUCIchCIbJAAEOAABKAAEaAAA8AACkCJNVCI6TCIjhAAEiCIvRCImbAABaCIsJCIpHAAAKCIrdAACqAACkCIujAAEQAAEMCI5HCI2JCIzbAACICI1dAACqAAA8CI4jAAEQAAEMAACKCJMhCJLJCJEHCI_RAAGUCJBbAAD0CJDdAADeAAA8CJKRCJHbAABaCJJdAADeAACkAACKAABKAAEaAACCAADaAAAcCL2dCKHLCKGVCJvZCJWPAACCCJYfAAB8CJeRCJbHAAAOCJdbAABAAABOCJoJCJnjCJihAAEMCJmHCJlbAAA4AAFqAAFsAAFCCJuhCJtTCJsjAAAmAAFCAABwAAFyCKFnCJyPAAAGCKATCJ1hAAGkCJ7RCJ4JAAAMCJ6jAADiAAFCCJ_fCJ-jAADiAAFCAAAcCKEfCKDjAADiAAFCAAAcAADaAAASCK_PCKgJCKLnAAAGCKfZCKYRCKPTAABKCKRbAACMCKXjCKWhCKVVAAE4AAASAAEaAAFCCKeHCKbfAAAECKdbAAA4AAFqAACcAADaCK-hCKvHCKknAAAGCKuZCKnbAAA4CKtVCKqRAACKCKsfAAAEAAFqAAASAADaCK9RCK6ZCKzbAACMCK5VCK4jCK3TAAAmAAA-AAFCAAASCK8fAAAEAAAcAACcAAFWCL1ZCLcRCLbnCLQJCLFbAAEKCLPjCLIHAAG8CLKhAADeCLOTCLNfAACsAABOAAEaAAFCCLahCLTbAAEKCLZTCLYjCLXVAAAmAAASAAFCAAA-AAFWAAE0CL0HCLrJCLqjCLhbAAA4CLpfCLonCLlTAACsCLnhAADeAAEaAAE0AADMAAFCCLzhCLyVCLxjCLwTAAAmAAA-AAFCAAASAAFWAACcAADWCO-VCNXLCM4ZCL7PAACCCMZRCL-HAAAOCMKTCMJjCMChAAAmCMEJAAAMCMIbCMHfAAA2AAFyAAFgAAFCCMYhCMTbCMOfAAA2CMSJCMRjAAEMAAFCAABeCMXJCMWjAAEMAAFCAABUAAEaCMnTCMmbCMljCMeJAAAMCMghAAAmCMkHCMjfAAB4AAFyAAFiAAFCAAA8CM3hCM2bCMxHCMsfAAB4CMwJCMvjAAEMAAFCAABeCM1JCM0jAAEMAAFCAAAKAAA8AAEaCNWfCNVnCNUjCNDRCM-HAAAOCNAbAADwCNCPAADGAACkCNLhCNGPAADGCNKHCNJbAABkAAA8AACKCNTbCNOHAABkCNSJCNRPAADGAACKAAFiAAA8AAFCAAAYAAAWCOTPCN-hCNnZCNmjCNdJAAE4CNjRCNgHAACKCNiTAAAmAAA-CNlTAAAmAAA-AAFCCN9fCN8nCNzHCNsJAAD6CNyTCNvRAAGKCNxbAABOAAA8AAA-CN7RCN6bCN3TAAEqCN5JAAD6AAA-AACaAACcAAAYAAAWCOSTCORJCOCZAABKCOQfCOPnCOKHCOHRAAAKCOJbAABOAAA8COORCONbAAByAACaAACcAAAYAAAWAAFWAAEaCO9nCO8fCOnRCOmjCOZbAADwCOlHCOgJCOdTAAAKCOfhAAFIAAEaCOkTCOjhAAAmAAFWAAA-AACaAAFCCO7HCO0TCOzbCOuJCOtZAAA6AADWCOyhCOxjAAAmAAFCAAFWAAA8CO6hCO5JCO4bAAD0AAA8AAA-AAEaAACcAACwAAC4AAASCR1fCR0nCQPPCPEdAAAECPkbCPjZCPIHAABOCPKRAAA2CPQLCPNjAADGCPPVAACCAAEUCPYJCPXjCPUhAAD6CPWTAABKAAEaAAGECPihCPhVCPgBCPfTCPejAAAmAAGEAAAKAACcAAAOAAFiAABGCQORCPpHCPoZAACKAABGCP5LCP0TCPxVCPuhAAHcCPwJAAAMAAFgCPzjAADGAAEUCP4hCP3JAAD6AABUAAEaCQNVCQEhCP9JAAD6CQDBCQCTCQBjAAAmAAGIAABUAACaCQMTCQLBCQKJCQJZAABKAABGAAFgAACaAAEaAACYAAA8CQ3LCQ2ZCQhRCQUbAAA2CQadCQXVAAB8CQZjAADiAAEUCQgHCQdjAAHwCQfVAAAOAAEUAACmCQ1HCQoVCQlbAAB4CQndAAB8AAA8CQ0jCQvJCQsbAABkCQudAADiAAA8CQxbAABkCQzdAADiAAA8AAEUAACoAABGCRzBCRyVCRZhCRMRCQ_bCQ-ZAAA2AABGCRHJCRCdAADeCRGHCRFjAAFIAAFeAACmCRLTCRKjAAAmAAFeAABmCRYHCRTJCRQbAAD0CRSdAADeAAA8CRXTCRWjAAAmAAFeAABmAACoCRxTCRmRCRlJCRkZCRfbAAA2CRhHAAAKCRjdAACsAACmAABGAAFaCRwHCRvJCRuZCRrbAAA6CRtdAACsAAA8AABGAAFaAACoAAEaAAHsAAAIAAEyAAAaCnMPCcxLCXsZCR7VAACCCUpjCSwBCR_FAAAICSBnAADGCSbDCSKJCSFTAABKCSHlAAFCCSJhAAEMAAEaCSMlAAFCCSahCSXRCSQHAACKCSUbCSTTAADmAACWCSWTAADmAACWCSZTAADmAACWAADgCSrhCSifCSfTAADmCShJAAEMAACWCSqdCSplCSmTAADmCSoJAAEMAACWAAAaAAAACSvJCSuTAABKAAEkAADqCTeHCSznAADGCTJFCS-TCS3hAADmCS5JAABKCS9DCS8lAAFeAADgAAASCTIDCTBlAAFeCTHhCTERAACKCTGJAAEMAACWAAEaAAASCTZhCTQfCTNTAADmCTPlAAF2AAHmCTYdCTXlCTUTAADmCTWJAAEMAACWAACGAAB-CTdTCTcJAABKAAEoAAEiCUGJCThhAAEMCUFRCTyfCTlbAAA2CTnnAADGCTvFCTuDCTrlAAAaCTtTAABKAAEaAAASCTxTAABKAAEiCT-FCT9DCT2nAADGCT4TAABKCT8bCT7dAAB0AAEwAAEeAAASCUAnAADGCUEDCUDTAABKAAEiAAASAAAkCUoTCUnRCUSfCULhAADmCUNnAADGCURFCUQlAAF2AADgAAEoCUeFCUdDCUWlAAFeCUcbCUZdAAB0CUbhAADmAADgAAGeAAASCUgnAADGCUmdCUllCUkhAADmAAEoAACGAAB-AAAkAACWCWPBCU4JCUtTAABKCU3hCUwnAAD6CU2lCUzFAAAICU1DAAFWAAEmAAEUAAAmCVmRCVlhCU8HAACKCVUbCVJdCVADAAEsCVCfAAAgCVEFAAAICVIlCVHTAAFUAACWAAAaCVLFAAAICVTnCVOfAAA2CVSDCVRlAAE0AAEUAAAAAAEuCVkdCVbDCVYfAACwCVanAAC4AAEgCVdFAAAICVjfCVilCVhTAAAqAACWAAEUAABgAAA4AAEWCWOHCV7bCV6hCVrFAAAICVzDCVudAACaCVylCVxnAAE0AAEuAAEUCV5nCV2fAABOCV4dAAEIAAAAAAEmAAEWCWNdCWMhCWDDCWAfAACwCWCnAAC4AADwCWFFAAAICWLfCWKlCWJTAAAqAACWAAEUAACSAAEWAAA8AAAkCXrDCXqlCWrFCWYhCWVJAAFaCWXTAAHOAACWCWodCWbfAAAACWdnAABiCWjbCWiJCWhTAABKAAAmAAEWCWnHCWmRAACKAADwAAEgCWqnAAEyAAEuCXpnCXKJCW7fCWwhAAD6CW2RCWzbAAA2CW1TAABKAAAmCW6HCW5TAABKAAAmAAAkCXDHCW-RAACKCXCdCXBbAAEIAABaAAB-CXJbCXGTAABKCXIhAAD6AAAmAAEYCXaRCXZTCXSbCXPfAAA2CXRdAAEKAAB-CXUHAACKCXYfCXXhAAAqAAEWAAEYAACWCXoHCXnTCXibCXffAABOCXhdAAEIAAB-CXmfCXlhAAAqAAEWAABaAACWAAAkAAEQAAEUAAASCaEfCZhnCYuFCXxBAAAICYfDCX0lAAAaCX2dAAAACYMhCYDbCX6HAABOCYCRCX9VAABWCX_JAAD6CYBTAAEqAACWAAAkCYLRCYKHCYHTAAGKCYJJAAD6AACWAAA4AAA8CYWHCYPbAABOCYVRCYSVAAAOCYUjAADGAAEUAAA8CYeRCYdJCYcTCYbbAAByAAA4AAEaAADgAAAkCYhjAADGCYtVCYohCYlTAAHcCYnJAAD6AACWCYsJCYrTAAAMAADcAAFGAAASCYwjAADGCZGhCYzJAAD6CZFTCY2VAAHcCZEDCZDBCY6dAACwCZARCY9HAAGKCY_bAAEqAAA4CZClAAE0AAEUAABCAABGAACWCZgDCZZBCZKdAACwCZMlAAE0CZYJCZTRCZSTCZRVAAAMAAEUAAEaCZXHCZWbAABOAAA8AAAkAADgCZfJCZeVCZdTAAAMAADuAABCAAHaAABGCZ5FCZ4lCZ3dCZmDAAAACZoBAAAICZ2VCZvhCZsJAAFyCZuTAAHeAACWCZxjAAF2CZ1JCZ0TAAAMAADcAAFGAAASAAAYAADaCaDDCaCdCaBlCZ-BAACwCaAjAAF2AAEQAADaAAAYAABGCcwlCcvdCcEDCaZnCaKBAAC4CaMFAABiCaYVCaTHCaQRAAAOCaSbAAEIAAA2CaXRCaWbAAHSAAC2AAAkAABCCbVbCa0BCadHAACaCazRCaqJCahFAAAICajVAABQCalhAAFWCanTAAC6CapjAAFCAAAmCasVAABQCaujAAFCCayTCaxhAAFUAAEWAACWAAAkCbMFCa3HAACmCbLRCbCJCa7VAAHUCa9hAAFaCa_TAAC0CbBjAAFeAAAmCbEVAAHUCbKTCbHhAAFUCbJjAAFeAAEWAACWAAAkCbUjCbTVCbQHAAGICbSRAAD2AAAkAABCAAEQCcDHCcCRCbrFCbajAAFeCbkJCbdTAAAKCbfBAAAICbhVAAAOCbjhAAFaAAAmCbmVAAAOCbqTCbphAAFcAAEWAACWCb_BCb2JCbvhAAFWCbxTAAAKCbzVAAAOCb1jAAFCAAAmCb-TCb5hAAFYCb7VAAAOCb9jAAFCAAEWAACWCcBVAAAOAABCAAA2AAC2CcuFCcHBAAAICcbHCcaVCcLRAAAOCcZbCcShCcPJAAFgCcRTAAHYAACWCcUjAAGICcYJCcXTAAAMAADcAAFGAAA2AAASCctbCcsVCcrRCckhCchJAAHWCcjTAAFUAACWCcmjAAD2CcqJCcpTAAAMAADcAAFGAAAkAAASAAC2AABGAAAWAAAcCnLVCkCZCgfJCfQRCc3HAACKCd3bCc6fAAA2CdQFCc9BAABCCdPDCdAdAAB0CdGhCdDjAAE4CdFlAAFaAADkCdITAABKCdOjCdNlCdMnAAEyAAEwAAEaAAEcAAACCdenCdTdAAEKCddDCdWhAAD6CdcBCdZlAAEGCdbTAABKAAEaAABqAAAACdwjCdrDCdiTAABKCdoBCdldAABQCdnhAAE4AAEwCdqhAAE4AAE6CdvdCdulAAD2AAAaAAAACd2DCd1BCd0dAABQAADiAAEQAAD8CenBCeQjCd7FAABCCeHDCeGdCd_nAAD-CeBfAAAeCeDTAABKCeFhAAE4AAEeAAA4CePfCeKhAAE4CeMTAABKCeOlAAAoAAEaAABgCemlCednCeUDAAEGCeWFAABCCecfCeZhAAD6CebTAABKAAEcAABgCefFAABCCeldCekfCejDAAAeAAD8AABkAAA4AADkCe9jCeqhAAE4CeyfCexDCeulAAAoCewTAABKAAEaAAACCe8FCe1TAABKCe7DCe6lCe5nAAEyAAEeAAEaAAACAABoCfPDCfOlCfHFCfChAAFaCfEnAAEyCfGTAABKAAEcCfNfCfKhAAFyCfMTAABKAAEcAABoAADkAAACCfqhCfTjAAE4CfplCfiDCfXFAAFaCfZnAAD6CfbfAAFyCfhbCfgdCffHAAFgAAAkAADiAAECCfknAAD6CfoFCfnBAABCAAACAAD8AADkCfsTAABKCgeHCgdjCf-BCf9lCfyDAAFCCf0FAABCCf2fAAAoCf8dCf7bCf6nAAEIAAEkAACSAAAAAAEaCgSbCgLnCgKDCgDdAAEICgFfAABOCgJFCgIlAAEyAAEaAABqAAACCgRFCgQDCgPdAACmAAEwAAACAAE6CgclCgVfAAAoCgbFCganCgZDAAEyAAACAAEqAAESAAEaAAEcAAAkCibhChqRChXBCgkFAABCChGdCgvbCgoDAABQCgqfAAAgCgulCgtTAAFUAACWAAAaCg7DCgynAAD-Cg0fAAAeCg2HAACKCg6jCg5TAAAmAACWAABkCg9HAACKChFfChETChBjAAAmChDlAAAqAADkAACWAABgChIHAACKChWbChLfAAA2ChVDChQjChPTAAAmAACWChUlChTnAAEGAADiAADkAAAAAAA4ChpTChajAAAmCholChnDCheFAAHOChgfAAAqChiHAACKChmbChldAAFUAABqAABoAAACAADkAACWCiaTChtjAAAmCiZlCiKDChxFAAHOCh_BCh8dCh1nAAD-Ch3fAAAeCh7HCh6bAAEAAAECAAAkCh-nAAEGAADiCiBfAAAqCiJbCiIdCiHHCiGnAAEIAAEQAAAkAABqAAESCiYBCiNFAABCCiXnCiQfAAAqCiWbCiVHCiUdAAEIAAAAAAAkAACSAAD8AAACAADkAACWCjPBCiyRCixjCiwlCihFAABCCijDAAFCCivnCiqbCinfAAAoCipdAAD2AAAACisHAACKCiufAAAoAABgAADqAADgAAEMCjOlCjDnCi2DAAEGCjCjCi5FAABCCi7fAAAoCjBbCjAHCi_dAAEIAAAAAAAkAACSAAEMCjNjCjGfAAAoCjMbCjJDAAFCCjLFAABCAADqAAEEAAEMAADgCkBDCkAlCjvnCjUFAAEyCjgRCjfjCjYfAAAoCjaHAACKCjedCjdbAAD2AABoAABqAAEMCjuTCjtHCjobCjlfAABOCjndAAEIAABqCjsfCjrjAAAoAAEMAAESAAAkAACWCj_FCj-dCjzfAAAACj5RCj2HAACKCj4bAAB0AAD0Cj9bCj8HAACmAAAkAAEEAADeAAEOAADgAAACCmCFClfnCk-fCkvDCkIlAAAaCkKdAAAACkghCkZHCkSRCkPJAAD6CkRTAAGKAACWCkUJAAD6CkYTCkXjAAAmAADkAACWCkfjCkcTAAAmCkeJAAD6AACWAADkCkoHCknjCkkRAAGGCkmbAABOAAA8AADkCkuRCktbCksjAADwAADkAAA4AAAkCk9BCkyjAAEQCk4hCk1JAAD6Ck3TAAEiAACWCk8TCk7JAABcAAEMAAEcAAACClelClBDAAEyCldBClKHClFRAABMClJdClIbAAEIAAA2AAAWClUTClTbClOhAAEiClQjAAEQClSJAABcAAEMAAC2ClcJClbbClYjAAEQClahAAD6AAEcAAC2AACWAAACAAAcCmBdCmAlCl_jClwDCllfAAAAClrbCloRAAD2ClqHAACmAAAkClvHCluRAAHQAAA2AAC2Cl-BCl3bCl0HAAFkCl2RAAD2AAAkCl5fAAFwCl9HCl8RAABMAAA2AAC2AAACAADAAADaAAAYCnKDCnJBCmadCmLjCmIlAAFCCmKnAAGcAADaCmZlCmYnCmTJCmQTAAC-CmShAAD6AAEcCmXTCmWhAAGQAAEMAACWAADAAADkCnInCnHfCm2HCmnhCmgJAAD6CmmTCmjRAAGKCmlbAABOAAA8AACWCmtjCmqRAAGGCmsbAABOAAA8Cm1TCm0JCmxRAAAKCmzbAABOAAA8AAEMAAEcCnGRCnFbCm6jAADwCnAhCm9JAAD6Cm_TAAEqAACWCnEJCnDTAAByAAEcAAEMAAA4AAAkAAAWAAAYAADEAABGAACuCyyZCuxlCswdCqdDCoGFCnTfAAAACnVnAABiCnvbCnmhCnZRAAB0CnlHCngLCndTAAHOCnfJAAFgAACWCniTAAHOCnkJAAFgAACWAAAkCnuTCntJCnqHAADICnsRAAB0AAAkAAD6AAFMCoFRCn4hCn3HCn0JAAHMCn2TAAHOAACWAABOCoEHCn_LCn-JCn9TAAAKAAFMAAD6CoDTCoCJAAAKAAD6AAFMAABOAADOCpOBCofVCoKnAAD-CoMfAAAeCoWbCoPRAABQCoVHCoSLAACaCoUjAAFCAADGAAAkCoeRCodHCoaLAAAOCocjAAFCAADGAABOAADOCpNLCo0JCojhAAFWCoxTComfAAAwCosbCopHAACaCorRAAC6AAAkCowHCovRAAAKAADOAABOCozjAAFCAAAmCo2jAAFCCpMhCpDRCo8bCo7TAAFUAACWCpCTCo_HAAFYCpBfAAAqAABOAACWCpLHCpGbAACaCpKfCpJTAAAqAACWAADOAAAkAAEWAACuCqcVCqbLCpubCpfHCpUfAAAiCpWjAAGICpchCpZJAAFgCpbTAAHYAACWCpenAAFAAAEQCptRCpifAAAgCpohCplJAAHWCpnTAAFUAACWCpqjAAD2CpsnAAEKAAEQAAAkCqCTCpxJAAAMCp5hCp0fAAAqCp4HCp3RAAAOAADOAABOCqBjCp8fAAAoCqAHCp_RAAAOAADOAABOAAAsCqaJCqLhCqGfAAE8CqKHCqJRAAAOAADOAABOCqZnCqUHCqPRAAAOCqTfCqSjAAAoAAFEAADOCqYfCqXjAAAoAAFEAABOAAFMAACWAAAIAAAuCsvFCr6BCrRRCq2bCqjfAAAgCqljAAHCCqzLCqshCqpJAAHKCqrTAAFUAACWCquVAABCCqyJCqxTAABEAAAmAAEWCq1VAABCAACuCrOLCq5HAABuCrNfCrEJCq9hAAG4Cq_TAABECrBjAAFwCrDVAABCAAAmCrGjAAFwCrMTCrJhAAAqCrLVAABCAAEWAACWAABOCrQVAABCAACuCrTVAABCCr5LCroJCrdhCrYfAAG4CrcHCrbbAAFgAADOAAAkCrnHCrgTAABECrmjCrjbAAGICrlfAAFwAADOAAAmAAAkCr4HCrvjCrsbAAGICrufAAFwAADOCr3hCr2TCrzbAAHICr1fAAAqAADOAACWAAEWAAAkAACuCsuLCstVCsabCsLHCsAfAAAiCsCjAAGICsIhCsFJAAFgCsHTAAHYAACWCsKnAAFAAAFQCsZRCsOfAAAgCsUhCsRJAAHWCsTTAAFUAACWCsWjAAD2CsYnAAEKAAFQAAAkCsofCsdjAAAoCsjhCsgJAAE8CsiTAAAqAACWCsnTCsmJAAAMAAFGAADcCssRCsrHAAAOAABOAADOAAASAAACAAAUCuwnCuvfCtWFCtFBCs2VAABCCtELCs5jAAEQCs_JCs8hAAEOCs-TAABEAAAmCtDTCtChAAAqAAEWAACWAACuCtHDAAAaCtVVCtULCtPHCtMbAAB4CtORAAAOAAA8CtTRCtSbAAA2AAA4AAAkAAACAAASCuMVCuLDCt0bCtbjAAAoCtrLCtmJCtfhAAE8CthHAAB4CtjBAAEGCtlRAAA2AAAkCtoHAAB4CtqRAAA2AAAkCtxhCtuTAAAqCtwBAAEGAAAICtzBAAEGAAAICt-TCt3BAAEGCt9LCt8HCt7RAAAOAAA8AAA4AAAICuKJCuBjAAAoCuDBAAEGCuJLCuIHCuHRAAAOAAA8AAA4AAAIAACWAAAUCuuBCutLCusDCudJCuShAAFWCuYHCuVTAAA0CuXjAAFCAAAmCucRCubbAAA2AAA4AAAkCurTCukRCuhhAAAqCujjAAFCAAEWCuqHCunjAAFCCuphAAAqAAEWAAAkAACWAAAUAACuAAAuAAAEAAAGCyxfCywnCxtVCwKRCu3bAAA2CvRBCu6FAABCCvQDCu9dAAAeCvPHCvALAAAOCvIJCvDTAAAKCvHhCvGjAAFIAADkAAEaCvOhCvNTCvMjAAAmAADkAACWAADgAAA4AAAUCv1LCvUHAAAOCviJCvbjCvYTAAAMCvahAAEMAAEaCvhFCvgDCvfdAAAAAAA4AAFCAAE-Cv0hCvzdCvsDCvnFAAAACvrTCvqjAAAmAAE-AACWCvyFCvxTCvwjAAAmAAFCAACWAAAUAAA4AADgCwJDCwIjCwHFCv6dAAAACwGHCwBJCv-TAAAKCwAhAAFIAAEaCwFTCwEhAAAmAADgAACWAAA4AAAIAADkAAACCxsHCw9LCwObAAB4CwkTCwXBCwSFAABCCwWDCwVdAAAeAAA8AAAUCwZJAAAMCwjhCwcjAAAmCwiDCwhFCwgdAAAAAAA8AAE-AAFCAADgCw8dCwxDCwoBAAAeCwqFAAAACwwhCwvJCwujAAEMAAE-AACWAAEaCw7FCw0BAABCCw6hCw5JCw4jAAEMAAFCAACWAAEaAAAUAAA8CxVBCxAFAABCCxUDCxDdAAAeCxNTCxMbCxHJAAA6CxLhCxKjAAAmAADkAADgAAA8CxThCxSJCxRbAAD0AAA8AACWAAEaAAAUCxrDCxqFCxZdAAAACxjTCxibCxdJAAA6CxhhCxgjAAAmAADkAADgAAA8CxphCxoJCxnbAAD0AAA8AACWAAEaAAAIAAACAAAkCyvLCyujCyPRCxybAAA2Cx8FCx1BAAEQCx7DCx4dAAAACx6HAAHwAAA4AAASCyGJCx_HAAHwCyFBCyEDCyDdAAGcAAA4AAAUAAAuCyOBCyNDCyKHAAHwCyMdAAGcAAA4AAAUAAAuCytHCyaFCyTBAAEQCyZDCyWdAAAACyYbAABkAAA8AAASCykJCydbAABkCyjBCyidCyhDAAGcAAAUAAA8AAAuCysBCyrDCyobAABkCyqdAAGcAAA8AAAUAAAuAAAkAAEUAACuAAG0AACgAAAy"⟩
+
+
+end FiniteTopology.R865ElevenRoofFiveOriginalMixed.Model0452

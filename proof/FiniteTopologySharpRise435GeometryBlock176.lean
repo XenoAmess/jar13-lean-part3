@@ -1,0 +1,45 @@
+module
+
+public import FiniteTopologySharpRise435GeometryBlock176States000
+
+@[expose] public section
+
+namespace FiniteTopology.SortedLayerCatalogue.Shape435
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Block176
+
+def states : List FilteredScanState := [
+  state000, state001, state002, state003, state004, state005, state006, state007,
+  state008, state009, state010, state011, state012, state013, state014, state015,
+  state016, state017, state018, state019, state020, state021, state022, state023,
+  state024, state025, state026, state027, state028, state029, state030, state031,
+  state032, state033, state034, state035, state036, state037, state038, state039,
+  state040, state041, state042, state043, state044, state045, state046, state047,
+  state048, state049, state050, state051, state052, state053
+]
+
+theorem states_exact : filteredBlockStates 2 initial = states := by decide +kernel
+
+theorem replayed : filteredPrunedSupportLowerBlock 4 3 5 bank initial = true := by
+  apply filteredBlock_of_checkedStates (fixedCount := 2) (tail := 3)
+  rw [states_exact]
+  change states.all (filteredBlockTailCheck 4 3 5 3 bank initial) = true
+  simp only [states, List.all_cons, List.all_nil, Bool.true_and,
+    state000_checked, state001_checked, state002_checked, state003_checked, state004_checked, state005_checked,
+    state006_checked, state007_checked, state008_checked, state009_checked, state010_checked, state011_checked,
+    state012_checked, state013_checked, state014_checked, state015_checked, state016_checked, state017_checked,
+    state018_checked, state019_checked, state020_checked, state021_checked, state022_checked, state023_checked,
+    state024_checked, state025_checked, state026_checked, state027_checked, state028_checked, state029_checked,
+    state030_checked, state031_checked, state032_checked, state033_checked, state034_checked, state035_checked,
+    state036_checked, state037_checked, state038_checked, state039_checked, state040_checked, state041_checked,
+    state042_checked, state043_checked, state044_checked, state045_checked, state046_checked, state047_checked,
+    state048_checked, state049_checked, state050_checked, state051_checked, state052_checked, state053_checked]
+
+#print axioms replayed
+
+end Block176
+
+end FiniteTopology.SortedLayerCatalogue.Shape435

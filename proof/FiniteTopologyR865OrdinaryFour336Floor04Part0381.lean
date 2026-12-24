@@ -1,0 +1,354 @@
+module
+
+public import FiniteTopologyR865OrdinaryFour336FloorRecord
+public import FiniteTopologySharpRise336Roster04
+public import FiniteTopologySharpRise336TypedRecords0004
+
+@[expose] public section
+
+namespace FiniteTopology.HighTarget.Shape336.OrdinaryFourRoster04Part0381
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+open FiniteTopology.Shape336Light
+
+universe u v
+
+def legacy000 : GapTwoPilotRow := ⟨3640, [3, 5, 27, 47, 59, 59], [4088, 3960, 640, 3840, 3328, 3584, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨17, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨20, ⟨3, [265, 266, 273, 274, 1033, 1034, 1041, 1042], [1042]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨36, ⟨3, [265, 266, 273, 274, 2057, 2058, 2065, 2066], [2066]⟩⟩, ⟨48, ⟨3, [1033, 1034, 1041, 1042, 2057, 2058, 2065, 2066], [2066]⟩⟩]⟩
+theorem legacy000_checked : legacy000.check 4 = true := by decide +kernel
+def row000 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy000 (by decide +kernel) legacy000_checked
+
+def legacy001 : GapTwoPilotRow := ⟨3640, [3, 5, 27, 47, 59, 63], [4088, 3960, 2688, 3840, 3328, 3584, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨17, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨24, ⟨3, [521, 522, 545, 546, 1033, 1034, 1057, 1058], [1058]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨40, ⟨2, [513, 516, 2049, 2052], [2052]⟩⟩, ⟨48, ⟨3, [1033, 1034, 1041, 1042, 2057, 2058, 2065, 2066], [2066]⟩⟩]⟩
+theorem legacy001_checked : legacy001.check 4 = true := by decide +kernel
+def row001 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy001 (by decide +kernel) legacy001_checked
+
+def legacy002 : GapTwoPilotRow := ⟨3640, [3, 5, 27, 47, 63, 63], [4088, 3960, 3712, 3840, 3328, 3584, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨17, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨24, ⟨2, [513, 516, 1025, 1028], [1028]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨40, ⟨2, [513, 516, 2049, 2052], [2052]⟩⟩, ⟨48, ⟨2, [1025, 1028, 2049, 2052], [2052]⟩⟩]⟩
+theorem legacy002_checked : legacy002.check 4 = true := by decide +kernel
+def row002 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy002 (by decide +kernel) legacy002_checked
+
+def row003 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry000 Batch0004.entry000_checked (by decide +kernel)
+
+def row004 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry001 Batch0004.entry001_checked (by decide +kernel)
+
+def row005 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry002 Batch0004.entry002_checked (by decide +kernel)
+
+def row006 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry003 Batch0004.entry003_checked (by decide +kernel)
+
+def row007 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry004 Batch0004.entry004_checked (by decide +kernel)
+
+def row008 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry005 Batch0004.entry005_checked (by decide +kernel)
+
+def row009 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry006 Batch0004.entry006_checked (by decide +kernel)
+
+def row010 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry007 Batch0004.entry007_checked (by decide +kernel)
+
+def row011 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry008 Batch0004.entry008_checked (by decide +kernel)
+
+def row012 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry009 Batch0004.entry009_checked (by decide +kernel)
+
+def row013 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry010 Batch0004.entry010_checked (by decide +kernel)
+
+def row014 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry011 Batch0004.entry011_checked (by decide +kernel)
+
+def row015 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry012 Batch0004.entry012_checked (by decide +kernel)
+
+def row016 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry013 Batch0004.entry013_checked (by decide +kernel)
+
+def row017 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry014 Batch0004.entry014_checked (by decide +kernel)
+
+def row018 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry015 Batch0004.entry015_checked (by decide +kernel)
+
+def row019 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry016 Batch0004.entry016_checked (by decide +kernel)
+
+def row020 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry017 Batch0004.entry017_checked (by decide +kernel)
+
+def row021 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry018 Batch0004.entry018_checked (by decide +kernel)
+
+def row022 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry019 Batch0004.entry019_checked (by decide +kernel)
+
+def row023 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry020 Batch0004.entry020_checked (by decide +kernel)
+
+def row024 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry021 Batch0004.entry021_checked (by decide +kernel)
+
+def row025 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry022 Batch0004.entry022_checked (by decide +kernel)
+
+def row026 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry023 Batch0004.entry023_checked (by decide +kernel)
+
+def row027 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry024 Batch0004.entry024_checked (by decide +kernel)
+
+def row028 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry025 Batch0004.entry025_checked (by decide +kernel)
+
+def row029 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry026 Batch0004.entry026_checked (by decide +kernel)
+
+def row030 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry027 Batch0004.entry027_checked (by decide +kernel)
+
+def row031 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry028 Batch0004.entry028_checked (by decide +kernel)
+
+def row032 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry029 Batch0004.entry029_checked (by decide +kernel)
+
+def row033 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry030 Batch0004.entry030_checked (by decide +kernel)
+
+def row034 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry031 Batch0004.entry031_checked (by decide +kernel)
+
+def row035 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry032 Batch0004.entry032_checked (by decide +kernel)
+
+def row036 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry033 Batch0004.entry033_checked (by decide +kernel)
+
+def row037 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry034 Batch0004.entry034_checked (by decide +kernel)
+
+def row038 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry035 Batch0004.entry035_checked (by decide +kernel)
+
+def row039 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry036 Batch0004.entry036_checked (by decide +kernel)
+
+def row040 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry037 Batch0004.entry037_checked (by decide +kernel)
+
+def row041 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry038 Batch0004.entry038_checked (by decide +kernel)
+
+def row042 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry039 Batch0004.entry039_checked (by decide +kernel)
+
+def row043 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry040 Batch0004.entry040_checked (by decide +kernel)
+
+def row044 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry041 Batch0004.entry041_checked (by decide +kernel)
+
+def row045 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry042 Batch0004.entry042_checked (by decide +kernel)
+
+def row046 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry043 Batch0004.entry043_checked (by decide +kernel)
+
+def row047 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry044 Batch0004.entry044_checked (by decide +kernel)
+
+def row048 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry045 Batch0004.entry045_checked (by decide +kernel)
+
+def row049 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry046 Batch0004.entry046_checked (by decide +kernel)
+
+def row050 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry047 Batch0004.entry047_checked (by decide +kernel)
+
+def row051 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry048 Batch0004.entry048_checked (by decide +kernel)
+
+def row052 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry049 Batch0004.entry049_checked (by decide +kernel)
+
+def row053 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry050 Batch0004.entry050_checked (by decide +kernel)
+
+def row054 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry051 Batch0004.entry051_checked (by decide +kernel)
+
+def row055 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry052 Batch0004.entry052_checked (by decide +kernel)
+
+def row056 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry053 Batch0004.entry053_checked (by decide +kernel)
+
+def row057 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry054 Batch0004.entry054_checked (by decide +kernel)
+
+def legacy058 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 15, 51, 59], [4088, 4088, 896, 2816, 3072, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨12, ⟨2, [257, 260, 513, 516], [516]⟩⟩]⟩
+theorem legacy058_checked : legacy058.check 4 = true := by decide +kernel
+def row058 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy058 (by decide +kernel) legacy058_checked
+
+def row059 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry056 Batch0004.entry056_checked (by decide +kernel)
+
+def row060 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry057 Batch0004.entry057_checked (by decide +kernel)
+
+def row061 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry058 Batch0004.entry058_checked (by decide +kernel)
+
+def row062 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry059 Batch0004.entry059_checked (by decide +kernel)
+
+def legacy063 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 15, 59, 59], [4088, 4088, 896, 3840, 3072, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨12, ⟨2, [257, 260, 513, 516], [516]⟩⟩]⟩
+theorem legacy063_checked : legacy063.check 4 = true := by decide +kernel
+def row063 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy063 (by decide +kernel) legacy063_checked
+
+def row064 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry061 Batch0004.entry061_checked (by decide +kernel)
+
+def row065 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry062 Batch0004.entry062_checked (by decide +kernel)
+
+def row066 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry063 Batch0004.entry063_checked (by decide +kernel)
+
+def row067 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry064 Batch0004.entry064_checked (by decide +kernel)
+
+def legacy068 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 23, 43, 51], [4088, 4088, 896, 1280, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨12, ⟨2, [257, 260, 513, 516], [516]⟩⟩]⟩
+theorem legacy068_checked : legacy068.check 4 = true := by decide +kernel
+def row068 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy068 (by decide +kernel) legacy068_checked
+
+def row069 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry066 Batch0004.entry066_checked (by decide +kernel)
+
+def legacy070 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 23, 43, 59], [4088, 4088, 896, 3328, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨12, ⟨2, [257, 260, 513, 516], [516]⟩⟩]⟩
+theorem legacy070_checked : legacy070.check 4 = true := by decide +kernel
+def row070 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy070 (by decide +kernel) legacy070_checked
+
+def row071 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry068 Batch0004.entry068_checked (by decide +kernel)
+
+def row072 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry069 Batch0004.entry069_checked (by decide +kernel)
+
+def row073 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry070 Batch0004.entry070_checked (by decide +kernel)
+
+def row074 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry071 Batch0004.entry071_checked (by decide +kernel)
+
+def legacy075 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 23, 59, 59], [4088, 4088, 896, 3328, 3584, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨12, ⟨2, [257, 260, 513, 516], [516]⟩⟩]⟩
+theorem legacy075_checked : legacy075.check 4 = true := by decide +kernel
+def row075 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy075 (by decide +kernel) legacy075_checked
+
+def row076 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry073 Batch0004.entry073_checked (by decide +kernel)
+
+def row077 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry074 Batch0004.entry074_checked (by decide +kernel)
+
+def legacy078 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 43, 51], [4088, 4088, 384, 1792, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨17, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨18, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨56, ⟨3, [521, 522, 529, 530, 1033, 1034, 1057, 1058, 2065, 2066, 2081, 2082], [2082]⟩⟩]⟩
+theorem legacy078_checked : legacy078.check 4 = true := by decide +kernel
+def row078 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy078 (by decide +kernel) legacy078_checked
+
+def legacy079 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 43, 55], [4088, 4088, 2432, 1792, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨36, ⟨2, [257, 260, 2049, 2052], [2052]⟩⟩]⟩
+theorem legacy079_checked : legacy079.check 4 = true := by decide +kernel
+def row079 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy079 (by decide +kernel) legacy079_checked
+
+def legacy080 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 43, 59], [4088, 4088, 384, 3840, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨40, ⟨3, [521, 522, 529, 530, 2057, 2058, 2065, 2066], [2066]⟩⟩]⟩
+theorem legacy080_checked : legacy080.check 4 = true := by decide +kernel
+def row080 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy080 (by decide +kernel) legacy080_checked
+
+def legacy081 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 43, 63], [4088, 4088, 2432, 3840, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨36, ⟨2, [257, 260, 2049, 2052], [2052]⟩⟩]⟩
+theorem legacy081_checked : legacy081.check 4 = true := by decide +kernel
+def row081 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy081 (by decide +kernel) legacy081_checked
+
+def legacy082 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 47, 51], [4088, 4088, 1408, 1792, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨17, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨18, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨20, ⟨2, [257, 260, 1025, 1028], [1028]⟩⟩]⟩
+theorem legacy082_checked : legacy082.check 4 = true := by decide +kernel
+def row082 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy082 (by decide +kernel) legacy082_checked
+
+def row083 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry080 Batch0004.entry080_checked (by decide +kernel)
+
+def legacy084 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 47, 59], [4088, 4088, 1408, 3840, 2560, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨17, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨18, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨20, ⟨2, [257, 260, 1025, 1028], [1028]⟩⟩]⟩
+theorem legacy084_checked : legacy084.check 4 = true := by decide +kernel
+def row084 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy084 (by decide +kernel) legacy084_checked
+
+def row085 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry082 Batch0004.entry082_checked (by decide +kernel)
+
+def legacy086 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 51, 51], [4088, 4088, 384, 768, 3584, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨17, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨18, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨48, ⟨3, [1041, 1042, 1057, 1058, 2065, 2066, 2081, 2082], [2082]⟩⟩]⟩
+theorem legacy086_checked : legacy086.check 4 = true := by decide +kernel
+def row086 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy086 (by decide +kernel) legacy086_checked
+
+def legacy087 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 51, 55], [4088, 4088, 2432, 768, 3584, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨36, ⟨2, [257, 260, 2049, 2052], [2052]⟩⟩]⟩
+theorem legacy087_checked : legacy087.check 4 = true := by decide +kernel
+def row087 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy087 (by decide +kernel) legacy087_checked
+
+def legacy088 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 51, 59], [4088, 4088, 384, 2816, 3584, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨9, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨10, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨40, ⟨3, [521, 522, 529, 530, 2057, 2058, 2065, 2066], [2066]⟩⟩]⟩
+theorem legacy088_checked : legacy088.check 4 = true := by decide +kernel
+def row088 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy088 (by decide +kernel) legacy088_checked
+
+def legacy089 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 51, 63], [4088, 4088, 2432, 2816, 3584, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨33, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨34, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨36, ⟨2, [257, 260, 2049, 2052], [2052]⟩⟩]⟩
+theorem legacy089_checked : legacy089.check 4 = true := by decide +kernel
+def row089 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy089 (by decide +kernel) legacy089_checked
+
+def row090 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry087 Batch0004.entry087_checked (by decide +kernel)
+
+def legacy091 : GapTwoPilotRow := ⟨3640, [3, 7, 15, 27, 55, 59], [4088, 4088, 1408, 2816, 3584, 3072, 0, 0, 0, 0, 0, 0], .sourceBlockers [⟨3, ⟨2, [65, 66, 129, 130], [130]⟩⟩, ⟨5, ⟨2, [9, 10, 65, 66], [66]⟩⟩, ⟨6, ⟨2, [9, 10, 129, 130], [130]⟩⟩, ⟨17, ⟨2, [17, 18, 65, 66], [66]⟩⟩, ⟨18, ⟨2, [17, 18, 129, 130], [130]⟩⟩, ⟨20, ⟨2, [257, 260, 1025, 1028], [1028]⟩⟩]⟩
+theorem legacy091_checked : legacy091.check 4 = true := by decide +kernel
+def row091 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFour legacy091 (by decide +kernel) legacy091_checked
+
+def row092 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry089 Batch0004.entry089_checked (by decide +kernel)
+
+def row093 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry090 Batch0004.entry090_checked (by decide +kernel)
+
+def row094 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry091 Batch0004.entry091_checked (by decide +kernel)
+
+def row095 : FourFloorRecord.{u,v} :=
+  FourFloorRecord.ofCheckedFive Batch0004.entry092 Batch0004.entry092_checked (by decide +kernel)
+
+def records : List FourFloorRecord.{u,v} :=
+  [row000, row001, row002, row003, row004, row005, row006, row007, row008, row009, row010, row011, row012, row013, row014, row015, row016, row017, row018, row019, row020, row021, row022, row023, row024, row025, row026, row027, row028, row029, row030, row031, row032, row033, row034, row035, row036, row037, row038, row039, row040, row041, row042, row043, row044, row045, row046, row047, row048, row049, row050, row051, row052, row053, row054, row055, row056, row057, row058, row059, row060, row061, row062, row063, row064, row065, row066, row067, row068, row069, row070, row071, row072, row073, row074, row075, row076, row077, row078, row079, row080, row081, row082, row083, row084, row085, row086, row087, row088, row089, row090, row091, row092, row093, row094, row095]
+
+theorem aligned : (records.{u,v}).map (·.rows) =
+    (roster04.toList.drop 381).take 96 := by
+  decide +kernel
+
+#print axioms records
+#print axioms aligned
+
+end FiniteTopology.HighTarget.Shape336.OrdinaryFourRoster04Part0381

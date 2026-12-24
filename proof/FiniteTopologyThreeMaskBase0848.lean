@@ -1,0 +1,24 @@
+module
+
+public import FiniteTopologyThreeMaximalSliceCoverage
+
+@[expose] public section
+
+namespace FiniteTopology.ExposedUpBeats.Base0848
+
+open MaximalCensusReferee
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 90000
+
+def baseRows : Rows := [208, 232, 248, 128, 192, 192, 0, 0]
+def pairs : List (Fin 8 × Fin 8) := [(0, 4), (3, 7)]
+def candidates : List Rows :=
+  [[2000, 2024, 2040, 1920, 1728, 1728, 1536, 1536, 0, 0, 0],
+   [2000, 2024, 2040, 1920, 1728, 1984, 1536, 1536, 0, 0, 0]]
+
+theorem checked : listScreen baseRows pairs candidates = true := by
+  decide +kernel
+
+#print axioms checked
+end FiniteTopology.ExposedUpBeats.Base0848

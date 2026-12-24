@@ -1,0 +1,30 @@
+module
+
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock016
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock017
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock018
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock019Static
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock020Static
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock021
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock022
+public import FiniteTopologyOrder13LowRanksCell0124UpperBlock023Static
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0124.UpperBlockCover
+
+def group002 : List Rows := Order13LowRanksCell0124.UpperBlock016.bottomRoster ++ Order13LowRanksCell0124.UpperBlock017.bottomRoster ++ Order13LowRanksCell0124.UpperBlock018.bottomRoster ++ Order13LowRanksCell0124.UpperBlock019Static.bottomRoster ++ Order13LowRanksCell0124.UpperBlock020Static.bottomRoster ++ Order13LowRanksCell0124.UpperBlock021.bottomRoster ++ Order13LowRanksCell0124.UpperBlock022.bottomRoster ++ Order13LowRanksCell0124.UpperBlock023Static.bottomRoster
+
+theorem group002_covered : CoveredWeakLocalOrbitBank 13 4 4 Order13.certificates Order13LowRanksCell0124.blockMiddle group002 := by
+  simpa only [group002, List.append_assoc] using CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (Order13LowRanksCell0124.UpperBlock016.covered) Order13LowRanksCell0124.UpperBlock017.covered) Order13LowRanksCell0124.UpperBlock018.covered) Order13LowRanksCell0124.UpperBlock019Static.covered) Order13LowRanksCell0124.UpperBlock020Static.covered) Order13LowRanksCell0124.UpperBlock021.covered) Order13LowRanksCell0124.UpperBlock022.covered) Order13LowRanksCell0124.UpperBlock023Static.covered
+
+#print axioms group002_covered
+
+end Order13LowRanksCell0124.UpperBlockCover
+
+end FiniteTopology

@@ -1,0 +1,29 @@
+module
+
+public import FiniteTopologyR192IndexedLayoutGate
+import all FiniteTopologyLSWeakDeletionMaskedBeat
+
+@[expose] public section
+
+namespace FiniteTopology.OneBeatThreeMinimaTwoMiddleFourFloor
+
+open R490FloorChecks OneBeatOldPeaks
+
+set_option maxRecDepth 45000
+set_option maxHeartbeats 0
+
+def residualRowsPart0Window5320 : List Rows :=
+  []
+
+theorem original_residual_part0_window_5320_5576 :
+    (((first.drop 5320).take 256).filter (fun row => !indexedCoreGate row)) = residualRowsPart0Window5320 := rfl
+
+#print axioms original_residual_part0_window_5320_5576
+
+theorem original_checked_part0_window_5320_5576 : ((first.drop 5320).take 256).all coveredCached = true := by
+  apply indexedLayoutChecks_of_final_gate
+  simp only [original_residual_part0_window_5320_5576, residualRowsPart0Window5320, List.all_nil]
+
+#print axioms original_checked_part0_window_5320_5576
+
+end FiniteTopology.OneBeatThreeMinimaTwoMiddleFourFloor

@@ -1,0 +1,34 @@
+module
+
+public import FiniteTopologyR490NoBeat426IndexOneLiteralGeometry
+public import FiniteTopologyR490CoverGateFeasibilityPruning
+
+@[expose] public section
+
+namespace FiniteTopology.R490FloorChecks
+
+open CoverGate
+
+set_option maxRecDepth 25000
+set_option maxHeartbeats 0
+
+theorem archive426IndexOneFirst1HigherSecond :
+    allCoverTopsSorted (original426Base 1).length (archive426IndexOneChoices.drop 11) 5
+      (archive426IndexOneState.add 5) (fun rest => archive426IndexOneTest (5 :: rest)) = true := by
+  have numeric :
+      noBeatFeasibilityPruned (original426Base 1).length 11 4 6 6 NoBeat12LargeSourceKeys NoBeat12LargeTargetKeys
+        5 (original426Base 1 ++ [5]) (archive426IndexOneChoices.drop 11) (archive426IndexOneState.add 5) = true := by
+    rw [archive426IndexOneBase, archive426IndexOneChoices_eq, archive426IndexOneState_eq]
+    decide +kernel
+  have sorted : (archive426IndexOneChoices.drop 11).Pairwise (fun p q => p.1 < q.1) := by
+    rw [archive426IndexOneChoices_eq]
+    decide +kernel
+  have result := originalAllCoverTopsSorted_of_feasibilityPruned 5 (by decide : 4 ≤ 11+1)
+    (by decide : (original426Base 1 ++ ([5] : List Nat)).length + 5 = 11+1)
+    sorted numeric
+  simpa only [archive426IndexOneTest, List.append_assoc, List.cons_append, List.nil_append]
+    using result
+
+#print axioms archive426IndexOneFirst1HigherSecond
+
+end FiniteTopology.R490FloorChecks

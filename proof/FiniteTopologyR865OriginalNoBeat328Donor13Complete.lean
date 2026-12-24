@@ -1,0 +1,37 @@
+module
+
+public import FiniteTopologyR865OriginalNoBeat328Donor13000To024
+public import FiniteTopologyR865OriginalNoBeat328Donor13024To048
+public import FiniteTopologyR865OriginalNoBeat328Donor13048To072
+public import FiniteTopologyR865OriginalNoBeat328Donor13072To096
+public import FiniteTopologyR865OriginalNoBeat328Donor13096To120
+public import FiniteTopologyR865OriginalNoBeat328Donor13120To144
+public import FiniteTopologyR865OriginalNoBeat328Donor13144To168
+public import FiniteTopologyR865OriginalNoBeat328Donor13168To192
+public import FiniteTopologyR865OriginalNoBeat328Donor13192To216
+public import FiniteTopologyR865OriginalNoBeat328Donor13216To240
+public import FiniteTopologyR865OriginalNoBeat328Donor13240To264
+public import FiniteTopologyR865OriginalNoBeat328Donor13264To288
+public import FiniteTopologyR865OriginalNoBeat328Donor13288To312
+public import FiniteTopologyR865OriginalNoBeat328Donor13312To336
+public import FiniteTopologyR865OriginalNoBeat328Donor13336To360
+public import FiniteTopologyR865OriginalNoBeat328Donor13360To384
+public import FiniteTopologyR865OriginalNoBeat328Donor13384To386
+
+@[expose] public section
+
+namespace FiniteTopology.WeakDeletionAddSixNoBeat
+open R490FloorChecks
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+
+def original328Donor13Tops : List (List Nat) := original328Donor13Tops000To024 ++ original328Donor13Tops024To048 ++ original328Donor13Tops048To072 ++ original328Donor13Tops072To096 ++ original328Donor13Tops096To120 ++ original328Donor13Tops120To144 ++ original328Donor13Tops144To168 ++ original328Donor13Tops168To192 ++ original328Donor13Tops192To216 ++ original328Donor13Tops216To240 ++ original328Donor13Tops240To264 ++ original328Donor13Tops264To288 ++ original328Donor13Tops288To312 ++ original328Donor13Tops312To336 ++ original328Donor13Tops336To360 ++ original328Donor13Tops360To384 ++ original328Donor13Tops384To386
+
+theorem original328Donor13Tops_checked :
+    original328Donor13Tops.all (fun tops => noBeatCheckFast 12 3 8 7 originalNoBeat13SmallSourceKeys
+    originalNoBeat13SmallTargetRows (rowsFromLowerFast 13 ([0, 0, 0, 6, 7] ++ tops))) = true := by
+  simp only [original328Donor13Tops, List.all_append, original328Donor13Tops000To024_checked, original328Donor13Tops024To048_checked, original328Donor13Tops048To072_checked, original328Donor13Tops072To096_checked, original328Donor13Tops096To120_checked, original328Donor13Tops120To144_checked, original328Donor13Tops144To168_checked, original328Donor13Tops168To192_checked, original328Donor13Tops192To216_checked, original328Donor13Tops216To240_checked, original328Donor13Tops240To264_checked, original328Donor13Tops264To288_checked, original328Donor13Tops288To312_checked, original328Donor13Tops312To336_checked, original328Donor13Tops336To360_checked, original328Donor13Tops360To384_checked, original328Donor13Tops384To386_checked, Bool.and_self]
+
+#print axioms original328Donor13Tops_checked
+
+end FiniteTopology.WeakDeletionAddSixNoBeat

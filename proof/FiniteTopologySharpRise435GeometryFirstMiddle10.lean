@@ -1,0 +1,43 @@
+module
+
+public import FiniteTopologySharpRise435InitialPartition
+public import FiniteTopologySharpRise435GeometryBlock038
+public import FiniteTopologySharpRise435GeometryBlock039
+public import FiniteTopologySharpRise435GeometryBlock040
+public import FiniteTopologySharpRise435GeometryBlock041
+public import FiniteTopologySharpRise435GeometryBlock042
+public import FiniteTopologySharpRise435GeometryBlock043
+public import FiniteTopologySharpRise435GeometryBlock044
+public import FiniteTopologySharpRise435GeometryBlock045
+public import FiniteTopologySharpRise435GeometryBlock046
+public import FiniteTopologySharpRise435GeometryBlock047
+public import FiniteTopologySharpRise435GeometryBlock048
+public import FiniteTopologySharpRise435GeometryBlock049
+public import FiniteTopologySharpRise435GeometryBlock050
+public import FiniteTopologySharpRise435GeometryBlock051
+public import FiniteTopologySharpRise435GeometryBlock052
+public import FiniteTopologySharpRise435GeometryBlock053
+public import FiniteTopologySharpRise435GeometryBlock054
+public import FiniteTopologySharpRise435GeometryBlock055
+public import FiniteTopologySharpRise435GeometryBlock056
+
+@[expose] public section
+
+namespace FiniteTopology.SortedLayerCatalogue.Shape435
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace FirstMiddle10
+
+def initials : List Rows := [
+  Block038.initial, Block039.initial, Block040.initial, Block041.initial, Block042.initial, Block043.initial, Block044.initial, Block045.initial,
+  Block046.initial, Block047.initial, Block048.initial, Block049.initial, Block050.initial, Block051.initial, Block052.initial, Block053.initial,
+  Block054.initial, Block055.initial, Block056.initial
+]
+
+theorem initials_exact : initial435WithFirstMiddleMask 10 = initials := by decide +kernel
+
+end FirstMiddle10
+
+end FiniteTopology.SortedLayerCatalogue.Shape435

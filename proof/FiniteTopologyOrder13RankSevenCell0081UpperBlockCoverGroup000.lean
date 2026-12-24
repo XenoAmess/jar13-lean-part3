@@ -1,0 +1,28 @@
+module
+
+public import FiniteTopologyOrder13RankSevenCell0081UpperBlock000Static
+public import FiniteTopologyOrder13RankSevenCell0081UpperBlock001
+public import FiniteTopologyOrder13RankSevenCell0081UpperBlock002Static
+public import FiniteTopologyOrder13RankSevenCell0081UpperBlock003Static
+public import FiniteTopologyOrder13RankSevenCell0081UpperBlock004Static
+public import FiniteTopologyOrder13RankSevenCell0081UpperBlock005Static
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13RankSevenCell0081.UpperBlockCover
+
+def group000 : List Rows := Order13RankSevenCell0081.UpperBlock000Static.bottomRoster ++ Order13RankSevenCell0081.UpperBlock001.bottomRoster ++ Order13RankSevenCell0081.UpperBlock002Static.bottomRoster ++ Order13RankSevenCell0081.UpperBlock003Static.bottomRoster ++ Order13RankSevenCell0081.UpperBlock004Static.bottomRoster ++ Order13RankSevenCell0081.UpperBlock005Static.bottomRoster
+
+theorem group000_covered : CoveredWeakLocalOrbitBank 13 3 3 Order13.certificates Order13RankSevenCell0081.blockMiddle group000 := by
+  simpa only [group000, List.append_assoc] using CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (Order13RankSevenCell0081.UpperBlock000Static.covered) Order13RankSevenCell0081.UpperBlock001.covered) Order13RankSevenCell0081.UpperBlock002Static.covered) Order13RankSevenCell0081.UpperBlock003Static.covered) Order13RankSevenCell0081.UpperBlock004Static.covered) Order13RankSevenCell0081.UpperBlock005Static.covered
+
+#print axioms group000_covered
+
+end Order13RankSevenCell0081.UpperBlockCover
+
+end FiniteTopology

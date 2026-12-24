@@ -1,0 +1,20 @@
+module
+
+public import FiniteTopologyOrder13CoordinateCoverageAssembly
+public import FiniteTopologyArchivedOrder13OrientedCoordinatePiece4_000Coverage
+public import FiniteTopologyArchivedOrder13OrientedCoordinatePiece4_001Coverage
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+theorem archivedOrder13ExpectedCoordinates4_covered : CoveredOrder13Coordinates archivedOrder13ExpectedCoordinates4 := by
+  simpa only [archivedOrder13ExpectedCoordinates4, List.append_assoc, CoveredOrder13Coordinates] using
+    CoveredOrder13Coordinates.append (archivedOrder13OrientedCoordinatePiece4_000_covered) archivedOrder13OrientedCoordinatePiece4_001_covered
+
+#print axioms archivedOrder13ExpectedCoordinates4_covered
+
+end FiniteTopology

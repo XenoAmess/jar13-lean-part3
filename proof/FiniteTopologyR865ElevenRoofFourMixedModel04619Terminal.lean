@@ -1,0 +1,760 @@
+module
+
+public import FiniteTopologyR865FirstLossDecodedSemantic
+public import FiniteTopologyR865MixedEdgeWeightBank
+public import FiniteTopologyR865MixedTriangleRosterWeightBank
+public import FiniteTopologyR865ElevenRoofFourMixedModel04619MaskWindow006
+
+@[expose] public section
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+def rows : Rows := [1920, 1920, 1952, 1984, 2016, 1664, 1792, 0, 0, 0, 0]
+
+def facets : List Nat := [129, 130, 136, 164, 176, 257, 258, 260, 328, 336, 513, 514, 548, 560, 584, 592, 1025, 1026, 1060, 1072, 1096, 1104]
+
+def originalOrder : StrictOrder 11 rows := orderCheck_sound (by decide +kernel)
+
+def weights : List (List Nat) := [[36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088], [129], [130], [257], [132, 144, 160], [513], [514], [258]]
+
+def witnesses000 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨796, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨99, ⟨[(0,7), (1,7), (0,8), (1,8)], [129]⟩⟩,
+  .edge ⟨202, ⟨[(1,7), (2,7), (1,8), (2,8)], [130]⟩⟩,
+  .edge ⟨169, ⟨[(0,7), (2,7), (0,8), (2,8)], [129]⟩⟩,
+  .edge ⟨920, ⟨[(2,5), (4,5), (3,6), (4,6), (2,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨33052, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨33176, ⟨[(2,5), (4,5), (3,6), (4,6), (2,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨858, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses001 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨3168, ⟨[(0,8), (1,8), (0,9), (1,9)], [257]⟩⟩,
+  .edge ⟨3929, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (1,8), (3,8), (0,9), (1,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨36185, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (1,8), (3,8), (0,9), (1,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨33114, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨39248, ⟨[(2,5), (4,5), (3,6), (4,6), (1,8), (3,8), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨293, ⟨[(0,7), (3,7), (0,8), (3,8)], [129]⟩⟩,
+  .edge ⟨16924, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨602, ⟨[(2,5), (4,5), (1,7), (2,7), (1,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses002 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨3075, ⟨[(0,7), (1,7), (0,9), (1,9)], [129]⟩⟩,
+  .edge ⟨3673, ⟨[(2,5), (4,5), (0,7), (2,7), (1,8), (4,8), (0,9), (1,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨5129, ⟨[(0,7), (2,7), (0,9), (2,9)], [129]⟩⟩,
+  .edge ⟨664, ⟨[(2,5), (4,5), (2,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨6736, ⟨[(2,5), (4,5), (1,8), (4,8), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨49180, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨202761, ⟨[(0,7), (2,7), (1,9), (2,9), (0,10), (1,10)], [129]⟩⟩,
+  .edge ⟨50201, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,9), (3,9)], [129]⟩⟩
+]
+
+def witnesses003 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨5280, ⟨[(0,8), (2,8), (0,9), (2,9)], [257]⟩⟩,
+  .edge ⟨396, ⟨[(2,7), (3,7), (2,8), (3,8)], [132, 144, 160]⟩⟩,
+  .edge ⟨34336, ⟨[(0,8), (4,8), (0,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨47424, ⟨[(2,5), (4,5), (3,6), (4,6), (1,8), (3,8), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨561, ⟨[(0,7), (4,7), (0,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨9233, ⟨[(0,7), (4,7), (0,9), (4,9)], [129]⟩⟩,
+  .edge ⟨557353, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨599040, ⟨[(0,9), (4,9), (0,10), (4,10)], [513]⟩⟩
+]
+
+def witnesses004 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨655378, ⟨[(1,7), (4,7), (1,10), (4,10)], [130]⟩⟩,
+  .edge ⟨2621737, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2171904, ⟨[(0,9), (4,9), (0,10), (4,10)], [513]⟩⟩,
+  .edge ⟨541196, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨573452, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2637836, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨788, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1605644, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses005 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨3670028, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1131520, ⟨[(0,9), (3,9), (0,10), (3,10)], [513]⟩⟩,
+  .edge ⟨9760, ⟨[(0,8), (4,8), (0,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨524841, ⟨[(2,5), (4,5), (0,7), (2,7), (0,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨525192, ⟨[(2,5), (4,5), (3,6), (4,6), (2,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨9524, ⟨[(3,7), (4,7), (0,8), (3,8), (0,9), (4,9)], [132, 144, 160]⟩⟩,
+  .edge ⟨525130, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨531264, ⟨[(2,5), (4,5), (3,6), (4,6), (1,8), (3,8), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses006 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨6154, ⟨[(1,7), (2,7), (1,9), (2,9)], [130]⟩⟩,
+  .edge ⟨9330, ⟨[(1,7), (4,7), (0,8), (1,8), (0,9), (4,9)], [130]⟩⟩,
+  .edge ⟨10258, ⟨[(1,7), (4,7), (1,9), (4,9)], [130]⟩⟩,
+  .edge ⟨17696, ⟨[(0,8), (3,8), (0,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2228242, ⟨[(1,7), (4,7), (1,10), (4,10)], [130]⟩⟩,
+  .edge ⟨4752, ⟨[(2,5), (4,5), (2,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨10816, ⟨[(1,8), (4,8), (1,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1180178, ⟨[(3,6), (4,6), (1,7), (4,7), (1,10), (3,10)], [130]⟩⟩
+]
+
+def witnesses007 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨16933, ⟨[(3,6), (4,6), (0,7), (3,7), (0,8), (4,8)], [129]⟩⟩,
+  .edge ⟨20864, ⟨[(2,8), (3,8), (2,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨18723, ⟨[(0,7), (1,7), (0,8), (3,8), (1,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨20500, ⟨[(2,5), (4,5), (3,7), (4,7), (2,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨4500, ⟨[(2,5), (4,5), (3,7), (4,7), (2,8), (3,8)], [132, 144, 160]⟩⟩,
+  .edge ⟨18752, ⟨[(1,8), (3,8), (1,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨4306, ⟨[(2,5), (4,5), (1,7), (4,7), (1,8), (2,8)], [130]⟩⟩,
+  .edge ⟨17036, ⟨[(3,6), (4,6), (2,7), (3,7), (2,8), (4,8)], [132, 144, 160]⟩⟩
+]
+
+def witnesses008 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨18826, ⟨[(1,7), (2,7), (2,8), (3,8), (1,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨5428, ⟨[(2,5), (4,5), (3,7), (4,7), (0,8), (3,8), (0,9), (2,9)], [132, 144, 160]⟩⟩,
+  .edge ⟨5234, ⟨[(2,5), (4,5), (1,7), (4,7), (0,8), (1,8), (0,9), (2,9)], [130]⟩⟩,
+  .edge ⟨589938, ⟨[(1,7), (4,7), (0,8), (1,8), (0,10), (4,10)], [130]⟩⟩,
+  .edge ⟨1197152, ⟨[(0,8), (1,8), (0,9), (3,9), (1,10), (3,10)], [257]⟩⟩,
+  .edge ⟨50290, ⟨[(3,6), (4,6), (1,7), (4,7), (0,8), (1,8), (0,9), (3,9)], [130]⟩⟩,
+  .edge ⟨327689, ⟨[(0,7), (2,7), (0,10), (2,10)], [129]⟩⟩,
+  .edge ⟨262354, ⟨[(2,5), (4,5), (1,7), (4,7), (1,8), (2,8)], [130]⟩⟩
+]
+
+def witnesses009 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨399360, ⟨[(1,9), (2,9), (1,10), (2,10)], [514]⟩⟩,
+  .edge ⟨196704, ⟨[(0,8), (1,8), (0,10), (1,10)], [257]⟩⟩,
+  .edge ⟨326, ⟨[(1,7), (3,7), (1,8), (3,8)], [130]⟩⟩,
+  .edge ⟨16916, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨328496, ⟨[(2,5), (4,5), (3,6), (4,6), (0,8), (3,8), (0,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨5936, ⟨[(2,5), (4,5), (3,6), (4,6), (0,8), (3,8), (0,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨525068, ⟨[(2,5), (4,5), (3,6), (4,6), (2,7), (3,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨3397, ⟨[(0,7), (3,7), (1,8), (3,8), (0,9), (1,9)], [129]⟩⟩
+]
+
+def witnesses010 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨524936, ⟨[(2,5), (4,5), (2,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1049228, ⟨[(3,6), (4,6), (2,7), (3,7), (2,8), (4,8)], [132, 144, 160]⟩⟩,
+  .edge ⟨3273, ⟨[(0,7), (2,7), (1,8), (2,8), (0,9), (1,9)], [129]⟩⟩,
+  .edge ⟨1311104, ⟨[(2,8), (3,8), (2,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨594080, ⟨[(2,5), (4,5), (0,8), (2,8), (0,10), (4,10)], [257]⟩⟩,
+  .edge ⟨2097490, ⟨[(3,6), (4,6), (1,7), (4,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨20818, ⟨[(2,5), (4,5), (1,7), (4,7), (1,8), (3,8), (2,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨850, ⟨[(3,6), (4,6), (1,7), (4,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses011 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨17413, ⟨[(0,7), (3,7), (0,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨199680, ⟨[(0,9), (1,9), (0,10), (1,10)], [513]⟩⟩,
+  .edge ⟨402240, ⟨[(2,5), (4,5), (3,6), (4,6), (1,8), (3,8), (1,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1114400, ⟨[(0,8), (3,8), (0,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2162976, ⟨[(3,6), (4,6), (0,8), (3,8), (0,10), (4,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨590624, ⟨[(3,6), (4,6), (0,8), (3,8), (0,10), (4,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨13184, ⟨[(2,5), (4,5), (3,6), (4,6), (2,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨6162, ⟨[(2,5), (4,5), (1,7), (4,7), (1,9), (2,9)], [130]⟩⟩
+]
+
+def witnesses012 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨45440, ⟨[(2,5), (4,5), (3,6), (4,6), (2,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2097428, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨6484, ⟨[(2,5), (4,5), (3,7), (4,7), (1,8), (3,8), (1,9), (2,9)], [132, 144, 160]⟩⟩,
+  .edge ⟨33817, ⟨[(2,5), (4,5), (0,7), (2,7), (0,9), (4,9)], [129]⟩⟩,
+  .edge ⟨196809, ⟨[(0,7), (2,7), (1,8), (2,8), (0,10), (1,10)], [129]⟩⟩,
+  .edge ⟨15110, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (3,7), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1093830, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (3,7), (1,8), (2,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨61638, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (3,7), (1,8), (2,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses013 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨17945, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,9), (3,9)], [129]⟩⟩,
+  .edge ⟨333920, ⟨[(0,8), (1,8), (1,9), (2,9), (0,10), (2,10)], [257]⟩⟩,
+  .edge ⟨1120372, ⟨[(2,5), (4,5), (3,7), (4,7), (0,8), (1,8), (1,9), (2,9), (0,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨3145748, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1310740, ⟨[(2,5), (4,5), (3,7), (4,7), (2,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨63494, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (3,7), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨6336, ⟨[(1,8), (2,8), (1,9), (2,9)], [258]⟩⟩,
+  .edge ⟨12928, ⟨[(2,5), (4,5), (2,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses014 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨16966, ⟨[(3,6), (4,6), (1,7), (3,7), (1,8), (4,8)], [130]⟩⟩,
+  .edge ⟨1049158, ⟨[(3,6), (4,6), (1,7), (3,7), (1,8), (4,8)], [130]⟩⟩,
+  .edge ⟨336416, ⟨[(2,5), (4,5), (0,8), (4,8), (0,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨594, ⟨[(1,7), (4,7), (1,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1063430, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (3,7), (1,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨393408, ⟨[(1,8), (2,8), (1,10), (2,10)], [258]⟩⟩,
+  .edge ⟨327840, ⟨[(0,8), (2,8), (0,10), (2,10)], [257]⟩⟩,
+  .edge ⟨197465, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (1,8), (3,8), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses015 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨396448, ⟨[(0,8), (2,8), (0,9), (1,9), (1,10), (2,10)], [257]⟩⟩,
+  .edge ⟨394064, ⟨[(2,5), (4,5), (3,6), (4,6), (1,8), (3,8), (1,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨3366, ⟨[(1,7), (3,7), (0,8), (3,8), (0,9), (1,9)], [130]⟩⟩,
+  .edge ⟨330770, ⟨[(2,5), (4,5), (1,7), (4,7), (0,9), (1,9), (0,10), (2,10)], [130]⟩⟩,
+  .edge ⟨9034, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨271520, ⟨[(2,5), (4,5), (0,8), (2,8), (0,9), (4,9)], [257]⟩⟩,
+  .edge ⟨265394, ⟨[(2,5), (4,5), (1,7), (4,7), (0,8), (2,8), (0,9), (1,9)], [130]⟩⟩,
+  .edge ⟨592914, ⟨[(1,7), (4,7), (0,9), (1,9), (0,10), (4,10)], [130]⟩⟩
+]
+
+def witnesses016 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨262548, ⟨[(2,5), (4,5), (3,7), (4,7), (2,8), (3,8)], [132, 144, 160]⟩⟩,
+  .edge ⟨8778, ⟨[(2,5), (4,5), (1,7), (2,7), (1,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨9001, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨593236, ⟨[(3,7), (4,7), (1,8), (3,8), (0,9), (1,9), (0,10), (4,10)], [132, 144, 160]⟩⟩,
+  .edge ⟨410246, ⟨[(3,6), (4,6), (1,7), (3,7), (2,8), (4,8), (1,10), (2,10)], [130]⟩⟩,
+  .edge ⟨214022, ⟨[(1,7), (3,7), (0,9), (3,9), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨21120, ⟨[(3,6), (4,6), (2,8), (4,8), (2,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨345728, ⟨[(3,6), (4,6), (2,8), (4,8), (0,9), (3,9), (0,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses017 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨1083398, ⟨[(3,6), (4,6), (1,7), (3,7), (1,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨787072, ⟨[(2,5), (4,5), (2,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2196480, ⟨[(0,9), (4,9), (0,10), (4,10)], [513]⟩⟩,
+  .edge ⟨623616, ⟨[(0,9), (4,9), (0,10), (4,10)], [513]⟩⟩,
+  .edge ⟨33081, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨593472, ⟨[(1,8), (4,8), (0,9), (1,9), (0,10), (4,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨37248, ⟨[(3,6), (4,6), (2,8), (3,8), (2,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨393606, ⟨[(1,7), (3,7), (2,8), (3,8), (1,10), (2,10)], [130]⟩⟩
+]
+
+def witnesses018 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨412032, ⟨[(2,8), (3,8), (1,9), (3,9), (1,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨6249, ⟨[(0,7), (2,7), (0,8), (1,8), (1,9), (2,9)], [129]⟩⟩,
+  .edge ⟨51321, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (2,7), (0,8), (1,8), (1,9), (3,9)], [129]⟩⟩,
+  .edge ⟨393321, ⟨[(0,7), (2,7), (0,8), (1,8), (1,10), (2,10)], [129]⟩⟩,
+  .edge ⟨331142, ⟨[(1,7), (3,7), (2,8), (3,8), (0,9), (1,9), (0,10), (2,10)], [130]⟩⟩,
+  .edge ⟨263056, ⟨[(2,5), (4,5), (3,6), (4,6), (2,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨262800, ⟨[(2,5), (4,5), (2,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨41290, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses019 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨3634, ⟨[(1,7), (4,7), (0,8), (4,8), (0,9), (1,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1081364, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2113556, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨49172, ⟨[(3,6), (4,6), (3,7), (4,7)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨262321, ⟨[(2,5), (4,5), (0,7), (4,7), (0,8), (2,8)], [129]⟩⟩,
+  .edge ⟨589841, ⟨[(0,7), (4,7), (0,10), (4,10)], [129]⟩⟩,
+  .edge ⟨196611, ⟨[(0,7), (1,7), (0,10), (1,10)], [129]⟩⟩,
+  .edge ⟨5137, ⟨[(2,5), (4,5), (0,7), (4,7), (0,9), (2,9)], [129]⟩⟩
+]
+
+def witnesses020 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨4273, ⟨[(2,5), (4,5), (0,7), (4,7), (0,8), (2,8)], [129]⟩⟩,
+  .edge ⟨5420, ⟨[(2,7), (3,7), (0,8), (3,8), (0,9), (2,9)], [132, 144, 160]⟩⟩,
+  .edge ⟨265425, ⟨[(2,5), (4,5), (0,7), (4,7), (1,8), (2,8), (0,9), (1,9)], [129]⟩⟩,
+  .edge ⟨51313, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (1,8), (1,9), (3,9)], [129]⟩⟩,
+  .edge ⟨2115697, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (1,8), (1,9), (3,9)], [129]⟩⟩,
+  .edge ⟨3276913, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (1,8), (1,10), (3,10)], [129]⟩⟩,
+  .edge ⟨10353, ⟨[(0,7), (4,7), (0,8), (1,8), (1,9), (4,9)], [129]⟩⟩,
+  .edge ⟨3665, ⟨[(0,7), (4,7), (1,8), (4,8), (0,9), (1,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses021 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨196902, ⟨[(1,7), (3,7), (0,8), (3,8), (0,10), (1,10)], [130]⟩⟩,
+  .edge ⟨51416, ⟨[(2,5), (4,5), (3,6), (4,6), (1,8), (2,8), (1,9), (3,9)], [258]⟩⟩,
+  .edge ⟨18970, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,9), (3,9)], [130]⟩⟩,
+  .edge ⟨2115610, ⟨[(2,5), (4,5), (3,6), (4,6), (1,7), (2,7), (1,9), (3,9)], [130]⟩⟩,
+  .edge ⟨3242, ⟨[(1,7), (2,7), (0,8), (2,8), (0,9), (1,9)], [130]⟩⟩,
+  .edge ⟨1185804, ⟨[(2,7), (3,7), (1,9), (2,9), (1,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨332800, ⟨[(0,9), (2,9), (0,10), (2,10)], [513]⟩⟩,
+  .edge ⟨444432, ⟨[(2,5), (4,5), (3,6), (4,6), (1,9), (3,9), (1,10), (2,10)], [514]⟩⟩
+]
+
+def witnesses022 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨3282960, ⟨[(2,5), (4,5), (3,6), (4,6), (1,9), (2,9), (1,10), (3,10)], [514]⟩⟩,
+  .edge ⟨1218576, ⟨[(2,5), (4,5), (3,6), (4,6), (1,9), (2,9), (1,10), (3,10)], [514]⟩⟩,
+  .edge ⟨378992, ⟨[(2,5), (4,5), (3,6), (4,6), (0,8), (1,8), (1,9), (3,9), (0,10), (2,10)], [257]⟩⟩,
+  .edge ⟨17731, ⟨[(0,7), (1,7), (1,8), (3,8), (0,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨1119244, ⟨[(2,7), (3,7), (0,9), (2,9), (0,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨393226, ⟨[(1,7), (2,7), (1,10), (2,10)], [130]⟩⟩,
+  .edge ⟨443504, ⟨[(2,5), (4,5), (3,6), (4,6), (0,8), (1,8), (0,9), (3,9), (1,10), (2,10)], [257]⟩⟩,
+  .edge ⟨327786, ⟨[(1,7), (2,7), (0,8), (1,8), (0,10), (2,10)], [130]⟩⟩
+]
+
+def witnesses023 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨377872, ⟨[(2,5), (4,5), (3,6), (4,6), (0,9), (3,9), (0,10), (2,10)], [513]⟩⟩,
+  .edge ⟨35136, ⟨[(3,6), (4,6), (1,8), (3,8), (1,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨196933, ⟨[(0,7), (3,7), (1,8), (3,8), (0,10), (1,10)], [129]⟩⟩,
+  .edge ⟨660576, ⟨[(2,5), (4,5), (0,8), (1,8), (0,9), (2,9), (1,10), (4,10)], [257]⟩⟩,
+  .edge ⟨5680, ⟨[(2,5), (4,5), (0,8), (4,8), (0,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨398432, ⟨[(0,8), (1,8), (0,9), (2,9), (1,10), (2,10)], [257]⟩⟩,
+  .edge ⟨418112, ⟨[(2,5), (4,5), (1,8), (3,8), (3,9), (4,9), (1,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨24906, ⟨[(2,5), (4,5), (1,7), (2,7), (1,8), (3,8), (3,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses024 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨206656, ⟨[(3,6), (4,6), (1,8), (3,8), (0,9), (4,9), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨230720, ⟨[(3,6), (4,6), (1,8), (3,8), (0,9), (4,9), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨336896, ⟨[(2,5), (4,5), (0,9), (4,9), (0,10), (2,10)], [513]⟩⟩,
+  .edge ⟨361488, ⟨[(2,5), (4,5), (0,9), (4,9), (0,10), (2,10)], [513]⟩⟩,
+  .edge ⟨61605, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (3,7), (0,8), (2,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨2508816, ⟨[(2,5), (4,5), (3,6), (4,6), (1,9), (3,9), (1,10), (2,10)], [514]⟩⟩,
+  .edge ⟨215328, ⟨[(0,8), (3,8), (1,9), (3,9), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨24588, ⟨[(2,5), (4,5), (2,7), (3,7), (3,9), (4,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses025 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨196778, ⟨[(1,7), (2,7), (0,8), (2,8), (0,10), (1,10)], [130]⟩⟩,
+  .edge ⟨14085, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (3,7), (0,9), (2,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨10440, ⟨[(2,5), (4,5), (1,8), (2,8), (1,9), (4,9)], [258]⟩⟩,
+  .edge ⟨215212, ⟨[(2,7), (3,7), (0,8), (2,8), (1,9), (3,9), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨398339, ⟨[(0,7), (1,7), (0,9), (2,9), (1,10), (2,10)], [129]⟩⟩,
+  .edge ⟨345100, ⟨[(2,7), (3,7), (0,9), (3,9), (0,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨214220, ⟨[(2,7), (3,7), (1,8), (2,8), (0,9), (3,9), (0,10), (1,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨9384, ⟨[(2,5), (4,5), (0,8), (2,8), (0,9), (4,9)], [257]⟩⟩
+]
+
+def witnesses026 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨333827, ⟨[(0,7), (1,7), (1,9), (2,9), (0,10), (2,10)], [129]⟩⟩,
+  .edge ⟨17987, ⟨[(3,6), (4,6), (0,7), (1,7), (1,8), (4,8), (0,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨327875, ⟨[(0,7), (1,7), (1,8), (2,8), (0,10), (2,10)], [129]⟩⟩,
+  .edge ⟨524874, ⟨[(2,5), (4,5), (1,7), (2,7), (1,8), (4,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨5226, ⟨[(1,7), (2,7), (0,8), (1,8), (0,9), (2,9)], [130]⟩⟩,
+  .edge ⟨1049125, ⟨[(3,6), (4,6), (0,7), (3,7), (0,8), (4,8)], [129]⟩⟩,
+  .edge ⟨3932325, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (3,7), (0,8), (2,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨33073, ⟨[(3,6), (4,6), (0,7), (4,7), (0,8), (3,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses027 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨1179939, ⟨[(0,7), (1,7), (0,8), (3,8), (1,10), (3,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨402211, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (1,7), (0,8), (3,8), (1,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨348448, ⟨[(0,8), (3,8), (2,9), (3,9), (0,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨327980, ⟨[(2,7), (3,7), (0,8), (3,8), (0,10), (2,10)], [132, 144, 160]⟩⟩,
+  .edge ⟨19008, ⟨[(3,6), (4,6), (1,8), (4,8), (1,9), (3,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨3935429, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (3,7), (1,8), (2,8), (0,9), (1,9)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨20006, ⟨[(3,6), (4,6), (1,7), (3,7), (0,8), (4,8), (0,9), (1,9)], [130]⟩⟩,
+  .edge ⟨336707, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (1,7), (1,8), (3,8), (0,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩
+]
+
+def witnesses028 : List (FirstCoverCocycleBlocker 11) := [
+  .edge ⟨319653, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (3,7), (0,8), (2,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨393548, ⟨[(2,7), (3,7), (1,8), (3,8), (1,10), (2,10)], [132, 144, 160]⟩⟩,
+  .edge ⟨2900133, ⟨[(2,5), (4,5), (3,6), (4,6), (0,7), (3,7), (0,8), (2,8)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨414016, ⟨[(1,8), (3,8), (2,9), (3,9), (1,10), (2,10)], [36, 144, 160, 520, 528, 544, 576, 1032, 1040, 1056, 1088]⟩⟩,
+  .edge ⟨594944, ⟨[(2,5), (4,5), (0,9), (2,9), (0,10), (4,10)], [513]⟩⟩
+]
+
+def fixedBlockers : List (FirstCoverCocycleBlocker 11) := witnesses000 ++ witnesses001 ++ witnesses002 ++ witnesses003 ++ witnesses004 ++ witnesses005 ++ witnesses006 ++ witnesses007 ++ witnesses008 ++ witnesses009 ++ witnesses010 ++ witnesses011 ++ witnesses012 ++ witnesses013 ++ witnesses014 ++ witnesses015 ++ witnesses016 ++ witnesses017 ++ witnesses018 ++ witnesses019 ++ witnesses020 ++ witnesses021 ++ witnesses022 ++ witnesses023 ++ witnesses024 ++ witnesses025 ++ witnesses026 ++ witnesses027 ++ witnesses028
+
+def cert : PackedFirstMixedCocycleCertificate 11 := ⟨facets, fixedBlockers.toArray, "A_iJAPlTAIoRAAFFAABMADPNAAIDAACuAAqPAALZAABqAANHAAAIAAPlAAEqAApXAAcVAATLAAAQAAZhAAWbAABsAAYdAAB6AAGOAAbBAAFOAACMAAohAAfdAAB6AAnBAAiLAAA4AAknAAE6AAmfAAFyAABIAAAkAAFcAABgABULABBVAAuXAAAQAA4hAAxlAACYAAzBAAA4AA1ZAACaAA3jAACSAACQAA6BAAA4AA8ZAACaABAjAA_lAADyAAGgAAE8ABLhABIXABFBAAA4ABHdAAB6AACwABKBAAA4AAAgABRXABOBAAA4ABQdAAB6AACwABTBAAA4AAAgABqXABnVABYBAAFOABihABbfAAFyABdbAABsABfdAAB6ABhZAAAoAAGIABmlABljAADyAAE8AADsABpZAAAoAAAwADAVACphAB8lABvfAAGGABxbAAGEABzZAAFcAB7HAB2BAACMAB6dAB5pAABSAAEQAADaAABgACMBACHHACAfAADGACCZAAAkACEbAAA6ACGdAADQAADaACJnAAE6ACLZAAE-AABgACoHACZfACQnAAEWACSrAAEUACUjAAGCACYdACXpAABSAAGsAAHEACjbACcnAAA-ACipACfdAABSAChrAABEAAHEAAEQACndACmpAABSAAEQAAHAAAAGAC7HAC2BACtZAAAkAC1lACwfAADGACybAAA6AC0dAADQAADaAADsAC6lAC5jAADyAAE8AADsAC_jAC-lAADyAADsAAGQADKhADJHADIBADFlAACMADHjAADuAADwAAAgAAFYADOlADNjAADyAACyAADsAEfPADoLADTZAABqADVHAAAIADXlAAEqADjVADghADbnAAC6ADddAABmADffAAA0AABIADiBAAA4AACMADnhADmBAAA4AAAkAAFcADqHAAAIADsZAABqADulAAEqAEWVAENhAEADAD5jAD0nAABAAD2rAABoAD4pAABuAABQAD_XAD8nAAD-AD-BAAAgAAEmAACQAEMXAELBAEEnAAE6AEGbAAA6AEKdAEJjAACyAAFqAAGOAAACAABgAEVDAEUjAETBAESXAAAgAADSAACMAACSAAFuAEehAEdjAEcDAEbBAAE8AAAkAAGoAAF6AAFcAGbLAFEVAEvhAEkBAAA4AEmlAACYAEoZAACaAEuXAErDAAEwAEtjAACyAADqAADcAExBAAA4AE3DAE0XAAEwAE2ZAACaAADcAE5ZAACaAFDHAFClAE9fAAA0AE_bAABUAFBdAABmAADOAAGkAAAEAFohAFHBAAA4AFZXAFQDAFNjAFMdAAGMAACwAFPlAACYAADqAFSlAACYAFYHAFXjAFWdAAGMAACwAADqAAAEAFnHAFclAACYAFmjAFlDAFgnAABAAFipAABuAFkrAABoAAG6AAAgAADqAACkAFqBAAA4AGSHAGFDAFyXAFvZAABgAFxdAAFUAACwAGEjAF1nAABAAGDZAF4rAABoAGCbAGBfAF8pAABuAGAdAF_lAAFqAAG6AABSAAEUAAA-AADcAACyAGRlAGQXAGPjAGOdAGLfAAFeAGNrAAGKAAEUAACwAAE8AAAgAAGkAGajAGZDAGYZAGXXAAC-AACkAAAkAAAEAADIAHxVAHKhAGzBAGsHAGhZAAAkAGjfAADGAGnDAGmXAAAgAADcAGpbAAA6AGrdAADQAADOAGyDAGvXAAAgAGxbAAA6AAGUAAAEAHJDAG6XAG3lAAD2AG5jAACyAADqAHIHAG_lAG-ZAAFcAADcAHHjAHCnAABAAHErAABoAHGpAABuAAGsAADqAAAGAAACAHiBAHZHAHOZAAAkAHYXAHRDAAAgAHTfAADGAHVbAAA6AHXdAADQAADOAADcAHhDAHcXAAAgAHgjAHfZAAE-AADcAACSAAAEAHwHAHvDAHujAHrXAHoZAABgAHqlAAFqAADsAHtlAAFqAADsAACSAAACAAAGAIRhAIGHAIFXAH8DAH5jAH4ZAABgAAAwAH7ZAABgAAAwAIEBAIDZAIAjAAAsAIClAACMAADqAAAwAAACAAAQAIQXAIPDAIMjAILBAAE8AAAGAIOZAAC-AAAwAAAEAAAQAIfHAIejAIdZAIYDAIXXAABgAAAQAIclAIbXAACQAAAQAADsAAAwAACSAInjAImZAIlDAIkXAAC-AAAQAAAEAAAwAACSALkPAJ9LAJANAItDAADmAI5VAIwZAAAwAIyBAAA4AI0lAAEsAI2HAAAmAI4XAAAQAABgAI7BAAA4AI9ZAABqAI_HAAAmAAAkAJaVAJDZAAAwAJFHAAAmAJHlAAEsAJRFAJKdAACWAJQXAJNDAAEwAJPbAABUAAF-AAB6AJZDAJYjAJVXAAEwAJXfAAA0AAFyAAHCAACUAJsFAJddAACWAJfBAAA4AJnhAJilAADsAJkZAABqAJmHAAAmAAAkAJpZAABqAJrlAAEsAAFcAJuBAAA4AJ2hAJ1DAJyHAAAmAJ0ZAABqAAAkAACUAJ8DAJ5ZAABqAJ7HAAAmAAAkAACUAKjNAKADAADmAKCHAAAmAKEZAABqAKGlAAEsAKahAKVVAKUXAKLBAAFOAKNnAAEaAKTFAKQdAACWAKSjAACyAAFqAAAaAABgAKZFAKYdAACWAABmAAFCAKiVAKhBAKgFAKfdAACWAAG0AAG2AACMAAFcALFdAKmFAACWAK8hAK1VAKqlAAEOAK0BAKtHAAAmAKvZAABqAKzDAKyjAAE8AAHCAACUAAAaAK7DAK4ZAABqAK6HAAAmAAFCAACUAK-HAAAmALAZAABqALEVALDlAAEsAAG2AAFCALjVALYhALJlAAEsALLHAAAmALTDALSXALPjAACyALRZAABqAAHGAAB6ALXBALWbAAA6AAF-AAACALaHAAAmALclAAEsALijALhDALgZAABqAAG0AAFuAACSAABmANaLAMlNALoDAADmAL8VALrBAAA4ALtZAAF4AL7dALwFAACWALyXAAAQAL2hAL1fAAA0AAEcAL6HAL5fAAA0AAEcAAAyAAByAMQFAL_dAACWAMHhAMCBAAA4AMGZAMFXAAAoAAAgAAByAMPZAMKXAAAoAMOpAMNBAAA4AAAgAABSAAByAMcXAMTBAAA4AMVZAAAoAMZhAMYdAAG4AAByAMbdAAG4AAByAMghAMfBAAA4AAAgAMklAMjBAAA4AAAgAAEoAM7FAModAACWAM6XAMtVAMsZAAF4AAByAM5ZAMwDAAC-AM0pAMzBAAA4AAFmAM4hAM3BAAA4AAFmAABSAAByAAB6ANDVANCDAM_XAAEwANBZAAF4AADcAACUANZDANQXANPHANIZAABgANMhANLdAAFUAAByANOdAAFUAAByAAAyANUjANTBAAA4AACeANYhANXBAAA4AACeAACyAACUAOYNANdDAADmAOHVAN0hANrBANodANjFAACWANlXAAFOANnHAADQAAAyANqZAAE-AAByANzFANudAACWANyXANxZAAAoAAByAAB0AAAaAN-BAN7dAN4FAACWAN6HAADQAAAyAN9ZAAE-AAByAOGFAOBdAACWAOFXAOEZAAAoAAByAAB0AAAaAOLFAOKdAACWAABmAORhAOQXAOPZAAAoAAAwAAD0AOXHAOWXAOVZAAAoAAAwAAD0AAAyAPMVAOvhAOkBAOhdAOeFAACWAOgHAADQAAAyAOjZAAE-AAByAOuFAOndAACWAOtXAOsDAOrZAAC-AAByAAACAAB6AAAaAO_HAO2dAOzFAAAcAO1BAADQAAAaAO-ZAO5BAAAkAO9DAO8XAABgAAB6AAACAAByAPLDAPKFAPFXAPEBAAAgAAAGAPJZAPIdAAB2AAB6AADcAAAyAAAEAPYhAPXXAPSDAPRZAAC-AAAwAPWFAPVdAACWAABmAACUAAAQAPkZAPdFAPcdAAB2AABmAPjDAPijAPhXAAC-AAAQAACSAACUAAAwAkDFAVwRARlPAQWLAPrZAAB4APtHAAAyAPvlAAEAAQNVAP-DAPzBAAAaAP9hAP2NAACUAP4XAAD0AP6rAAC4AP8dAABmAAG4AACMAQKhAQJXAQCNAAAQAQErAAC4AQGBAAAaAQIbAABaAAECAABgAQMBAAAaAACMAQVhAQSDAQRBAAAaAAAkAQUBAAAaAAAkAAFcAQ6NAQZZAAB4AQbHAAAyAQdlAAEAAQvVAQgDAACUAQqhAQpXAQkBAACeAQmfAAFyAQonAAEGAABWAABgAQuBAQtXAACeAABgAACMAQ5hAQyDAACUAQ4BAQ3XAQ2fAAFyAAA0AABgAAAkAAFcAQ8HAAAyAQ-ZAAB4ARaVARBlAAEAARThARODARJXARGBAAAgARIjAACyAAEmARNBARMdAACwAAG4AAEiARSBARRbAAA6AAECAAACARZDARYXARXBAAAgAACMAADSAAFuARclAAEAARkhARjDARijARhBAAE8AAAkAAF6AAGoAAFcATlLASSNARtVARqZAACCARsdAABmAAEMASDhARwDAACUARyBAAAaAR2ZAR1XAADEAAAgASCHASBdAR6fAAAKAR8rAAC4AR-lAAG2ASAXAAB6AAAgAAEMAAAkASPfASGdAAE2ASIBAAAaASOZASLXAAAYASNDAACUAAAgAAEMASRrAADCAAEUATCHASndASWVAABmASYfAAAKASkhASbrAAC4ASdlAAG2AShXASgjAAGMAADqASjZAAB2AADcASmrAADCAAEUASrVASqZAACCAAEMAS1hASuBAAAaAS0DASzXASyZAABgAAEMAAG4AAGiATBXAS4fAAAKATAlAS_ZAS8DAABgAS-rAADCAAEUAAEMAAEOAAG4ATkDATTXATGVAAD0ATOhATJjAAFQATLZAAC-ATNBAAAaAAAkATQZAAC-ATSBAAAaAAAkATdVATYhATXdAABmAAG4ATaBAAAaATcZAACCAADcAThhATgBAAAaAACkATjBAAAaAACkAAAEAVVVAUUhAT5dATwHATrfAAAKATtZAAB2ATvbAAGOAADeAT0NATzBAACwAAAGAT4DAT3BAACwAAAGAAAEAUTZAUEXAT9DAAC-AT_NAADEAUDHAUCBAAAkAAACAAAEAUQHAUHBAAAkAUPNAUKfAAAKAUMlAAFcAUOnAAHIAAESAAG4AUSnAAHIAACgAAEMAVCHAUrdAUYfAAAKAUaZAAB2AUkNAUdDAACUAUjlAUgrAADCAUibAAGOAADeAADsAUqlAUnrAADCAUpbAAGOAADeAADsAVBZAU6NAUvXAADEAUxBAAAkAUzDAACUAU5lAU2pAADYAU4jAAHCAAE8AADsAU8BAAAkAVADAU_XAABgAAG4AAACAAEMAVMNAVLBAVGZAAE-AVIDAACUAVKdAACwAAEMAAAGAVUDAVTBAVQXAAAgAVSZAAE-AADcAAAGAAAEAVhNAVgZAVZXAADEAVdHAVcfAAAKAAA0AVfDAACUAAFYAAAwAVpHAVoZAVnXAVmfAAAKAAA0AAAQAAAwAVvXAVuDAVtZAAC-AAAwAAAEAAAQAcGdAXlHAV0fAAAqAW-VAV3ZAAB2AW9PAWahAV7lAAGaAWVXAWIDAV_jAACyAWBbAABkAWDBAAAgAWFrAAE0AWHNAAAEAAC0AWKBAACwAWMbAAGOAWOjAACyAWULAWRrAAE0AWTNAAAQAAC0AAGyAWZNAWYjAAGcAACQAAFyAW0LAWdBAAAGAWpXAWgDAAFYAWibAAGOAWojAWllAADwAWnNAAAQAAG-AAE8AWzNAWsDAAAEAWylAWvbAAD6AWxjAADqAAE8AAGgAAFyAW4NAW3rAAE0AAC4AW8XAW7rAAE0AAC4AAFyAAEcAXahAXBZAAB2AXZPAXYLAXNNAXGDAAAEAXIBAAAGAXKjAACSAXMlAADsAAGYAXXXAXQlAADsAXSjAAGWAXUrAAE0AXWbAAGOAAC0AAFyAAA0AAEcAXkLAXdZAAB2AXfbAAGOAXjPAXirAAE0AABEAAC8AAA0AZ1VAY4hAYNDAXqZAAB2AXsfAAE2AYMPAXvBAACwAX9XAX6LAXzlAADsAX1jAACyAX3bAABkAX5NAAAQAAC0AX8nAAD-AAA8AYLNAYELAYBjAACSAYDlAACOAACQAYKnAYHjAABAAYJbAAA-AAEEAAA8AAFyAAEcAYzNAYclAYRZAAB2AYTfAAE2AYbPAYWLAADsAYYBAACwAYabAAGEAAEEAAEcAYeZAAB2AYuPAYhBAACwAYlLAYkjAACSAAFqAYnfAAE2AYtjAYsnAYrbAAA-AAEEAAA8AAFqAYynAYxbAAA-AAC8AABYAY3bAY2nAAA-AABcAAD4AZmLAZJNAY8ZAAB2AY-BAACwAZGPAZFlAZCjAADqAZEDAACOAAE8AACMAZIfAAE2AAEcAZdPAZWDAZNBAACwAZRXAZQlAAD8AACMAZTZAAAwAZVfAAE2AAFyAZYBAACwAZcbAZblAAD6AACMAAD4AZlDAZgZAAB2AZkXAZjbAABkAAC8AADcAAAEAZoBAACwAZ0PAZtDAZsrAAE0AAC4AZzNAZylAZxjAADqAAE8AACMAAACAAAGAbFLAZ4ZAAB2Aa2PAajhAaKNAZ9lAADsAaJBAaADAAACAaIXAaDrAAE0AaFfAAE2AaHjAACSAAFqAABgAAAkAaYDAaNlAADsAaVXAaUBAaRjAAE8AaTbAABkAAC0AAAkAaXfAAE2AAFyAaalAADsAaiXAahbAagnAafBAAE6AAAkAABcAAD4AABgAa1lAaoNAanBAAE4AAAkAawXAarfAAE2AavnAaurAAE0AAEUAAEWAa0nAazfAAE2AAFyAABeAAFcAa8NAa7nAa6fAAE2AAEcAABYAbEbAbDnAbCXAbBDAABkAAAEAADcAABYAAC8AcDPAbiNAbZhAbSDAbLZAAB2AbRBAbOlAACOAbQfAAE2AAA0AAAkAbWBAbVfAAE2AAA0AbYZAAB2AAAkAbbZAAB2AbhlAbgnAbfrAAE0AAC4AAC6AAFcAb2hAbvDAbuXAbnZAAB2AbtBAbqjAAE8AbsfAAE2AAA0AAAkAAAQAb1BAb0bAbzZAAB2AAGoAABUAAACAcCbAcBXAb6DAABkAcAnAb_jAb-ZAAB2AAGoAACSAABcAAAQAABUAcFZAAB2AAAwAhyPAfdNAdmLAcxVAcMZAAAwAcWlAcPDAACOAcRBAAE4AcThAADsAcVjAADqAAE8AciDAcZXAAAQAcbBAAACAcfhAcejAACSAACQAchHAAAEAACMAcuHAclBAAAGAcnXAAAQActhAcqbAAGeAcsjAACSAACQAAGgAcwXAAAQAABgAdRhAc-DAc1lAACOAc3ZAAB8Ac5jAACSAc7BAAACAc9HAAAEAAAkAdIBAdBlAADsAdDZAAFAAdFHAAAGAdHjAACSAAFqAdKlAADsAdOZAdNXAADcAAAgAdQjAACSAAGYAdXDAdUZAAB8AdWlAACOAAFcAddBAdalAAE4AdcZAAFAAAFcAdhlAdgpAADYAABSAdlZAdkXAADcAAAgAAFcAfcVAe7hAeOBAd1lAdsDAACOAduZAAE-AdwHAACMAdybAAA6Ad0XAAFEAABgAd3ZAAE-Ad9DAd6XAAAgAd8jAAE8AACQAeHHAeAfAADGAeCXAACkAeEbAAA6AeGjAADIAACQAeNXAeKbAAA6AeMjAACyAAFqAABgAecDAeRlAACOAeZnAeUXAAD-AeWZAAB8AeYjAABAAACQAebHAAAEAABWAeklAefpAADYAejXAeijAACyAAGwAAB0Ae2HAe1XAewpAepZAADcAerbAAGUAetfAAEyAevjAACyAAGyAeybAAGUAe0jAACyAAGwAAB0Ae6nAe5bAAA-AAEEAABWAfJBAfCXAe_ZAADcAfBlAAFEAAG0AfEZAAE-AfIlAfHpAADYAAC2AAG0AfPDAfMHAAAEAfOlAACOAACMAfbjAfSlAADqAfaHAfZXAfYpAfXZAADcAAG0AAC2AAB0AACMAAE8AABmAg3LAg2XAgBDAfuVAfjlAAD8AflZAAAwAftjAfohAACyAfqHAAFYAfsBAAAgAACMAAHGAf6hAfxZAAC-AfzlAADsAf5jAf2BAAE8Af4HAAGQAAAkAAHGAf8ZAAC-AgAlAf_pAADYAABSAAFcAgnVAgcHAgFBAAAGAgPhAgIlAADsAgKZAAAwAgMbAAGeAgOjAACyAAC0AgbjAgSlAADwAgYpAgVZAAAwAgXbAAGeAAG-AgabAAGeAAG-AAE8AgmbAgflAAD6AgjhAginAAA-AABcAglBAAA6AACMAAD4Ag1BAgqHAAAGAg0bAgtlAAE4AgznAgwhAAE6AgyZAAFAAAFcAABcAAD4AAFmAAB6AhxVAhWhAhVXAhEDAg9BAAAgAg_lAAD2AhBjAACyAhDbAABkAAC0AhQHAhPBAhIZAAAkAhKlAACMAhMbAAA6AhOjAACyAAC0AAACAhUbAhTnAAA-AABcAAD4AAB6AhwXAhhDAhgjAhbZAAC-AhfpAherAABoAAC4AAC2AACSAhrHAhqBAhlZAAAkAhplAhopAADYAAC2AAG0AAACAhvbAhuBAAA6AAACAAD4AAB6AABmAkCZAjHVAiKhAiDXAh4DAAC-AiAHAh7lAAFcAh9BAAAkAh_pAAFoAACmAiCnAAHIAABYAiJNAiGnAAHIAiIlAAFcAAESAAB6AiyHAidXAiODAABgAiQBAAAkAiYlAiTpAADYAiXLAiWjAACQAAE8AAC2AicLAibNAAAQAAGkAADsAixNAiqLAihBAAAkAijDAACEAipjAimlAAF6AionAAF2AAESAAE8AisBAAAkAiwlAivpAADYAAC2AADsAAB6AjCNAi_LAi2DAACEAi6lAi5XAAAQAACAAi-nAi9BAAE-AACMAABYAjBBAAE-AAAGAjGDAjFXAAC-AAB6AAAEAkBLAjsNAjnhAjSXAjNDAAC-AjPpAADUAjRlAADSAACmAjaDAjVnAACGAjZlAjYHAAFuAABYAAESAjmHAjflAjeBAACMAAAgAjlpAjknAjjBAAE6AAAgAAESAACmAACAAjrlAjqpAADYAABSAAEOAkAXAjvDAAC-Aj_HAj4lAjzpAADYAj3hAj2BAACMAAFmAABSAj-hAj9jAj8pAAFaAACmAADqAAEOAAAEAAB6AABmAAByA2JHAsyDAoHVAlEBAkJXAAAgAktNAkMLAAACAkchAkPlAACMAkRZAAAkAkTPAAAEAkZRAkWfAAAWAkYbAAA6AADeAkbbAAA6AAC8AkkRAkfPAAAEAkhZAAAkAkjbAAA6AADeAkmPAAAEAkoZAAAkAkslAkrbAAA6AAC8AADsAkvZAAAkAlDPAkyLAAAGAk4hAk1fAADGAk3bAAA6AABsAk-RAk9jAk8lAAFqAADSAACSAlCjAlBbAAA6AABsAACSAADcAmcLAlVNAlIPAAAEAlKZAACEAlSRAlPhAlOdAABmAAEMAlRdAABmAAEMAlUbAABiAAC8AlrXAlYPAAFYAlaZAABgAlkhAldlAAD2AlhRAlgdAABmAAEMAljbAABkAAC8AloRAlndAABmAAEMAlqbAABkAAC8AmBPAl4hAl1RAlwlAADsAlyZAAAwAl0bAAGeAABsAl3bAAGeAABsAl8RAl7bAAGeAABsAmAjAl_bAAGeAABsAAF0AmPRAmMhAmHlAmGZAAFcAADcAmLZAmKnAAHIAAESAADcAmOdAABmAAG4AmbZAmWlAmThAAFcAmVjAAFqAAF0AmajAmZnAABAAAESAADqAADcAnYhAmtXAmgZAABgAmsdAmjlAAD2AmrRAmmNAAB6AmoPAACAAmqnAAD-AAESAAAaAABwAm7NAmwPAAAEAm6RAmzfAAAWAm5dAm2bAAF-Am4ZAACsAADeAABwAAAaAnXdAnClAm_fAAFwAnBbAAGEAABsAnWRAnRPAnGZAAByAnQbAnJfAAAMAnPjAnMnAAA-AnOpAABSAAGqAACQAABsAnVnAnUZAAHIAADcAAESAAAaAABwAoGRAnpNAncPAAAEAnodAnfXAAB6AnnlAnijAAFqAnkZAACsAnmbAAF-AADeAADsAABwAn5PAnwXAntZAABgAnvdAACAAABwAn4jAn3dAn0lAAFqAn2ZAAByAADSAABwAACSAoBXAn8ZAABgAoAlAn_jAAFqAACSAADsAoFlAoEjAAFqAACSAADsAAAaArNLApWNAoLPAAAEAoxhAoaRAoPBAAACAoZdAoSXAAB6AoUjAACSAoWZAACsAoYbAAF-AADeAACwAokZAodXAABgAofjAACSAohlAAFuAojnAACGAAESAomBAAACAowbAovdAoqlAAFuAosjAACSAouXAABkAACQAAByAAC8ApDZAo0XAABgAo8RAo3fAAAWAo7jAo6rAABoAAEUAACyApCjAo_lAAFqApBnAABAAAESAACyApLRApKdApHXAAB6ApJbAAF-AADeAAEMApVbApUdApPXAABkApTjApSlAAFqAAFcAACyAAByAAC8AqIXApZZAABgAp3hApmPApdBAAAGAphRApgdAACAAACwApjjAAGQAplbAABkAAGSAp0RAptBApqjAAE8ApsdAAB0AAEMApzdApwjAAGMApybAABkAADeAACwAp2bAABkAAC8AqFPAp-RAp7BAAAGAp9dAACAAACwAqAbAABkAqEjAqDlAAFqAAFcAAGAAqHbAABkAADeAq2hAqnRAqWPAqNBAAAGAqVdAqQZAAByAqSjAAGQAqUlAADsAACQAACwAqcBAqZjAAE8AqblAACMAADqAqmdAqhlAqgZAAG0AADcAqljAqknAABAAAESAADqAACwAqrPAqqBAAAGAACeAq1ZAqwlAqvBAACMAACeAq0jAqzBAAE8AACeAADqAADcArIRArDPAq6BAAAGArCdAq9ZAAByArBnArAjAABAAACyAAEaAACwArHnArGjAABAAACyAAEaArMjArLnAABAAAEaAACyAsBhArmNArRPAAAEArlZArUXAABgArgBArXlAACMArdRArcbArbfAAAWAAA0AABUArfjAAE8AADwArkRArjdAACsAABwAAAaAAAwAsAXArpZAABgAr_PAryjArtBAAE8ArxdArwRAACAAAAaAABwAr6dAr1RAACAAr5BAr4bAABkAABUAAAaAr-BAr9lAACMAAF6AABwAAAwAAAQAsbRAsQNAsFPAAAEAsPbAsOZAsJXAABgAsLdAACsAsNfAAAWAAA0AAAwAABUAsaXAsTZAABgAsZPAsYjAsXlAAFqAAFcAACSAAAwAAAQAsnZAseXAABgAsmNAshPAAAEAsllAskjAAFqAACyAADsAAAQAsxPAsqNAAAEAswXAsvjAsubAABkAABUAACSAAAQAAAwAxSBAt9VAs2ZAAAkAt0PAtXNAs6LAAAGAtIhAs9fAADGAs_XAACkAtBbAAA6AtHpAtElAACMAtGdAABSAADaAADoAtKXAACkAtURAtNfAAAMAtPbAAA6AtTlAtSpAACmAADoAADkAtWbAAA6AADKAtzRAtaLAAAGAtmhAtdfAAAMAtfbAAA6AtlXAtkpAtjdAABSAADgAADiAABsAtofAAAMAtwXAtrbAAA6AtvlAtupAACmAADiAADkAtybAAA6AABsAACUAt6RAt3fAADGAt5bAAA6AADeAt8bAAA6AAC8AvtLAuuhAuBPAAAGAuZRAuSNAuLXAuGfAAEYAuIZAAEiAuKdAAB6AAEMAuNfAAEYAuPlAACMAuRnAAE6AAESAuUfAAEYAuYdAuXpAAC2AADiAADgAutNAuiZAudXAAEiAuflAACMAuhjAACSAAEeAusbAullAACMAurdAuoXAAFMAuqjAACSAACQAAByAAC8AACUAvgNAuxPAAAGAu9XAu6dAu1fAAEkAu3ZAAEiAu5bAAFMAADeAu8ZAAEiAAEMAvVlAvMfAvBRAAEYAvFZAvEjAAEmAACyAvLbAvKdAvJjAAEmAACyAAByAAC8AvQZAvPjAAEmAACyAvUbAvTjAAEmAACyAADeAvfRAvYfAAEYAveZAvdnAvcrAABCAAEUAAESAAFcAAEoAvsRAvjPAAAGAvlfAAEYAvrdAvqnAvprAABCAAEUAAEWAADgAACUAwhhAwSNAv_PAv6XAv1RAv0fAAAMAAA0Av3jAADIAv5bAAGUAABUAv-RAv9fAAAMAAA0AAD0AwRZAwClAACMAwKXAwHRAwGfAAAYAAA0AwJjAAAsAAEeAwQRAwPbAwOnAAE6AAESAABUAAD0AAAwAwgXAwVlAACMAwbPAwaRAwZfAAAMAAA0AACUAwfZAwejAAAsAADqAAAwAAAQAxBRAwsPAwnNAwmfAAAMAAA0AwrXAwqfAAAMAAA0AAAQAxAlAw_ZAw2XAwzNAwyfAAAYAAA0Aw1jAACQAACSAw-NAw9dAw8bAw7jAAF8AACyAABUAAG8AAAQAAAwAADsAxRNAxIPAxHXAxGbAAGUAABUAAD0AxQlAxPZAxOXAxNjAACQAAFQAAD0AAAwAADsAACUA1GLAzBVAyKhAx9NAxmPAxZlAADsAxbXAAAQAxdZAAAwAxfbAAGeAxlRAxifAAAMAxkpAAC2AADoAADKAxyZAxplAAFcAxrjAACSAxxRAxuXAAAQAxwnAAHIAAESAAEeAx2RAx1dAABmAAEMAx8bAx5lAAGEAx7jAACSAAEeAAC8AyJRAyGPAyBlAADsAyDZAAAwAyFdAABmAADgAyIdAABmAADgAACUAy2NAyZPAyOXAAAQAyQZAAAwAyYlAyTbAAD6AyXRAyWpAACmAADoAADKAAGgAyjZAyijAydXAAAQAyflAAF6AyhnAAF2AAESAAE8AypRAymXAAAQAyodAABmAAEMAy1bAy0dAyzjAywlAyvfAAFsAAEcAyyXAAAQAAGgAAE8AAByAAC8Ay8PAy7RAy6dAABmAADgAACUAzARAy_dAABmAADgAACUAz_hAzoNAznXAzSPAzLRAzIZAADcAzKdAAB6AACwAzNZAADcAzPlAADsAzRbAAGUAAGSAzWRAzVdAAB6AACwAzcZAzZlAADSAzbjAACSAAEeAzmdAzlbAzilAzhfAAFkAAEcAzkjAACSAAEeAAC8AAByAAAgAz-RAz9dAz0PAztZAAByAzzXAzwlAADsAzyjAAGMAAGYAAAgAz8XAz3jAAGMAz7lAz6pAAC2AADiAADqAAAgAACwAACUA0nNA0mXA0ldA0WZA0FRAAB6A0HPAADcA0VjA0KlAACQA0UbA0TpA0OfAAFiA0SnA0RrAAFgAAEUAAESAACmAAGEAAE8A0ibA0hlA0gjA0bPAADqA0dRAAB6A0ffAAFeAAEcAAE8AAFcA0kRAAB6AAGSAACwAAAgA1FdA1EXA1DjA06lA0tZAACQA05RA0wPAAEgA04bA0zfAAFeA03nA02rAAGKAAEUAAEWAADeAACUA1CbA1BPA1AZA0_RAAByAACUAAFcAAGkAAGEAAE8AAAgAACwA2AVA1bhA1aNA1ZRA1SfA1NPAAAMA1PlAAGGA1RnAAEWAAESA1YdA1VXAAB6A1XpAABSAAEQAABwAAAaAAACA1_RA1-NA1xPA1kXA1hfAAAMA1jdAAB6AABwA1sZA1nfAAAMA1rpA1qdAAByAABwAAEQA1wlA1vpAACmAAGqAAGgA19lA18dA11XAAB6A17jA14ZAAHGA16bAAF8AADeAAE8AABwAADsAAACAAAaA2IRA2HdA2GNA2FXAAB6AAAgAAACAABwAAAaA9XPA5QLA3TNA2iVA2PZAAAwA2RXAAAQA2hDA2chA2VlAACOA2XnAACGA2bdA2aRAABmAACcAABGA2elAACOA2gBAAACAACMAABgA3ChA2pDA2mBAAACA2oZAAB8AAAkA2zZA2wRA2tXAADcA2vBAAFAAAAgA2ynAACoAACcA3BBA3AXA29dA24RAAB6A26lAADsA28nAAE6AACcA2_nAAE6AABGAABgAAAkA3OZA3FDAAB8A3LdA3IXAADcA3KBAAFAAAAgA3NBAAFAAACwA3SBA3RlAAE4AAFcAAAkA4zDA4CVA3lXA3ghA3ZlAADsA3bnAAD-A3fRA3edAABmAABGAACcA3iBAAAgA3klAAD8AACMA3xRA3shA3pZAAAwA3rdAABmAAG4A3uZAAAwA3wdAABmAAG4A4BnA34hA31ZAAAwA33bAAA-AABsA36jAABAA4ABA39ZAAAwA3_lAAE4AACQAAF0AACcA4khA4XRA4SBA4HZAAFAA4JjAAE8A4PXA4MdAAB0A4OnAAE6AABGA4RlAADsAACQA4WdA4VZAAByAAAkAACwA4fXA4enA4bZAACoA4dBAAE6AAAkAACcA4jnA4iBAAE6AACeAACcA4uXA4nZAAC-A4tnA4slA4rBAAE4AAAkAAFcAAHIA4ynA4xjAABAAACyAAEaA5PRA5OdA43ZAAByA5DhA46VAABmA5CXA49lAADsA5BBA5AnAAE6AAGmAAAkAABgA5FVAABmA5NXA5MlA5LnA5KBAAE4AAAkAAGmAAFcAABgAADgAACUA8MRA63NA5cZA5VdAAByA5ZVA5YBAAE-AABwA5bfAAEcAAA0A6OVA5nlA5gDAACOA5mXA5jdAAB6A5lBAAFEAABwAABgA59XA50BA5rDAAAgA5xhA5unAAE6A5wdAAB6AABGA5zbAAA6AADkA58hA57nA54DAAD-A56dAAB6AABwAABWAACMA6NDA6GBA6FjA6ChAAE8A6EbAAA6AADkAACQA6MhA6LnA6KjAABAAACQAABWAACMAABgA6khA6jBA6cDA6TlAACOA6VnAAE6A6bdA6YXAAB6A6ajAAE8AACQAABGA6iXA6fdAAB6A6hnAAE6AABGAABgAAAkA62lA6rdA6oXAAB6A6qDAACOAABgA61nA6uDAACOA60BA6zXA6ypAACmAABSAABgAAAkAABGAAFcA79DA7iVA7PhA7AXA69nAAD-A6_BAAAgAABWA7GnA7DBAAE6A7FZAAHIAAEiA7OdA7NBA7KZAAByA7MbAAA6AABsAABWAABGA7XBA7SXAAAgA7UZAAE-A7WbAAA6AABsA7hdA7aZAAByA7gXA7fjA7elAAEgAACMAACSAAEiAABwA7yhA7tBA7sXA7nZAAC-A7pjAAE8A7rnAAE6AAF2AAAQA7xdA7wZAAByAAAkAABwA78XA71ZAAC-A77nA76lA75jAABAAACSAAFcAAHIAAAQA8HVA8GBA8DhA8CnAAE6AAGmA8FbAAA6AAECAAACA8LdA8KZAAByAAGoAADgA82NA81BA8gVA8ThA8SnAAE6AACcA8XDA8WlAACOAAG2A8flA8aXAAFEA8enA8dZAAE-AABgAACcAAG2A8qhA8lDA8knAAE6AACcA8pXA8onAAE6AACcAAD0A80nA8zlA8uDAACOA8yXA8xjAADqAAFQAAD0AAG2AACcAAAaA9WDA9VBA9IVA8_hA88XAAAgA8-nAAE6AACcA9BXAAAgA9HdA9GjA9FnAABAAACcAACSAAB6A9QhA9PXA9MjAAE8A9OnAAE6AACcAAAQA9UnA9TjAABAAACSAACcAAAaAACUA_hRA_gdA-rLA-CNA9dVAABmA9fXAAB6A9phA9kDA9jnAACGAACgA9oZA9npAAC2AACiAABgA97ZA9sDAACsA96nA95jA9wlAAHGA94BA9zfAAGuA93pA92rAAFKAAEUAACiAAAgAACyAACgA-BDA-AnA9_jAABAAACyAACgAABgA-qDA-XXA-OhA-HVAABmA-JjAAGMA-LBAAB0A-NZAAC-AAAkA-QVAABmA-SZAAC-A-WnA-VBAAB0AAAkAACgA-jhA-aVAABmA-iBA-djAAE8A-hZA-gnAAE6AACgAADcAACkA-lVAABmA-pnA-ojAABAAACyAACgAAAEA_RVA--hA-9nA-0DA-xXAAD-A-zBAAE6AAAGA-8NA-3fAAEWA-5ZAAHIA-7bAAA-AADeAAAEAACgA_INA_HBA_CDAAFmA_EZAAE-A_GXAAB6AABgAAAGA_QDA_PBA_MXAAAgA_OZAAE-AADcAAAGAAAEA_ZNA_YZA_VXAAB6A_XDAACsAAFYAAAwA_fDA_eXA_dZAAC-AAAwAAAQAAAEAAB-AAAyBvgTBbDFBI-HBBxPA_oRAAAyA_qdAAB-BAgLA_7VA_0NA_vDAAAEA_xXAAAQA_zZAAAwAAC-A_2ZAAAwA_6XA_5DAAFYAACsAAB6BAPhBAGNA__DAAAEBABBAAAGBAFXBAEZAADcAAE-AAAgBAIBAAAGBAODBANZBAMXAABgAAB6AAE-AAFmBARnAACgBAbDBAUNAAAEBAafBAZZBAYbAADeAAA-AAHIAAEWBAfXBAeBAAAGAAE6AAD-BBKNBAjDAAAEBA3XBAshBArVBAonAACgBAqjAACyAABAAABmBA2VBAvBAACkBA1jBAyZAADcBA0nAACgAAE6AAE8AABmBBBhBBAVBA_ZBA8nAACgBA-BAAAkAAB0AAC-AABmBBJVBBIjBBHBBBGZAAAkAAC-AAB0AAGMAABmBBwVBBvXBBmhBBVZBBQDAABgBBSnAACgBBUjAACyAABABBlDBBYnAACgBBajAACyBBklBBdBAAAgBBjfBBgpAACiBBirAAEUAAFKAAGuAAHGAACsBBsDBBpZAABgBBrpAACiAAC2BBunAACgAACGAAB6AABmBF5LBC-RBCVNBB2DAACUBB4BAAAaBCGVBB_hBB8nAACcBB-jAACSAABABCBXAAAQBCFjBCEnAACcAAE6AAE8BCQhBCPXBCKdAAB6BCMjAACSBCOnAACcAABAAAAgBCUXBCTnAACcAAE6AAAgBCXBAAAaBCtVBCkhBCbnAACcBCdlAAG2BCjDBCgXAAD0BCijAAFQAADqAACOBCqDBCnXAAD0BCpnAACcAAE6BCsnAACcAAE6BC7hBC4DBCxlAAG2BC3XBC0nAACcBC2ZAABgAAE-AAFEBC6lAAG2AACOBC9nAACcAAE6BEUNBDPDBDGVBDDdAADgBDFZAAGoAAByBDIBAAACBDMhBDLbAAECAAA6BDOnAAGmAAE6BDrVBDchBDTXAAAQBDbZBDWnAAHIBDYlAAFcBDajAACSAABAAAC-BDiBBDfdAABwBDhZAAAkAAByBDkXAAAQBDqZBDpjBDonAAF2AAE6AAE8AAC-BD_hBD4BBDvdAABwBD3ZBDyXAAEiBD0jAACSBD2lAACMAAEgAAByBD-XBD9ZBD8bAABsAAA6AAE-AAAgBEPXBEKnBEDdAABGBEFBAABWBEJZBEIbAABsAAA6AAByBEOBBENZAAEiAAHIAAE6BETnBESBAABWAAAgAAD-BFwZBE_VBEqhBEZlAAFcBEldBEcnAABGBEkDBEfBAAAkBEhXAABgBEjpAABSAACmAACOBEpXBEoDAABgAACOAAB6BEsBAAAkBE0DBEvXAABgBEzdBEynAABGAAE6AAB6BE-lBE9nBE4dAABGBE8XBE7jAACQAAE8AAB6AAE6AACOBFnlBFSXBFDDAABgBFLBBFGhAACMBFInAABWBFKjAACQAABABFNjAACQBFRhBFQbAADkAAA6AAE8BFcBBFVhAACMBFXnAABWBFbDBFadAABwAAB6AAD-BFmDBFhhBFgbAADkAAA6BFlnBFkdAABGAAB6AAE6AAAgBFvDBFqXAABgBFudBFtBAABwAAFEAAB6AACOBF4dBF1VBF0fAAA0AAEcBF3BAABwAAE-AAByBH3NBGYDBF9RAACUBF_dAADgBGXZBGMhBGLVBGEXAABgBGGlAAFcBGInAAGmBGKBAAAkAAE4AABmBGWVBGPXAABgBGVlBGSBAAAkBGUnAAGmAAE6AADsAABmAAByBHKVBGphBGgXBGdnAAEaBGfjAACyAABABGoZBGjnAAHIBGllAAFcBGnBAAAkAAE4AAC-BG3RBGwXBGtnAACcBGvBAACeAAE6BGynAACcBG2ZBG1BAAAkAAE6AACoBG9BBG6dAACwBG8ZAAAkAAByBHJZBHIjBHDXBHClAACQAADsBHHdBHGnAABGAAE6AAB0AAE8AAFABHoXBHdRBHOnAACcBHYhBHXjBHSBAAF0BHWZBHVlAACQAAE4AAAwAABABHcZBHbbAABsAAA-AAAwBHjhBHiZBHhdAAG4AABmAAAwBHnZBHmdAAG4AABmAAAwBHuhBHtBBHslAACMAAD8AAAgBH2lBH1nBHyRAACcBH0dAABGAABmAAD-AADsBIpVBIKhBH_ZBH8BAAAkBH-lAAFcAAE4BIJDBIEdBIDBAACwAAFABIIXBIHBAAAgAAFAAADcAAB8BIkDBIbZBIOBAAAkBIQXAABgBIUdBITnAABGAAE6BIaRBIZlBIYnAACcAAE6AADsAAB6BIfRBIenAACcAACoBIjXBIiBAAAgAAFAAADcBIoBBInZAAAkAAB8AAACBI9ZBI8XBItDAABgBIzhBIylBIxBAACMAAACAACOBI7lBI6nBI3dAABGBI5RAACcAABmAACGAACOAAAQAAAwBSWDBN3BBKELBJLVBJERAAAaBJGdAABwBJINAAACBJKXAAAgAAB6BJxhBJORAAAaBJQNAAACBJePBJTlAADsBJVdAABwBJdXBJYjAAE8BJcZBJbbAADeAAF8AAHGAAB6BJsXBJlZBJilAAGgBJkpAAGqAACmBJrfBJopAAEQBJqdAABwAAByAAAMBJwfBJvdAABwAAB6AAAMBJzNAAACBJ1RAAAaBJ9fBJ4dAABwBJ8XBJ7pAAEQAABSAAB6BKDPBKClBKBnAAESAAEWAAGGAAAMBMKVBLNhBKmNBKJdAACwBKLXAAAgBKNjAAE8BKXlBKQbAAGEBKSPAAGkBKUZAAFcBKWRAACUAAByBKlZBKaRAACUBKkPBKdbAADeBKjfBKgnAAEWBKirAAEUAAGKAAFeAAEgAACQBKoXAAAgBKqdAACwBK6ZBKvbBKuRAAGSAAB6BKxlAAFcBKzjAAE8BK5PBK4RBK3fAAEcAAFeAAB6AADqBLMRBLLPBK-jAAE8BLKlBLBbAAGEBLDpAACmBLJfBLGnAAESBLIrAAEUAAFgAAFiAACQAADcAAB6BLlNBLQRAACUBLSdAACwBLcPBLVXAAAgBLbjBLYlAADqBLapAADiAAC2AAGMBLkZBLfXAAAgBLjlBLijAAGYAAGMAADsAAByBLnXAAAgBL9PBL6RBL1ZBLsdAAByBLubAAC8BLylBLxjAAEeAACSBL0fAAEcAAFkBL5lBL4jAAEeAACSAADSBL8dAACwAAB6BMFRBMEZBMDlBMCbAAGSAAGUAADsAADcBMJZBMIdAACwAAB6AADcBNChBMXNBMSPBMPRAACUBMRdAADgAABmBMURAACUBMWdAADgAABmBM1PBMsZBMnRBMcbAAC8BMedAAByBMgjAAE8BMklBMjXAAGgAAAQBMmfAAEcAAFsBMrXBMqdAAEMAABmAAAQBMujAAE8BM0XBMzlBMynAAESAAF2AAF6AAAQBNBXBNAZBM5lAAGgBM_bBM8RAADKBM-pAADoAACmAAD6AAAwAAAQBNQNBNFRAACUBNJPBNIdAADgAABmBNPlBNOZBNNdAADgAABmAAAwAADsBNoPBNdZBNaRBNVbAAC8BNZlBNYjAAEeAACSAAGEBNcdAAEMAABmBNnlBNmjBNhRAAEeBNlXBNknAAESAAHIAAAQAACSAAFcBN2lBN1XBN0ZBNzbBNuRAADKBNyfBNxpAADoAAC2AAAMAAGeAAAwAAAQAADsBRNVBPeLBOrhBOMRBN9NAACUBOHPBOAlAADsBOCZAAAwBOEXAAD0BOGjAAFQAACQBOJXAAD0BOLbAABUAAGUBOiPBOPlAADsBORZAAAwBObXBOUNAAAQBOWdAAG8BOYbAABUBOajAACyAAF8BOfNBOejAACSAACQBOhfAAA0AAAYBOoNBOlXAAAQBOnfAAA0AAAMBOqfAAA0AAAMBO7NBOuXAAAQBO6lBO1PBOyZAAAwBO0jAADqAAAsBO3RAACUBO5fAAA0AAAMAACMBPPPBO-ZAAAwBPOlBPHXBPCRAAD0BPEbAABUBPGnAAESAAE6BPLRBPKjAAEeAAAsBPNfAAA0AAAYAACMBPVXBPSRAAD0BPUfAAA0AAAMBPbRBPajBPZbAABUAAGUAADIBPdfAAA0AAAMBQehBPtNBPiRAACUBPsPBPrfBPmdAADgBPonAAEWBPqrAAEUAABCAAEYAAAGBQdPBQSXBP7lBPyRAAEoBP6fBP1ZAAFcBP3nAAESBP5rAAEUAABCAAEYBQFfBQCZBP_bAADeBQBjAACyAAEmBQEjAACyAAEmBQRRBQOZBQJbAAC8BQLdAAByBQNjAACyAAEmBQQjAACyAAEmAAEYBQWdBQVZAAEMAAEiBQcfBQbZBQabAADeAAFMAAEiAAEkAAAGBRMPBQ1RBQiNAACUBQuZBQlbAAC8BQtlBQodAAByBQsXBQrjAACQAACSAAFMAACMBQ0XBQzlBQyjAAEeAACSAACMAAEiBQ9NBQ8fBQ5dAADgBQ7pAADiAAC2AAEYBRFXBREfBRDlBRCnAAESAAE6AACMAAEYBRLfBRKZBRJdAAEMAAB6AAEiAAEYAAAGBSVZBRYPBRTRBRSbAAC8AAA6BRXfBRWbAADeAAA6AADGBR2NBRbRAACUBR1LBRqhBRpfBRiXBRhbAABsAAA6BRobBRllAADkBRnpAADiAACmAAA6AAAMBR0fBRzbBRuXAABsBRwpAADiBRydAADgAABSAAA6AAAMAAAGBSULBSHhBSGXBR9RBR8bAADKAAA6BSFfBSEbBSBlAADkBSDpAADoAACmAAA6AAAMAACkBSTfBSSXBSRbBSMpAADoBSQlBSPdAADaAABSAACMAAA6AACkAADGAAAGAAAkBXCVBT9LBTKhBSxRBSmZBSdPAAAwBSlNBSgXAAAQBSijAACSBSkbAABUAABkAAAEBSwXBSpNAAAQBSvPBSslAADsBSujAACyAAFqAAAEAABgBS9NBS0XAAAQBS8ZBS3PAAAwBS5jAACSBS7lAAFcAAFqAABgBTJPBTAbAABUBTCZAAAwBTIXBTHdBTGfAAA0AAAWAACsAABgAAAEBTmNBTNXAAAQBTlZBTQPAAAwBTejBTXdBTUBAABwBTWlAAF6AACMBTdRBTaBAAAaBTcbAABUAABkAACABTkBBThdAABwBTjRAAAaAACAAAE8AABgBT8PBTpZAAAwBT7XBTwBBTtRAAAaBTvdAABwAACsBT6lBT1RBT0jAADwAAE8BT3bAABUBT5fAAA0AAAWAACMAABgAAAEBV1NBVEXBUXhBUGRBUDjAACyBUFnAAEaAABABUMPBUJnAAEaBULjAACyAABABUWBBUPdAACwBUVZBUSnAAEaBUUjAACyAABAAAByAAAGBUnRBUkPBUbZAADcBUhlBUejAADqBUgBAACeAAE8BUjBAACeAACMBUmBAACeAAAGBU5PBU0BBUrdAACwBUxlBUujAADqBUwnAAESAABABUzZAADcAAG0BU4jBU3lAADqAACMAAE8BVDBBU8dAACwBVCZBVBjBVAlAACQAADsAAGQAAByAAAGBV0ZBVXhBVKPBVJbAADeAABkBVSRBVRbBVOjAAGABVQlAAFcAAFqAABkBVWBBVVdAACwAACAAAAGBVpPBVcRBVbbAAC8AABkBVkBBVfdAACwBVjjBVibAADeAABkAAGMBVojBVndAAEMAAB0AAE8BVzBBVwRBVvjBVubAAGSAABkAAGQBVydAACwAACAAAAGAABgBXBPBWchBWLZBWERBV7bAAC8BV9dAAByBWDXBWAjAACyBWClAAFcAAFqAABkBWGdAAEMBWKXBWJbAADeAAF-AAB6BWbXBWURBWPjAACyBWTlBWSnAAESAABAAAFqBWafBWXjAACyBWZrAAEUAABoAAAWAABgBW0RBWrZBWqBBWhbAAC8BWjdAAByBWplBWojBWnXAACQAABkAACSAAFuAAACBWzXBWyjBWxlBWwnAAESAACGAAFuAACSAABgBXABBW3dAACwBW_XBW-jBW9ZBW8bAADeAAF-AACsAACSAAB6AAACAAAEBaGBBYvLBX0hBXHRAAAaBXlNBXWPBXPXBXMlAADsBXOjAACSAAFqBXVZBXSlAADsBXUjAACSAAFqAABgBXgXBXZjAACSBXbdAABwBXflBXeZAADSAAByAAFqBXkZBXjdAABwAACAAABgBXzPBXodAABwBXyXBXrlAADsBXxjBXwZBXvbAADeAAF-AACsAAFqAAB6AAAEBYgXBYTNBX4dAABwBYOlBX7RAAAaBYBPBX-nAAESBYAZAADcAAHIBYNZBYEbAABsBYMfBYHjAACQBYLnBYKpAAGqAABSAAA-AAAMAAByBYSfBYRbAABsAAGEAAFwBYfPBYWRAAAaBYefBYZdAABwBYdbBYcZAADeAACsAAF-AAAWAAAEBYuZBYjdAABwBYtlBYmRAAAaBYsNBYrPBYqnAAESAAD-AACAAAB6AAD2AABgBZ3NBZiXBZNPBZARBY1ZAADcBY7lBY4jAADqBY6nAAESAABABY_hBY-jAAF0AAFqAAFcBZEhBZDdAAG4AABmBZKlBZHZAADcBZJnAAESAAHIBZMZAADcAAFcBZXhBZURBZRjAAF0BZTbAABsAAGeBZWbAABsAAGeBZbRBZabAABsAAGeBZhlBZgZBZfbAABsAAGeAAAwAADsBZ2PBZ1ZBZshBZpRBZobAAC8AABkBZrdAAEMAABmBZ0lBZxRBZwbAAC8AABkBZzdAAEMAABmAAD2AABgAAFYBaFPBaEZBZ9RBZ8bAAC8AABiBaBhBaAdAAEMAABmBaDdAAEMAABmAACEAAAEBbCXBafNBaeZBaLPAADcBadLBaYhBaTRBaQjAACSBaSbAABsAAA6BaVjAACSBaXlAADSAAFqBacfBabbAABsAAA6AADGAAAGAAAkBbBLBayhBarRBaqPBapZBamlAADsBaobAAC8AAA6AAAkAAAEBaxPBawZBavbAADeAAA6AAAkAAAEBbAlBa_ZBa-PBa5RBa4bAAC8AAA6Ba9fBa8bAADeAAA6AAAWAAAEAAAkAACMAAACAAAgBpXRBjCdBdXPBbIZAAByBcEVBbLLAABmBbhNBbOXAAB6BbgDBbRHAAAEBbZlBbUhAAEOBbWjAADqBbYpAACmAAFaBbfpBbchAABSBbeBAAFmAACMAADYAAC-BbnhBbklAAEOBbmpAABSAADYBb9XBb2DBbrHAACABbzlBbupAACmBbwnAAESBbyBAAAgAAE6Bb1BAAAgAACMBb8nBb5lAAESBb7HAABYAAFuAACGBcDDBcCpBcBlAACmAADSAADUAAC-BdChBcbHBcMNBcJDAAAEBcLXAAB6AAC-BcQLBcPBAAAGAAE-BcaDBcXlBcUnAABYBcWBAACMAAE-BcZXAACAAAAQAACEBcxXBceNAAB6BcmLBclBBcilAADsBckpAAC2AADYAAAkBcwBBcvDBcqjAAE8BculBctnAAESAAF2AAF6AACEAAAkBdBDBdABBc5lBc2LAADsBc4NAAGkAAAQBc_pBc8LAAC2Bc-jAAE8AACQAADYAAAkAABgBdKXBdFNAAB6BdJnBdIlAAESAAFcAAHIBdWDBdPHBdOnAABYAAHIBdVlBdUBBdTpAACmAAFoAAAkAAFcAAC-BftNBeULBdbVAABmBd3hBdeXAAB6BduDBdlHBdibAAD4BdkBAAACAAA6BdnBAAACBdtZBdqlAAG0BdspAAC2AADYAAAkBdwjAACSBd2ZBdzpAAC2Bd1rAAC4AABoAAC-Bd5XAAB6BeLDBeAHBd9bAAD4Bd_nAABcAAA-BeCBAAACBeKZBeJlBeIbBeHjAAC0AACyAAA6AACMAAAkBeTBBeSlBeRjBeQbAAC0AABkAACyAAD2AAAgBeWXAAB6BfMDBenVBeaBAAFmBemHBedbAAD4BellBegnAABcBekhBejZAAFcAAFAAAE6AAE4AAAGBezHBeqbAAD4BeylBevhBeuBAACMAAA6BexnAABcAAA-AAD6BfLBBfChBe3jAAE8BfBlBe8pBe7bAAG-AAGeBfAZBe_bAAG-AAGeAAAwAADwBfKlBfJZBfIbBfHjAAC0AACyAAGeAAAwAADsAAAGBfgVBfVhBfUZBfRlAAFcBfTpAABSAADYAAC-BffZBfelBfZjAAHGBfdBBfcHAAAkAAGQAAE8AADsAAC-BfslBfrZBfkjAAHGBfqhBfpHBfoBAACMAAAgAAFYAACyAAAwAAD8BhlLBfwVAABmBgShBgFBBgADBf1jAAE8Bf_lBf4HAACMBf6XAAB0Bf8pAAC2Bf-ZAAG0AADcAADqBgEHBgDlAACMAACOAAAEBgNXBgMZBgJlAAG0BgLpAAC2AADYAAE-BgRZBgQlAAG0AAFEAADcBhABBgzDBgslBgbHBgYnAABWBgabAAEEAAA-BgdXAAB0BgjpBgibBghjAAGwAACyAAGUBgrZBgqbBgpfBgojAAGyAACyAAEyAAGUAADcBgypBgvXAAB0BgxjAAGwAACyAADYBg_lBg4nBg3HAABWAAAEBg-XBg9ZBg8jAACQAABAAAB8AAD-AACOBhalBhZZBhUDBhLHBhGXAABgBhKbBhJjAAFqAACyAAA6BhTfBhSXBhRbBhQjAACQAADIAAA6AACkAADGBhYXBhXjAACQAAE8AAAgAAE-BhkDBhjZBhiHBhhbBhgXAABgAAFEAAA6AACMAAE-AACOBibVBh8hBh3DBhyBBhvlBhsZAAFcBhuXAAAgAADcBhxpAABSAADYBh2lBh1ZAAFcAAFAAAE4Bh7ZBh6lAAFcAACOAAB8BiQDBiHBBiGlBiDZBiCjAAGYAACSBiFXAAAgAADcAADsBiPlBiOZBiNHBiMjAAFqAACSAAAGAAFAAADsBialBiZZBiYjBiXBBiWHAAAkAAAEAAACAACSAAB8AACOBjBZBi4lBitDBiiHBihXAABgAAAQBisBBirXBimhAAGgBiqbBipjAACQAACSAAGeAAAQAAAGBi3XBi2BBizhBiyHAACMAAAEBi1jAACQAACSAAACAAAQBjADBi_BBi-hBi9jAAE8AADqAADsAAE4AACOAAAwBnkHBlVVBkGLBjJPBjIZAAAwAAB2BjrNBjYhBjNbAABUBjPXAAAQBjXDBjSnAABcBjUjAACSBjWZAAGoAAB2AABkBjgDBjbBAAACBjdbAABUBjfZAAGoAAB2BjiXAAAQBjqZBjlBAAAkBjpjBjofAAA0AAE2AAE8AAB2Bj1hBj0ZBjvlAAFcBjxnAAC6BjzrAAC4AAE0AAB2Bj9DBj6BBj5ZAAAkAAB2Bj8fAAA0AAE2BkFZBkABAAAkBkElBkDfAAA0AAE2AACOAAB2BlUZBkXPBkSNBkLbAAC8BkNnAABYBkPXAADcBkRDAAAEAABkBkUnAABYBkWfAAEcAAE2BkrhBkalAAFcBkoNBkhXBkenAABeBkgfAAFyAAE2BknfBkknAAEWBkmrAAEUAAE0AAE2BkqBAAAkAAE4BlFNBk4DBk3lBkwXAABgBkybAAD4Bk0nAABcBk2BAAAkAAE6AADsBlElBk9XBk8fAAFyAAE2Bk_BAAAkBlDjBlCbAAC0AABkAAE8AADsBlTlBlIBAAAkBlSDBlLXAABgBlRrBlQfBlPjAAFqAACSAAE2AAE0AAACAADsAAB2BmThBlmLBllBBlaPAAAGBliDBldNAAACBlflAACMBlhjAAE8AADqBlkrAAC4AAE0AACwBmENBlxPBlqDAAAEBlwZBltXAADcBlvbAAC8AABkAAB2Bl5DBl4BBl1bAAD4Bl3lAACMAAD6AACwBmDBBmAXBl_ZBl-fAAFyAAE2AAAwBmClAACMAAD8AACwBmSZBmRBBmKPBmJfAAEcAAE2BmMlAACMBmQjBmPDAAE8AACOAADqAACwAAB2Bm_DBmaNBmXbAAD4BmZnAABcAAA-BmylBmxZBmiPBmfnAABYBmhbAAC8AAA-BmwBBmtLBmsfBmnjAAFqBmpnAAA8BmrbAAEEAAA-AAE2BmvjAAFqAACSAACwAAB2Bm-ZBm9fBm2PAAEcBm8LBm7BBm6bAAEEAAGEAACwAADsAAE2AAB2BnjZBnifBnDPAAEcBnhBBnUXBnHNAAFyBnPLBnKnAAA8BnOjBnNbAAEEAAA-AABABnTjBnSlAACQAACOAACSBnYLBnXnAAA8AAD-BnglBnfjBnebBndNAAC0AAAQAABkAACyAADsAACwAAE2AAB2BpWfBoNVBnyhBnpLAAA0BnxZBnwbBntPAAC8BnvrAABEAAE0AAGOAAB2BoMZBn1PAAEcBn3LAAA0BoDNBn6XAAFyBoClBoBjBoArBn_bAAC0AAGOAAE0AAGWAADsBoLDBoKBBoJjBoIlAAGYAADsAACSAAAGAAAEAAB2BpVZBoQPAAEcBo0hBobLBoYNBoVXAAFyBoXrAAC4AAE0BoarAAC4AAE0BozBBooXBofNAAFyBonDBoilAAGgBombBoljAAE8AADqAAD6AAAEBoyDBoxbBosjAAE8BowlBovNAAG-AAAQAADwAAGOAAFYAAAGBpUlBo7XBo4NAAFyBo6jAACQAAGcBpJDBpIBBpHbBpGjBpBLAAGyBpFrBpENAAC0AAAQAAE0AACyAAGOAACwBpTjBpSbBpRBBpQrBpPNAAC0AAAEAAE0AAAgAABkAACyAAGaAAB2AAAqBtjPBrkLBp1VBpqNBpjHBpeXAAAQBpgDAAAEBpiZAAAwAAC-BplZAAAwBpnXAAAQBppfAAA0AAAKBpsZAAAwBp0XBpxHBpwDAAFYAACUBpzfAAA0AAAKAADEBq3hBqKHBqBNBp6DAAAEBp8BAAAGBqAXBp_ZAADcAAE-AAAgBqDBAAAGBqJZBqIDBqHdAAEMAACwAACUAAE-BqidBqNZAAEMBqVNBqUBBqRDAAACBqTXAAG4AABgAAAkBqhXBqgBBqfDBqalAADsBqepBqdjAAE8AAHCAADYAACUAAAkAADEBq2fBq1ZBqsNBqnlAADsBqrrBqqbAADeAAGOAADCBq0DBqvlAADsBqzrBqybAADeAAGOAADCAACUAAB2AAAKBrTdBq6ZAAEMBrKXBq_HBq-nAACgAAHIBrJBBrCNAAG4BrIfBrHlBrGnAAESAAHIAAFcAAAKAAAkBrSDBrRNBrOHAAAEBrQBAAACAAAkAADEAAC-BrdHBraNBrXDAAAEBrZBAAAGAACwBrcBAAAGAACwBrjfBriZBrhbAADeAAGOAAB2AAAKBs4NBsJHBroDAAAEBr6XBrxVBruhBrtBAACkAAAaBrwBAACkAAAaBr3hBr2BBr1ZAADcAACCAAAaBr5dAAG4AABmBsIVBsBhBsAZBr_BAAAkAAAaAAC-BsHjBsGZBsFBAAAkAAAaAAC-AAFQAAD0BsldBsiVBsZhBsOXAAG4BsYfBsRlAAEOBsTZAAEMBsXDBsWrAAEUAADCAABgAAAKBshBBscDAAGiBseXAAG4BsgZAAEMAABgAAAaBskZAAEMAACCBs3VBs2fBsrhBsqrAAEUAADCBs1rBs0lBsxXBswZAADcAAB2BszjAADqAAGMAAG2AAC4AAAKAABmBteVBtJhBs-fBs9rAAEUAADCBtIdBtHBBtCZAAEMBtGXBtFDAAAgAACUAAAYAAAaAAE2BtdDBtcBBtZZBtOHAAAkBtQdAAEMBtYfBtXrBtWlBtVXAAAgAAB6AAG2AAC4AAAKBtbXAAAgAADEAAAaAACUBtiZBthdAAEMAABmAACCBuzLBuQNBuPHBuOZBtzVBtylBtrhAAFcBttDAAGoBtvjAAF6BtxBAAAkAAE8AAEABuNlBt8hBt3DAAFuBt5XAADSBt7BAACMAAAgBuCDBt_BAAACBuBbAAECAAA6BuIXBuFBAAEiBuHdAAG4AACwBuMBBuLjAAEmAACyAAAgAAEAAAB4AAAyBuyZBuxHBuwlBufVBuWhAAFcBueDBuZBAAAkBubXAABgBudfAAA0AAFyAACUBuvDBumhBujBAACMBulXAABgAACeBuoXAABgBuuBButfBusnAABWAAEGAAFyAACeAACUAAEAAAAyAAB4BvfZBveHBvdlBvAVBu5hAAFcBu9DBu8BAAAkAAAaBu_BAAAkAAAaBvQDBvFhBvEBAACMAAAaBvHXAABgBvPNBvOrBvNBBvMbAAECAABaAAAaAAC4AAAQBvcBBvThAACMBvbNBvaXBvZrBvYdAAG4AABmAAC4AAD0AACUAAAaAAEAAAAyAAB4B2eRBzjPBxuLBwxNBv-VBvzhBvoZAAAwBvwFBvrDAACUBvtjAACSBvvXAAAQAAC-BvydAABmAAB2Bv1XAAAQBv7DBv4FAACUBv6dAABmAACWBv9ZAAAwAAC-BwchBwNHBwCDAAAEBwEFAAAyBwKXBwHZAADcBwJdAAB6AAB2BwMBAAAGAAAgBwXdBwQZAAByBwWBBwTDAAACBwVXAAB6AABgAAAkBwbFBwaBAAAaAADQAAAcBwoBBwfFAAAaBwndBwiXAAB6BwkDAAACBwmZAAByAAC-AACWBwsdBwrZAAByAAE-BwwFBwvHAAAyAADQAACWBxtDBxEVBxBFBw8hBw3HAAAyBw5XAAD0Bw7ZAAAwAAAoBw-XAAD0BxAZAAAwAAAoBxDdAABmAACWBxYhBxPBBxIFAAAaBxOdBxLXAAB0BxNZAAByAAAoAACWBxTdBxSZAAByAAE-BxXFBxWHAAAyAADQAACWBxiBBxbFAAAaBxhdBxeXAAB0BxgZAAByAAAoAACWBxmdBxlZAAByAAE-BxsFBxrXBxqHAAAyAADQAAFOAACWAADmBykNByPFByIVBxzDAACUBx9XBx6jBx3hAACyBx5BAACeAAA4Bx8BAACeAAA4Bx_HAAAyByHZByEhByDdAAByAAFUByGdAAByAAFUAABgByKDAACUByOXByNZAADcAAF4AAEwByjdBySXAAB6BygVByVZAAByByfDBycpByZhAABSBybBAAFmAAA4ByeBAAFmAAA4AAC-ByiZAAByAAF4AACWBziDBzPVBy8FByxXByuhByrlAAEoBytBAAAgAAA4BywBAAAgAAA4By7BBy6ZBy3hBy2dAAByAAG4By5dAAByAAG4AAAoAAA4BzOdBzHhBzAZAAByBzGXBzDpAABSBzFBAAAgAAA4AAAoBzNBBzKZAAByBzMXAAAgAAAoAAA4AACWBzhBBzgZBzTdAAByBzfFBzeXBzbhBzYHAAAyBzafAAEcAAA0BzdfAAEcAAA0AAAQAACWAAF4AAA4AADmB1LLB0mNB0FdBzoVAABmBz0hBzzHBzylBztjAACSBzvDAAFuBzxZAAG0AABqAAEsAAAmB0ElB0DHBz8DBz5BAAACBz7bAAF-AAA6Bz-XAAB6B0CjB0BZAAHGAABqAACyAAAmAAEsB0lFB0QhB0PHB0OZB0LVAAFCB0NlAAG2AAEsAABqAAAmB0YVB0TDAACUB0XZB0WHAAFCAAAmAABqB0klB0bBAAAaB0jHB0iZB0fDAACUB0hjAAHCAAE8AABqAAAmAAEOAACWB1KDB1JHB1IZB1HlB00hB0tVAAFcB0vBAACMB0xFAAG2B0zdAAG0AACWB06VB03FAAFCB05dAABmAACWB08XAABgB1GBB1FnB1AFAAAaB1EdB1DjAAFqAACyAACWAAEaAAFOAAEsAABqAAAmAADmB2JNB1wVB1fFB1eBB1XhB1SDAACUB1WZB1VHAAAkAAAmAABqB1ZDAACUB1dHB1cZAAAkAABqAAAmAAA4B1vdB1uBB1nhB1mZB1llAAFcAAEsAABqB1tlB1sZB1rHAAAkAAAmAABqAADsAAA4AACWB2IZB2HHB2GlB19FB12DAACUB14jAAHCB18XB17fAAFyAAA0AAEwB2FdB2AXAAB6B2EDB2DbAAF-AABUAAEwAACWAAEsAAAmAAAwB2dDB2SVB2RBB2QZB2PHAAAkAAAmAABqAAA4B2cZB2bBB2alB2ZHB2YXAABgAAAQAAAmAAEsAAA4AAAwAADmB_CFB75NB6qPB4vLB3aVB27hB2uHB2njAACSB2pZAAAwB2rDAAAEB2tXAAAQAAC-B2wjAACSB2yZAAAwB24DB21lAADsB23XAAAQAACQB26XAAAQAABgB3HHB2-XAAAQB3ADAAAEB3EjB3DZAAAwAAC-B3GBAAAGAAE8B3JXAAAQB3TDB3MBAAACB3OZAAAwB3SjB3RlAADqAACMAAAsB3XjB3WZAAAwAABgB3ZZAAAwAABgB4ChB3rBB3eHAAAGB3gDAAACB3ijAACSB3mXB3llAADsAAFqB3qZB3plAADsAAFqAABgB31HB3uDAAAEB30XB3xjAACSB3zZAADcAAE-AAAgB4BZB34XAADcB4ADB3_fB3-bB39dAADOAADQAAA6AADGAAAgAAAkB4aBB4FDAAACB4VXB4IHAAAGB4SlB4LjAADqB4RnB4QrB4PpAAGsAABuAABoAABAB4UZAADcAAFcB4ZlB4YjAADqAACyAAD2B4iHB4dDAAAEB4hXB4gbAAGUAAA6AAAgB4uZB4tfB4qDB4pbB4odAADOAADQAAA6B4sXAADcAAAgAADGAAAkB6HVB5khB5jBB48HB41jAADIB43DAAAEB45ZAAAkB47XAACkAAC-B5KDB4_lAAGkB5BXAAAgB5DjAAE8B5FdAACwB5JfB5IrAAEUAAGKAAFeB5eXB5NjAACyB5dnB5QZAADcB5crB5TbAAA-B5VfAAEUB5bpB5YdAABSB5alAAG6AAFqAABuAABoAABAB5iZB5hdAACwAAFUAABgAAA4B6GBB51XB5oHAACkB50lB5rjAADqB5tDAAAgB5znB5ypB5xrAAG6AABoAABuAABAAACYB5_DB5-lB55HAAAEB57jAADqB59dAACwAAGMAACYB6DjB6ClAADqAACYB6FdAACwAAGMAAA4B6dhB6cBB6XDB6WZB6NHAAAEB6PlAAGkB6VfB6UbB6TdAADOAABmAABUAAA0AACaB6bXB6aZAADcAACaAAEwAAA4B6pBB6olB6nZB6iXAADcB6mDB6ljAADqAACyAAEwAACaAACYAAA4B7iLB7hHB7gZB7flB64VB6xhAAFcB6zjAAF6B61DAAGoB63BAAAkAAE8B7ChB67DAAFuB69jAACSB6_BAACMB7BXAADSAAAgB7QDB7FXAABgB7HBAAACB7PnB7ObB7LdAAGOB7NjAAFqAACyAAA6AAE6B7YjB7TXAACQB7XnB7WBAAEmAAAgAAD-B7enB7drB7cpAABQAABuAABoAABAAAEqAABqAAAIB74ZB73HB72lB7rVB7ohAAFcB7qBAAAkAAA4B7vhB7uBAACMAAA4B71nB70dB7zfAABIAAA0AABmAAC6AAEqAAAIAABqB_BDB-gPB93LB9iXB8NVB8EhB8BlAADsB8DjAACyAADyB8GHAAFYB8IBAAAgB8MlB8LjAADwAADuAACMB8lhB8UHB8RjAAGQB8TlAADsAADyB8aBB8XlAADsB8ZjAAE8AADyB8kZB8dlAADsB8jfB8ibB8hdAADaAADQAAA6AADGAAAkB9TlB9EBB8pHAAAGB85fB8wbB8tdAAHAB8vpAAEQAABSB84nB8zpAAEQB83dB82rAAHEAABEAABSAAA-B9DnB9CrB9BjB8-dAAHEB9ApAAGsAABSAAGCAAEUAAEWB9KHB9JnB9IZAABgAAE-AAE6B9SfB9RZB9QbB9PdAADaAADQAAA6AAAkAADGB9hfB9gbB9fZB9YHAABgB9eBB9bdAADaB9dpAAEQAABSAACMAAFcAAGEAAGGB9mVB9lZAAAwAAAoB92BB9thB9qlAADsB9sjAAE8AADyB91fB90bB9zdB9yZAAGIAAAoAAB6AABsAAFyAAFOB-LVB-ChB99XB98BAAAgAAA4B-BBB-AdAACwAAB6AAA4B-GXB-FBAAAgAAA4B-KBB-JdAACwAAB6AAA4B-fXB-WhB-VBB-UZB-RjAAE8B-TlAAGgAADyAACaAAA4B-elB-dBB-cZB-bjAACQAACSAACaAAA4AACYAAAQB_AZB-_HB--lB-lXAABgB-zVB-ohAAFcB-ydB-rBAAAkB-xLB-wnB-vfAABIAAFyAAE6AAA4AAB6B-9LB-4hB-3BAACMAAFOB-8bB-7dAAGOAAB6AABsAAAQAAEqAAAIAABqAACuAABM"⟩
+
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+def strictTriangles : List (StrictTriangle 11) := [(2, 5, 7), (2, 5, 9), (2, 5, 10), (3, 6, 8), (3, 6, 9), (3, 6, 10), (4, 5, 7), (4, 5, 9), (4, 5, 10), (4, 6, 8), (4, 6, 9), (4, 6, 10)]
+
+private theorem checkedTriangles : checkStrictTriangles 11 rows strictTriangles = true := by
+  decide +kernel
+
+private theorem checkedWeights : weights.all (checkRosterWeight strictTriangles) = true := by
+  decide +kernel
+
+theorem weights_checked : checkEdgeWeightBank 11 rows weights = true :=
+  checkEdgeWeightBank_of_roster checkedTriangles checkedWeights
+
+#print axioms weights_checked
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_000 : witnesses000.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses000.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_001 : witnesses001.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses001.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_002 : witnesses002.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses002.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_000
+#print axioms checked_001
+#print axioms checked_002
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_003 : witnesses003.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses003.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_004 : witnesses004.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses004.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_005 : witnesses005.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses005.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_003
+#print axioms checked_004
+#print axioms checked_005
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_006 : witnesses006.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses006.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_007 : witnesses007.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses007.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_008 : witnesses008.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses008.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_006
+#print axioms checked_007
+#print axioms checked_008
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_009 : witnesses009.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses009.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_010 : witnesses010.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses010.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_011 : witnesses011.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses011.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_009
+#print axioms checked_010
+#print axioms checked_011
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_012 : witnesses012.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses012.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_013 : witnesses013.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses013.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_014 : witnesses014.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses014.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_012
+#print axioms checked_013
+#print axioms checked_014
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_015 : witnesses015.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses015.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_016 : witnesses016.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses016.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_017 : witnesses017.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses017.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_015
+#print axioms checked_016
+#print axioms checked_017
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_018 : witnesses018.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses018.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_019 : witnesses019.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses019.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_020 : witnesses020.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses020.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_018
+#print axioms checked_019
+#print axioms checked_020
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_021 : witnesses021.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses021.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_022 : witnesses022.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses022.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_023 : witnesses023.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses023.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_021
+#print axioms checked_022
+#print axioms checked_023
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_024 : witnesses024.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses024.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_025 : witnesses025.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses025.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_026 : witnesses026.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses026.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_024
+#print axioms checked_025
+#print axioms checked_026
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem checked_027 : witnesses027.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses027.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+theorem checked_028 : witnesses028.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  have reflected : witnesses028.all (checkFirstCoverBlockerWithEdgeWeightBank originalOrder facets weights) = true := by
+    decide +kernel
+  apply List.all_eq_true.mpr
+  intro blocker listed
+  exact checkFirstCoverBlockerWithEdgeWeightBank_sound originalOrder facets weights blocker
+    weights_checked (List.all_eq_true.mp reflected blocker listed)
+
+#print axioms checked_027
+#print axioms checked_028
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem all_fixed_blockers :
+    fixedBlockers.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  simp only [fixedBlockers, List.all_append, Bool.true_and, checked_000, checked_001, checked_002, checked_003, checked_004, checked_005, checked_006, checked_007, checked_008, checked_009, checked_010, checked_011, checked_012, checked_013, checked_014, checked_015, checked_016, checked_017, checked_018, checked_019, checked_020, checked_021, checked_022, checked_023, checked_024, checked_025, checked_026, checked_027, checked_028]
+
+#print axioms all_fixed_blockers
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+namespace FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619
+
+open Topology HomologyRowCertificate
+open R865FirstLossMixedThreeRoofPilot.PureTree
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem support_exact :
+    cert.blockers.map FirstCoverCocycleBlocker.support = fixedMasks := by
+  decide +kernel
+
+theorem denies_at_original_order (actual : StrictOrder 11 rows) :
+    ¬ HasFirstMixedCocycleColouring (CategoryOrder actual) := by
+  have identified : actual = originalOrder := Subsingleton.elim _ _
+  subst actual
+  apply R865FirstLossMixedThreeRoofPilot.original_denial_of_monochromatic_clause originalOrder cert
+    (by decide +kernel)
+  · simpa only [cert, List.toList_toArray] using all_fixed_blockers
+  · have same : maskClauses cert.facets.length fixedMasks =
+          cert.blockers.map (PackedFirstMixedCocycleCertificate.supportedFacets cert.facets.length) := by
+      rw [← support_exact]
+      simp only [maskClauses, Array.map_map, Function.comp_def] <;> rfl
+    exact same ▸ MaskForcesClause.empty_colour_forces forces_000000
+
+#print axioms support_exact
+#print axioms denies_at_original_order
+
+end FiniteTopology.R865OriginalElevenRoofFour.Mixed.Model04619

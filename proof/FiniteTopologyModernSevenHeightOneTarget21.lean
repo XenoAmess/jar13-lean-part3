@@ -1,0 +1,63 @@
+module
+
+public import FiniteTopologyModernSevenHeightOneProfiles
+public import FiniteTopologyModernHeightOneSecondCover
+public import FiniteTopologyLSRowConnectivityCheck
+import all FiniteTopologyModernTwelveSevenSeedSources
+import all FiniteTopologyModernTwelveSevenDeepRows
+
+@[expose] public section
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace FiniteTopology.MarkedOrder.TwelveDeepSevenEndpoints.Target21
+
+open Topology
+
+local instance {n : Nat} {r : Rows} (ord : StrictOrder n r) : Fintype (CategoryOrder ord) :=
+  inferInstanceAs (Fintype (Fin n))
+
+local instance {n : Nat} {r : Rows} (ord : StrictOrder n r) : DecidableEq (CategoryOrder ord) :=
+  inferInstanceAs (DecidableEq (Fin n))
+
+def targetRows : Rows := [1808, 2032, 2016, 1248, 0, 0, 0, 0, 0, 0, 0]
+
+private def tips : Fin 6 → Fin 11 := ![5, 6, 7, 8, 9, 10]
+
+private def ordinaryChart : List CategoricalPiece := [
+  piece 11 [0, 1, 2, 3, 4, 5] [([0], 4), ([2], 5), ([3], 5), ([0, 4], 1), ([0, 1, 4], 5), ([0, 1, 2, 3, 4, 5], 1), ([0, 1, 2, 3, 4, 5], 4), ([0, 1, 2, 3, 4, 5], 0)],
+  piece 11 [1, 2, 3, 6] [([1], 6), ([2], 6), ([3], 6), ([1, 2, 3, 6], 1), ([1, 2, 3, 6], 4), ([1, 2, 3, 6], 0)],
+  piece 11 [1, 2, 3, 7] [([1], 7), ([2], 7), ([3], 7), ([1, 2, 3, 7], 1), ([1, 2, 3, 7], 4), ([1, 2, 3, 7], 0)],
+  piece 11 [0, 1, 2, 8] [([0], 8), ([1], 8), ([2], 8), ([0, 1, 2, 8], 0)],
+  piece 11 [0, 1, 2, 9] [([0], 9), ([1], 9), ([2], 9), ([0, 1, 2, 9], 0)],
+  piece 11 [0, 1, 2, 3, 10] [([0], 10), ([1], 10), ([2], 10), ([3], 10), ([0, 1, 2, 3, 10], 0)]
+]
+
+private theorem ordinary (ord : StrictOrder 11 targetRows) :
+    HasOrdinaryCategory (WithLowerSet (CategoryOrder ord)) 6 :=
+  ordinary_of_height_one_clique ord tips (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    (checkCategoricalPieces_sound ord (pieces := ordinaryChart) (by decide +kernel))
+
+private theorem positiveCover (ord : StrictOrder 11 targetRows) :
+    HasCategoricalOpenCover (WithLowerSet (IteratedSubdivision (CategoryOrder ord) 2)) 2 :=
+  secondSubdivision_hasCategoricalOpenCover_two_of_height_le_one
+    (show CategoryOrder ord from (0 : Fin 11))
+    ((orderComponentCount_eq_one_iff_connected (show CategoryOrder ord from (0 : Fin 11))).mp
+      (orderComponentCount_one_of_rowConnectivityCheck ord (by decide +kernel)))
+    (by change ∀ a b c : Fin 11, strict targetRows a b = true →
+          strict targetRows b c = true → False; decide +kernel)
+
+private theorem denial (ord : StrictOrder 11 targetRows) :
+    (2 : Nat) = 2 → ¬ HasCategoricalOpenCover (WithLowerSet (IteratedSubdivision (CategoryOrder ord) 1)) 2 :=
+  fun _ => DeepEightComparability.no_firstCover_of_denseHeightOneCheck ord (by decide +kernel)
+
+/-- The checked row has the stated ordinary and stable depth coordinates. -/
+theorem profile (ord : StrictOrder 11 targetRows) :
+    OrderCategoryDepthAt (CategoryOrder ord) 2 2 6 2 :=
+  profile_from_covers ord (by decide) (by decide) (by decide) (ordinary ord)
+    (positiveCover ord) (denial ord) (by decide +kernel)
+
+#print axioms profile
+
+end FiniteTopology.MarkedOrder.TwelveDeepSevenEndpoints.Target21

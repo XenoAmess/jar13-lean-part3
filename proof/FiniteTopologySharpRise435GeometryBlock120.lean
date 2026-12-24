@@ -1,0 +1,94 @@
+module
+
+public import FiniteTopologySharpRise435GeometryBlock120States000
+public import FiniteTopologySharpRise435GeometryBlock120States001
+public import FiniteTopologySharpRise435GeometryBlock120States002
+public import FiniteTopologySharpRise435GeometryBlock120States003
+
+@[expose] public section
+
+namespace FiniteTopology.SortedLayerCatalogue.Shape435
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Block120
+
+def states : List FilteredScanState := [
+  state000, state001, state002, state003, state004, state005, state006, state007,
+  state008, state009, state010, state011, state012, state013, state014, state015,
+  state016, state017, state018, state019, state020, state021, state022, state023,
+  state024, state025, state026, state027, state028, state029, state030, state031,
+  state032, state033, state034, state035, state036, state037, state038, state039,
+  state040, state041, state042, state043, state044, state045, state046, state047,
+  state048, state049, state050, state051, state052, state053, state054, state055,
+  state056, state057, state058, state059, state060, state061, state062, state063,
+  state064, state065, state066, state067, state068, state069, state070, state071,
+  state072, state073, state074, state075, state076, state077, state078, state079,
+  state080, state081, state082, state083, state084, state085, state086, state087,
+  state088, state089, state090, state091, state092, state093, state094, state095,
+  state096, state097, state098, state099, state100, state101, state102, state103,
+  state104, state105, state106, state107, state108, state109, state110, state111,
+  state112, state113, state114, state115, state116, state117, state118, state119,
+  state120, state121, state122, state123, state124, state125, state126, state127,
+  state128, state129, state130, state131, state132, state133, state134, state135,
+  state136, state137, state138, state139, state140, state141, state142, state143,
+  state144, state145, state146, state147, state148, state149, state150, state151,
+  state152, state153, state154, state155, state156, state157, state158, state159,
+  state160, state161, state162, state163, state164, state165, state166, state167,
+  state168, state169, state170, state171, state172, state173, state174, state175,
+  state176, state177, state178, state179, state180, state181, state182, state183,
+  state184, state185, state186, state187, state188, state189, state190, state191,
+  state192, state193, state194, state195, state196, state197, state198, state199,
+  state200, state201, state202, state203, state204, state205, state206, state207,
+  state208
+]
+
+theorem states_exact : filteredBlockStates 2 initial = states := by decide +kernel
+
+theorem replayed : filteredPrunedSupportLowerBlock 4 3 5 bank initial = true := by
+  apply filteredBlock_of_checkedStates (fixedCount := 2) (tail := 3)
+  rw [states_exact]
+  change states.all (filteredBlockTailCheck 4 3 5 3 bank initial) = true
+  simp only [states, List.all_cons, List.all_nil, Bool.true_and,
+    state000_checked, state001_checked, state002_checked, state003_checked, state004_checked, state005_checked,
+    state006_checked, state007_checked, state008_checked, state009_checked, state010_checked, state011_checked,
+    state012_checked, state013_checked, state014_checked, state015_checked, state016_checked, state017_checked,
+    state018_checked, state019_checked, state020_checked, state021_checked, state022_checked, state023_checked,
+    state024_checked, state025_checked, state026_checked, state027_checked, state028_checked, state029_checked,
+    state030_checked, state031_checked, state032_checked, state033_checked, state034_checked, state035_checked,
+    state036_checked, state037_checked, state038_checked, state039_checked, state040_checked, state041_checked,
+    state042_checked, state043_checked, state044_checked, state045_checked, state046_checked, state047_checked,
+    state048_checked, state049_checked, state050_checked, state051_checked, state052_checked, state053_checked,
+    state054_checked, state055_checked, state056_checked, state057_checked, state058_checked, state059_checked,
+    state060_checked, state061_checked, state062_checked, state063_checked, state064_checked, state065_checked,
+    state066_checked, state067_checked, state068_checked, state069_checked, state070_checked, state071_checked,
+    state072_checked, state073_checked, state074_checked, state075_checked, state076_checked, state077_checked,
+    state078_checked, state079_checked, state080_checked, state081_checked, state082_checked, state083_checked,
+    state084_checked, state085_checked, state086_checked, state087_checked, state088_checked, state089_checked,
+    state090_checked, state091_checked, state092_checked, state093_checked, state094_checked, state095_checked,
+    state096_checked, state097_checked, state098_checked, state099_checked, state100_checked, state101_checked,
+    state102_checked, state103_checked, state104_checked, state105_checked, state106_checked, state107_checked,
+    state108_checked, state109_checked, state110_checked, state111_checked, state112_checked, state113_checked,
+    state114_checked, state115_checked, state116_checked, state117_checked, state118_checked, state119_checked,
+    state120_checked, state121_checked, state122_checked, state123_checked, state124_checked, state125_checked,
+    state126_checked, state127_checked, state128_checked, state129_checked, state130_checked, state131_checked,
+    state132_checked, state133_checked, state134_checked, state135_checked, state136_checked, state137_checked,
+    state138_checked, state139_checked, state140_checked, state141_checked, state142_checked, state143_checked,
+    state144_checked, state145_checked, state146_checked, state147_checked, state148_checked, state149_checked,
+    state150_checked, state151_checked, state152_checked, state153_checked, state154_checked, state155_checked,
+    state156_checked, state157_checked, state158_checked, state159_checked, state160_checked, state161_checked,
+    state162_checked, state163_checked, state164_checked, state165_checked, state166_checked, state167_checked,
+    state168_checked, state169_checked, state170_checked, state171_checked, state172_checked, state173_checked,
+    state174_checked, state175_checked, state176_checked, state177_checked, state178_checked, state179_checked,
+    state180_checked, state181_checked, state182_checked, state183_checked, state184_checked, state185_checked,
+    state186_checked, state187_checked, state188_checked, state189_checked, state190_checked, state191_checked,
+    state192_checked, state193_checked, state194_checked, state195_checked, state196_checked, state197_checked,
+    state198_checked, state199_checked, state200_checked, state201_checked, state202_checked, state203_checked,
+    state204_checked, state205_checked, state206_checked, state207_checked, state208_checked]
+
+#print axioms replayed
+
+end Block120
+
+end FiniteTopology.SortedLayerCatalogue.Shape435

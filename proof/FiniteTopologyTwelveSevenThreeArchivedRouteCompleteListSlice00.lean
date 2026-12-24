@@ -1,0 +1,32 @@
+module
+
+public import FiniteTopologyTwelveSevenThreeArchivedRouteDispositionsSlice00
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00Chunk00
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00Chunk01
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00Chunk02
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk03
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk04
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk05
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk06
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk07
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk08
+public import FiniteTopologyTwelveSevenThreeArchivedRouteCoverageSlice00ListChunk09
+
+@[expose] public section
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+
+namespace FiniteTopology.MarkedOrder.TwelveSevenThreeParentRegrowth
+
+theorem Slice00_route_cases :
+    ParentRouteCases Slice00Parents archivedDeniedTargetKeys.toList := by
+  have coverage : checkRegrowthRoster Slice00Parents Slice00Routes = true := by
+    simp only [Slice00Parents, checkRegrowthRoster_append, Slice00ParentChunk00_coverage, Slice00ParentChunk01_coverage, Slice00ParentChunk02_coverage, Slice00ParentChunk03_coverage, Slice00ParentChunk04_coverage, Slice00ParentChunk05_coverage, Slice00ParentChunk06_coverage, Slice00ParentChunk07_coverage, Slice00ParentChunk08_coverage, Slice00ParentChunk09_coverage, Bool.true_and]
+  intro parent listed mark inserted generated source
+  exact parentRouteCases_of_checked (parents := Slice00Parents) (entries := Slice00Routes)
+    (targets := archivedDeniedTargetKeys) coverage Slice00_dispositions listed generated source
+
+#print axioms Slice00_route_cases
+
+end FiniteTopology.MarkedOrder.TwelveSevenThreeParentRegrowth

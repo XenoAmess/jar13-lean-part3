@@ -1,0 +1,116 @@
+module
+
+public import FiniteTopologyThreeMaximaSliceOutcome
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt09468To09480
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt09348To09360
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt01993To02005
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02677To02689
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt03073To03085
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02497To02509
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02425To02437
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt08988To09000
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt03277To03289
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt07980To07992
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt08676To08688
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt08856To08868
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02341To02353
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt08700To08712
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt08220To08232
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02773To02785
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt09480To09492
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02161To02173
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt09984To09996
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt09612To09624
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt07020To07032
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02605To02617
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02953To02965
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02485To02497
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02893To02905
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt03385To03397
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt09936To09948
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02797To02809
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt02941To02953
+public import FiniteTopologyR865ElevenOldRoof3OriginalFirstCoversAt03649To03661
+
+@[expose] public section
+
+namespace FiniteTopology.ExposedUpBeats
+
+open MaximalCensusReferee R865OriginalElevenRoofFour
+universe u
+set_option maxHeartbeats 0
+set_option maxRecDepth 72000
+
+def wide_0787_0128 : List Rows := [[1992, 2032, 2040, 1536, 1792, 1280, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1536, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1536, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1536, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1536, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1536, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1792, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1792, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1792, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 768, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1280, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1280, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1280, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1536, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 768, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1280, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1280, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1280, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1536, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1536, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1536, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1536, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1536, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1792, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1792, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 768, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1280, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1280, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1280, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1536, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1536, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1536, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1536, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1536, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 768, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1536, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1536, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1536, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1536, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1536, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1792, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1792, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1792, 1792, 1792, 0, 0, 0]]
+
+theorem wide_0787_0128_routes : ∀ r ∈ wide_0787_0128, Routed.{u} r := by
+  intro r hm
+  simp only [wide_0787_0128, List.mem_cons, List.not_mem_nil, or_false] at hm
+  rcases hm with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09479.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1280, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09479.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1536, 1280, 1536, 0, 0, 0], [1928, 2032, 2040, 1792, 1536, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 5, 7, 3, 4, 0, 1, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09352.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1536, 1536, 1536, 0, 0, 0], [1920, 2040, 2040, 1536, 1792, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 5, 6, 7, 3, 4, 0, 1, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart01999.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1536, 1536, 1792, 0, 0, 0], [1984, 2040, 2040, 1536, 1792, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 5, 6, 3, 4, 7, 0, 1, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02677.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1536, 1792, 1536, 0, 0, 0], [1984, 2040, 2040, 1536, 1792, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 5, 7, 3, 4, 6, 0, 1, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02677.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1536, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1536, 1536, 1792, 1792, 1792, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 6, 7, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03081.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1792, 1280, 1536, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 9, 8, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02498.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1792, 1536, 1536, 0, 0, 0], [1984, 2040, 2040, 1792, 1792, 1280, 1536, 1536, 0, 0, 0], true, [8, 9, 10, 6, 7, 3, 4, 5, 0, 1, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02427.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08997.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1536, 1792, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1536, 1792, 1792, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08997.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03286.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 768, 768, 1280, 1536, 0, 0, 0], [1944, 2024, 2032, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [10, 8, 9, 6, 7, 4, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart07986.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 768, 1280, 1280, 1536, 0, 0, 0], [1944, 2024, 2032, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], true, [9, 10, 8, 7, 4, 6, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08676.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 768, 1280, 1536, 1536, 0, 0, 0], [1944, 2024, 2032, 1280, 1280, 1792, 1792, 1536, 0, 0, 0], true, [8, 9, 10, 4, 5, 6, 7, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08861.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02344.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 768, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 768, 1280, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02344.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 768, 1536, 1280, 1536, 0, 0, 0], [1944, 2024, 2032, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], true, [8, 10, 9, 6, 4, 7, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08676.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 768, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 768, 1280, 1536, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 6, 7, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02345.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 768, 1280, 1536, 0, 0, 0], [1944, 2024, 2032, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], true, [9, 10, 8, 7, 5, 6, 4, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08676.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1280, 1280, 1536, 0, 0, 0], [1928, 2032, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [9, 8, 10, 7, 6, 4, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08700.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1280, 1536, 1536, 0, 0, 0], [1944, 2016, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [9, 8, 10, 6, 7, 4, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08227.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02777.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1280, 1280, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02777.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1536, 1280, 1536, 0, 0, 0], [1944, 2016, 2040, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 4, 7, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09489.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1536, 1536, 1536, 0, 0, 0], [1928, 2032, 2040, 1280, 1792, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 4, 6, 7, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02164.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1536, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 4, 6, 5, 3, 7, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09993.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1536, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 4, 7, 5, 3, 6, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09993.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03083.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 6, 7, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09619.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1792, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 4, 6, 7, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02498.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1792, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 6, 7, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03284.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1280, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03284.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 768, 1280, 1536, 0, 0, 0], [1944, 2024, 2032, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], true, [8, 10, 9, 6, 5, 7, 4, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08676.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1280, 1280, 1536, 0, 0, 0], [1944, 2016, 2040, 1792, 1280, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 5, 7, 4, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09489.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1280, 1536, 1536, 0, 0, 0], [1928, 2032, 2040, 1280, 1792, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 5, 6, 7, 4, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02164.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1280, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 5, 6, 4, 3, 7, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09993.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 5, 7, 4, 3, 6, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09993.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1536, 1280, 1536, 0, 0, 0], [1928, 2032, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 7, 4, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart08700.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1536, 1536, 1536, 0, 0, 0], [1920, 2040, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 7, 4, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart07025.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1536, 1536, 1792, 0, 0, 0], [1984, 2040, 2040, 1792, 1280, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 6, 4, 5, 3, 7, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02605.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1536, 1792, 1536, 0, 0, 0], [1984, 2040, 2040, 1792, 1280, 1280, 1536, 1792, 0, 0, 0], true, [8, 9, 10, 7, 4, 5, 3, 6, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02605.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02953.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1792, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 7, 6, 9, 8, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09619.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1792, 1536, 1536, 0, 0, 0], [1984, 2040, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 7, 4, 5, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02486.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02902.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1536, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02902.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03394.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02345.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09619.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1280, 1536, 1536, 0, 0, 0], [1992, 2032, 2040, 1280, 1792, 1792, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 5, 6, 7, 4, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02498.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03284.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1280, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03284.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1536, 1280, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 9, 8, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09619.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1536, 1536, 1536, 0, 0, 0], [1984, 2040, 2040, 1792, 1792, 1280, 1280, 1536, 0, 0, 0], true, [8, 9, 10, 6, 7, 5, 4, 3, 1, 0, 2]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02486.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1536, 1536, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 6, 7, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02902.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1536, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02902.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1536, 1792, 1792, 0, 0, 0], [1992, 2032, 2040, 1792, 1536, 1792, 1792, 1792, 0, 0, 0], false, [0, 1, 2, 3, 5, 4, 6, 7, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03394.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart09936.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02803.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02946.first_cover)
+  · exact routed_checked (link := ⟨[1992, 2032, 2040, 1792, 1792, 1792, 1792, 1536, 0, 0, 0], [1992, 2032, 2040, 1792, 1792, 1792, 1536, 1792, 0, 0, 0], false, [0, 1, 2, 3, 4, 5, 7, 6, 8, 9, 10]⟩) (by decide +kernel) (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart02946.first_cover)
+  · exact routed_self (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof3OldChart03660.first_cover)
+
+
+#print axioms wide_0787_0128_routes
+end FiniteTopology.ExposedUpBeats

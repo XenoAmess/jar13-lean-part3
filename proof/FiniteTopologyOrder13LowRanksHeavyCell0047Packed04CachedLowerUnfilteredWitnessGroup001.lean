@@ -1,0 +1,24 @@
+module
+
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitness004
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitness005
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitness006
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitness007
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0047CachedLowerUnfiltered
+
+theorem witnessGroup001_checked : witnessGroup001.all (fun item => checkWeakIncidenceCertificate 13 Order13.certificates item.1 item.2) = true := by
+  simp only [witnessGroup001, List.all_append, witnessPart016_checked, witnessPart017_checked, witnessPart018_checked, witnessPart019_checked, witnessPart020_checked, witnessPart021_checked, witnessPart022_checked, witnessPart023_checked, witnessPart024_checked, witnessPart025_checked, witnessPart026_checked, witnessPart027_checked, witnessPart028_checked, witnessPart029_checked, witnessPart030_checked, witnessPart031_checked, Bool.true_and]
+
+#print axioms witnessGroup001_checked
+
+end Order13LowRanksHeavyCell0047CachedLowerUnfiltered
+
+end FiniteTopology

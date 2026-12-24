@@ -1,0 +1,28 @@
+module
+
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock017Data
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0113.UpperBlock017
+
+open Order13LowRanksCell0113
+
+theorem upperPart03_checked : upperPart03.all (checkWeightedOrbitCertificate 13 5 3 blockMiddle blockOptions blockEuler targets) = true := by
+  decide +kernel
+
+#print axioms upperPart03_checked
+
+theorem upperPart04_checked : upperPart04.all (checkWeightedOrbitCertificate 13 5 3 blockMiddle blockOptions blockEuler targets) = true := by
+  decide +kernel
+
+#print axioms upperPart04_checked
+
+end Order13LowRanksCell0113.UpperBlock017
+
+end FiniteTopology

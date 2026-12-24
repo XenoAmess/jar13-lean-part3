@@ -1,0 +1,31 @@
+module
+
+public import FiniteTopologyR865OriginalNoBeat328Donor08000To024
+public import FiniteTopologyR865OriginalNoBeat328Donor08024To048
+public import FiniteTopologyR865OriginalNoBeat328Donor08048To072
+public import FiniteTopologyR865OriginalNoBeat328Donor08072To096
+public import FiniteTopologyR865OriginalNoBeat328Donor08096To120
+public import FiniteTopologyR865OriginalNoBeat328Donor08120To144
+public import FiniteTopologyR865OriginalNoBeat328Donor08144To168
+public import FiniteTopologyR865OriginalNoBeat328Donor08168To192
+public import FiniteTopologyR865OriginalNoBeat328Donor08192To216
+public import FiniteTopologyR865OriginalNoBeat328Donor08216To240
+public import FiniteTopologyR865OriginalNoBeat328Donor08240To250
+
+@[expose] public section
+
+namespace FiniteTopology.WeakDeletionAddSixNoBeat
+open R490FloorChecks
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+
+def original328Donor08Tops : List (List Nat) := original328Donor08Tops000To024 ++ original328Donor08Tops024To048 ++ original328Donor08Tops048To072 ++ original328Donor08Tops072To096 ++ original328Donor08Tops096To120 ++ original328Donor08Tops120To144 ++ original328Donor08Tops144To168 ++ original328Donor08Tops168To192 ++ original328Donor08Tops192To216 ++ original328Donor08Tops216To240 ++ original328Donor08Tops240To250
+
+theorem original328Donor08Tops_checked :
+    original328Donor08Tops.all (fun tops => noBeatCheckFast 12 3 8 7 originalNoBeat13SmallSourceKeys
+    originalNoBeat13SmallTargetRows (rowsFromLowerFast 13 ([0, 0, 0, 5, 7] ++ tops))) = true := by
+  simp only [original328Donor08Tops, List.all_append, original328Donor08Tops000To024_checked, original328Donor08Tops024To048_checked, original328Donor08Tops048To072_checked, original328Donor08Tops072To096_checked, original328Donor08Tops096To120_checked, original328Donor08Tops120To144_checked, original328Donor08Tops144To168_checked, original328Donor08Tops168To192_checked, original328Donor08Tops192To216_checked, original328Donor08Tops216To240_checked, original328Donor08Tops240To250_checked, Bool.and_self]
+
+#print axioms original328Donor08Tops_checked
+
+end FiniteTopology.WeakDeletionAddSixNoBeat

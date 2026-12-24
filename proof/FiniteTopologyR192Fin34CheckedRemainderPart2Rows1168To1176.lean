@@ -1,0 +1,293 @@
+module
+
+public import FiniteTopologyR192Fin34PureRemainderPart2Rows1168To1176
+public import FiniteTopologyR192Fin34CachedMaskBridge
+public import FiniteTopologyR192IndexedFinalMarkChecks
+import all FiniteTopologyLSWeakDeletionMaskedBeat
+
+@[expose] public section
+
+namespace FiniteTopology.OneBeatThreeMinimaTwoMiddleFourFloor
+
+open Fin34Arithmetic R490FloorChecks OneBeatOldPeaks
+
+set_option maxRecDepth 45000
+set_option maxHeartbeats 0
+
+theorem checkedPart2Row1168Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1168 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1168 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1168Mark00]; decide +kernel
+
+theorem checkedPart2Row1168Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1168 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1168 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1168Mark01]; decide +kernel
+
+theorem checkedPart2Row1168Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1168 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1168 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1168Mark02]; decide +kernel
+
+theorem checkedPart2Row1168Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1168 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1168 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1168Mark03]; decide +kernel
+
+theorem checkedPart2Row1168Mark04 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1168 (4 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1168 4) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1168Mark04]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1168 : indexedFinalGate seedPart2Row1168 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1168) =
+      ([0, 1, 2, 3, 4] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1168Mark00, checkedPart2Row1168Mark01, checkedPart2Row1168Mark02, checkedPart2Row1168Mark03, checkedPart2Row1168Mark04, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1168
+
+theorem checkedPart2Row1169Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1169 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1169 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1169Mark00]; decide +kernel
+
+theorem checkedPart2Row1169Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1169 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1169 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1169Mark01]; decide +kernel
+
+theorem checkedPart2Row1169Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1169 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1169 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1169Mark02]; decide +kernel
+
+theorem checkedPart2Row1169Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1169 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1169 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1169Mark03]; decide +kernel
+
+theorem checkedPart2Row1169Mark04 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1169 (4 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1169 4) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1169Mark04]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1169 : indexedFinalGate seedPart2Row1169 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1169) =
+      ([0, 1, 2, 3, 4] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1169Mark00, checkedPart2Row1169Mark01, checkedPart2Row1169Mark02, checkedPart2Row1169Mark03, checkedPart2Row1169Mark04, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1169
+
+theorem checkedPart2Row1170Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1170 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1170 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1170Mark00]; decide +kernel
+
+theorem checkedPart2Row1170Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1170 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1170 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1170Mark01]; decide +kernel
+
+theorem checkedPart2Row1170Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1170 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1170 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1170Mark02]; decide +kernel
+
+theorem checkedPart2Row1170Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1170 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1170 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1170Mark03]; decide +kernel
+
+theorem checkedPart2Row1170Mark04 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1170 (4 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1170 4) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1170Mark04]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1170 : indexedFinalGate seedPart2Row1170 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1170) =
+      ([0, 1, 2, 3, 4] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1170Mark00, checkedPart2Row1170Mark01, checkedPart2Row1170Mark02, checkedPart2Row1170Mark03, checkedPart2Row1170Mark04, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1170
+
+theorem checkedPart2Row1171Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1171 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1171 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1171Mark00]; decide +kernel
+
+theorem checkedPart2Row1171Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1171 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1171 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1171Mark01]; decide +kernel
+
+theorem checkedPart2Row1171Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1171 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1171 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1171Mark02]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1171 : indexedFinalGate seedPart2Row1171 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1171) =
+      ([0, 1, 2] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1171Mark00, checkedPart2Row1171Mark01, checkedPart2Row1171Mark02, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1171
+
+theorem checkedPart2Row1172Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1172 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1172 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1172Mark00]; decide +kernel
+
+theorem checkedPart2Row1172Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1172 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1172 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1172Mark01]; decide +kernel
+
+theorem checkedPart2Row1172Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1172 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1172 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1172Mark02]; decide +kernel
+
+theorem checkedPart2Row1172Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1172 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1172 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1172Mark03]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1172 : indexedFinalGate seedPart2Row1172 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1172) =
+      ([0, 1, 2, 3] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1172Mark00, checkedPart2Row1172Mark01, checkedPart2Row1172Mark02, checkedPart2Row1172Mark03, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1172
+
+theorem checkedPart2Row1173Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1173 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1173 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1173Mark00]; decide +kernel
+
+theorem checkedPart2Row1173Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1173 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1173 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1173Mark01]; decide +kernel
+
+theorem checkedPart2Row1173Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1173 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1173 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1173Mark02]; decide +kernel
+
+theorem checkedPart2Row1173Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1173 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1173 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1173Mark03]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1173 : indexedFinalGate seedPart2Row1173 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1173) =
+      ([0, 1, 2, 3] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1173Mark00, checkedPart2Row1173Mark01, checkedPart2Row1173Mark02, checkedPart2Row1173Mark03, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1173
+
+theorem checkedPart2Row1174Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1174 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1174 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1174Mark00]; decide +kernel
+
+theorem checkedPart2Row1174Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1174 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1174 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1174Mark01]; decide +kernel
+
+theorem checkedPart2Row1174Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1174 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1174 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1174Mark02]; decide +kernel
+
+theorem checkedPart2Row1174Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1174 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1174 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1174Mark03]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1174 : indexedFinalGate seedPart2Row1174 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1174) =
+      ([0, 1, 2, 3] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1174Mark00, checkedPart2Row1174Mark01, checkedPart2Row1174Mark02, checkedPart2Row1174Mark03, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1174
+
+theorem checkedPart2Row1175Mark00 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1175 (0 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1175 0) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1175Mark00]; decide +kernel
+
+theorem checkedPart2Row1175Mark01 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1175 (1 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1175 1) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1175Mark01]; decide +kernel
+
+theorem checkedPart2Row1175Mark02 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1175 (2 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1175 2) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1175Mark02]; decide +kernel
+
+theorem checkedPart2Row1175Mark03 :
+    (beatInsertionDescriptorsAtDominator seedPart2Row1175 (3 : Fin 12)).all
+      (markAcceptedIndexed seedPart2Row1175 3) = true := by
+  apply all_indexed_of_residual_pairs
+  rw [← cachedResidualPairs_eq, residualPart2Row1175Mark03]; decide +kernel
+
+theorem indexed_final_gate_part2_row_1175 : indexedFinalGate seedPart2Row1175 = true := by
+  apply indexed_final_gate_of_relevant_marks
+  have relevant : (List.finRange 12).filter (meetsPeakThreshold 3 seedPart2Row1175) =
+      ([0, 1, 2, 3] : List (Fin 12)) := rfl
+  rw [relevant]
+  simp only [List.all_cons, List.all_nil, checkedPart2Row1175Mark00, checkedPart2Row1175Mark01, checkedPart2Row1175Mark02, checkedPart2Row1175Mark03, Bool.true_and]
+
+#print axioms indexed_final_gate_part2_row_1175
+
+end FiniteTopology.OneBeatThreeMinimaTwoMiddleFourFloor

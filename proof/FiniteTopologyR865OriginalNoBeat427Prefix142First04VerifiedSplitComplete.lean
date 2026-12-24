@@ -1,0 +1,51 @@
+module
+
+public import FiniteTopologyR865OriginalNoBeat427Prefix142First04VerifiedSplitLeaves000
+public import FiniteTopologyR865OriginalNoBeat427Prefix142First04VerifiedSplitLeaves001
+public import FiniteTopologyR865OriginalNoBeat427Prefix142First04VerifiedSplitLeaves002
+
+@[expose] public section
+
+namespace FiniteTopology.WeakDeletionAddSixNoBeat
+open R490FloorChecks R490FloorChecks.CoverGate WeakDeletionLevelLayouts
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+
+private theorem original427Prefix142First04VerifiedSplitInternal000_checked : originalLargeTopSubtreeCheck 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 4] 4 = true := by
+  have split : (originalLargeTopStateAfter 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 4]).available = [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 5, original427Prefix142First04VerifiedSplitCol 6, original427Prefix142First04VerifiedSplitCol 7, original427Prefix142First04VerifiedSplitCol 8, original427Prefix142First04VerifiedSplitCol 9, original427Prefix142First04VerifiedSplitCol 10, original427Prefix142First04VerifiedSplitCol 11] := by
+    decide +kernel
+  rw [original_large_top_subtree_step (k := 3) (by decide), split]
+  simp only [List.all_cons, List.all_nil, List.cons_append, List.nil_append, original427Prefix142First04VerifiedSplitLeaf000_checked, original427Prefix142First04VerifiedSplitLeaf001_checked, original427Prefix142First04VerifiedSplitLeaf002_checked, original427Prefix142First04VerifiedSplitLeaf003_checked, original427Prefix142First04VerifiedSplitLeaf004_checked, original427Prefix142First04VerifiedSplitLeaf005_checked, original427Prefix142First04VerifiedSplitLeaf006_checked, original427Prefix142First04VerifiedSplitLeaf007_checked, Bool.true_and]
+
+private theorem original427Prefix142First04VerifiedSplitInternal001_checked : originalLargeTopSubtreeCheck 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 4] 5 = true := by
+  have split : (originalLargeTopStateAfter 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 4]).available = [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 5, original427Prefix142First04VerifiedSplitCol 6, original427Prefix142First04VerifiedSplitCol 7, original427Prefix142First04VerifiedSplitCol 8, original427Prefix142First04VerifiedSplitCol 9, original427Prefix142First04VerifiedSplitCol 10, original427Prefix142First04VerifiedSplitCol 11] := by
+    decide +kernel
+  rw [original_large_top_subtree_step (k := 4) (by decide), split]
+  simp only [List.all_cons, List.all_nil, List.cons_append, List.nil_append, original427Prefix142First04VerifiedSplitInternal000_checked, original427Prefix142First04VerifiedSplitLeaf008_checked, original427Prefix142First04VerifiedSplitLeaf009_checked, original427Prefix142First04VerifiedSplitLeaf010_checked, original427Prefix142First04VerifiedSplitLeaf011_checked, original427Prefix142First04VerifiedSplitLeaf012_checked, original427Prefix142First04VerifiedSplitLeaf013_checked, original427Prefix142First04VerifiedSplitLeaf014_checked, Bool.true_and]
+
+private theorem original427Prefix142First04VerifiedSplitInternal002_checked : originalLargeTopSubtreeCheck 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 5] 5 = true := by
+  have split : (originalLargeTopStateAfter 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 5]).available = [original427Prefix142First04VerifiedSplitCol 5, original427Prefix142First04VerifiedSplitCol 6, original427Prefix142First04VerifiedSplitCol 7, original427Prefix142First04VerifiedSplitCol 8, original427Prefix142First04VerifiedSplitCol 9, original427Prefix142First04VerifiedSplitCol 10, original427Prefix142First04VerifiedSplitCol 11] := by
+    decide +kernel
+  rw [original_large_top_subtree_step (k := 4) (by decide), split]
+  simp only [List.all_cons, List.all_nil, List.cons_append, List.nil_append, original427Prefix142First04VerifiedSplitLeaf015_checked, original427Prefix142First04VerifiedSplitLeaf016_checked, original427Prefix142First04VerifiedSplitLeaf017_checked, original427Prefix142First04VerifiedSplitLeaf018_checked, original427Prefix142First04VerifiedSplitLeaf019_checked, original427Prefix142First04VerifiedSplitLeaf020_checked, original427Prefix142First04VerifiedSplitLeaf021_checked, Bool.true_and]
+
+private theorem original427Prefix142First04VerifiedSplitInternal003_checked : originalLargeTopSubtreeCheck 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 6] 5 = true := by
+  have split : (originalLargeTopStateAfter 4 2 142 [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 6]).available = [original427Prefix142First04VerifiedSplitCol 6, original427Prefix142First04VerifiedSplitCol 7, original427Prefix142First04VerifiedSplitCol 8, original427Prefix142First04VerifiedSplitCol 9, original427Prefix142First04VerifiedSplitCol 10, original427Prefix142First04VerifiedSplitCol 11] := by
+    decide +kernel
+  rw [original_large_top_subtree_step (k := 4) (by decide), split]
+  simp only [List.all_cons, List.all_nil, List.cons_append, List.nil_append, original427Prefix142First04VerifiedSplitLeaf022_checked, original427Prefix142First04VerifiedSplitLeaf023_checked, original427Prefix142First04VerifiedSplitLeaf024_checked, original427Prefix142First04VerifiedSplitLeaf025_checked, original427Prefix142First04VerifiedSplitLeaf026_checked, original427Prefix142First04VerifiedSplitLeaf027_checked, Bool.true_and]
+
+private theorem original427Prefix142First04VerifiedSplitInternal004_checked : originalLargeTopSubtreeCheck 4 2 142 [original427Prefix142First04VerifiedSplitCol 4] 6 = true := by
+  have split : (originalLargeTopStateAfter 4 2 142 [original427Prefix142First04VerifiedSplitCol 4]).available = [original427Prefix142First04VerifiedSplitCol 4, original427Prefix142First04VerifiedSplitCol 5, original427Prefix142First04VerifiedSplitCol 6, original427Prefix142First04VerifiedSplitCol 7, original427Prefix142First04VerifiedSplitCol 8, original427Prefix142First04VerifiedSplitCol 9, original427Prefix142First04VerifiedSplitCol 10, original427Prefix142First04VerifiedSplitCol 11] := by
+    decide +kernel
+  rw [original_large_top_subtree_step (k := 5) (by decide), split]
+  simp only [List.all_cons, List.all_nil, List.cons_append, List.nil_append, original427Prefix142First04VerifiedSplitInternal001_checked, original427Prefix142First04VerifiedSplitInternal002_checked, original427Prefix142First04VerifiedSplitInternal003_checked, original427Prefix142First04VerifiedSplitLeaf028_checked, original427Prefix142First04VerifiedSplitLeaf029_checked, original427Prefix142First04VerifiedSplitLeaf030_checked, original427Prefix142First04VerifiedSplitLeaf031_checked, original427Prefix142First04VerifiedSplitLeaf032_checked, Bool.true_and]
+
+theorem original427Prefix142First04VerifiedSplit_checked :
+    original427OrderedFirstWindow 142 4 1 = true := by
+  rw [original427Prefix142First04VerifiedSplitFirstWindow_eq]
+  exact original427Prefix142First04VerifiedSplitInternal004_checked
+
+#print axioms original427Prefix142First04VerifiedSplit_checked
+
+end FiniteTopology.WeakDeletionAddSixNoBeat

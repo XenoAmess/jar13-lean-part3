@@ -1,0 +1,46 @@
+module
+
+public import FiniteTopologyOrder13LowerDomainCell10046Cached
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitHeader
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup000
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup001
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup002
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup003
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup004
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup005
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup006
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup007
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup008
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup009
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup010
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup011
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup012
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup013
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup014
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup015
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup016
+public import FiniteTopologyOrder13LowRanksCell0046LocalOrbitBankGroup017
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0046
+
+def lowerBank : List Rows := bankGroup000 ++ bankGroup001 ++ bankGroup002 ++ bankGroup003 ++ bankGroup004 ++ bankGroup005 ++ bankGroup006 ++ bankGroup007 ++ bankGroup008 ++ bankGroup009 ++ bankGroup010 ++ bankGroup011 ++ bankGroup012 ++ bankGroup013 ++ bankGroup014 ++ bankGroup015 ++ bankGroup016 ++ bankGroup017
+
+theorem lowerBank_covered : CoveredWeakLocalOrbitBank 13 5 4 Order13.certificates Order13LowRanksCell0046.middle lowerBank := by
+  simpa only [lowerBank, List.append_assoc] using CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (bankGroup000_covered) bankGroup001_covered) bankGroup002_covered) bankGroup003_covered) bankGroup004_covered) bankGroup005_covered) bankGroup006_covered) bankGroup007_covered) bankGroup008_covered) bankGroup009_covered) bankGroup010_covered) bankGroup011_covered) bankGroup012_covered) bankGroup013_covered) bankGroup014_covered) bankGroup015_covered) bankGroup016_covered) bankGroup017_covered
+
+theorem whole_geometry : OrientedWeakIncidenceCell 13 4 5 4 Order13.certificates middle := by
+  refine orientedWeakIncidenceCell_of_localOrbitBank order13Cell10046LowerCachedDomain order13Cell10046LowerCachedChecked ?_ lowerBank_covered
+  first | rfl | decide +kernel
+
+#print axioms whole_geometry
+
+end Order13LowRanksCell0046
+
+end FiniteTopology

@@ -1,0 +1,15 @@
+module
+
+public import FiniteTopologyLSMarkedThirteenDualOneOutsiderModernData0
+public import FiniteTopologyLSMarkedThirteenDualOneOutsiderModernData1
+public import FiniteTopologyLSMarkedThirteenDualOneOutsiderModernData2
+public import FiniteTopologyLSMarkedThirteenDualOneOutsiderModernData3
+
+@[expose] public section
+
+namespace FiniteTopology.MarkedOrder.ThirteenDualOneOutsider
+
+def singleLinkModels : Array VerifiedOneLinkEvidence :=
+  singleLinkModels0 ++ singleLinkModels1 ++ singleLinkModels2 ++ singleLinkModels3
+
+end FiniteTopology.MarkedOrder.ThirteenDualOneOutsider

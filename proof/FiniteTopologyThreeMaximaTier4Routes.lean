@@ -1,0 +1,409 @@
+module
+
+public import FiniteTopologyThreeRoofMinimumLayers
+public import FiniteTopologyThreeMaximaSliceOutcome
+public import FiniteTopologyThreeRoofWideBase0046Join
+public import FiniteTopologyThreeMaximalRoutedB024Part02
+public import FiniteTopologyThreeMaximalRoutedB018Part00
+public import FiniteTopologyThreeMaximalRoutedB029Part07
+public import FiniteTopologyThreeRoofWideBase0050Join
+public import FiniteTopologyThreeMaximalRoutedB017Part00
+public import FiniteTopologyThreeRoofWideBase0061Join
+public import FiniteTopologyThreeRoofWideBase0062Join
+public import FiniteTopologyThreeMaximalRoutedB020Part00
+public import FiniteTopologyThreeMaximalRoutedB029Part10
+public import FiniteTopologyThreeMaximalRoutedB025Part00
+public import FiniteTopologyThreeMaximalRoutedB011Part00
+public import FiniteTopologyThreeMaximalRoutedB024Part00
+public import FiniteTopologyThreeRoofWideBase0111Join
+public import FiniteTopologyThreeMaximalRoutedB025Part03
+public import FiniteTopologyThreeMaximalRoutedB021Part00
+public import FiniteTopologyThreeRoofWideBase0126Join
+public import FiniteTopologyThreeRoofWideBase0140Join
+public import FiniteTopologyThreeMaximalRoutedB029Part02
+public import FiniteTopologyThreeMaximalRoutedB023Part00
+public import FiniteTopologyThreeMaximalRoutedB025Part02
+public import FiniteTopologyThreeRoofWideBase0150Join
+public import FiniteTopologyThreeMaximalRoutedB023Part01
+public import FiniteTopologyThreeMaximalRoutedB015Part00
+public import FiniteTopologyThreeRoofWideBase0162Join
+public import FiniteTopologyThreeMaximalRoutedB025Part01
+public import FiniteTopologyThreeMaximalRoutedB019Part00
+public import FiniteTopologyThreeMaximalRoutedB028Part02
+public import FiniteTopologyThreeMaximalRoutedB022Part00
+public import FiniteTopologyThreeRoofWideBase0173Join
+public import FiniteTopologyThreeMaximaFirstRoutedBases
+public import FiniteTopologyThreeMaximalRoutedB024Part01
+public import FiniteTopologyThreeMaximalRoutedB027Part01
+public import FiniteTopologyThreeMaximalRoutedB027Part00
+public import FiniteTopologyThreeMaximalRoutedB026Part04
+public import FiniteTopologyThreeMaximalRoutedB014Part00
+public import FiniteTopologyThreeMaximalRoutedB026Part05
+public import FiniteTopologyThreeMaximalRoutedB026Part02
+public import FiniteTopologyThreeMaximalRoutedB026Part01
+public import FiniteTopologyThreeMaximalRoutedB026Part00
+public import FiniteTopologyThreeMaximalRoutedB012Part00
+public import FiniteTopologyThreeMaximalRoutedB016Part00
+public import FiniteTopologyThreeMaximalRoutedB029Part09
+public import FiniteTopologyThreeMaximalRoutedB029Part08
+public import FiniteTopologyThreeMaximalRoutedB029Part04
+public import FiniteTopologyThreeMaximalRoutedB029Part05
+public import FiniteTopologyThreeMaximalRoutedB028Part07
+public import FiniteTopologyThreeMaximalRoutedB028Part05
+public import FiniteTopologyThreeMaximalRoutedB028Part00
+public import FiniteTopologyThreeMaximalRoutedB027Part05
+public import FiniteTopologyThreeMaximalRoutedB026Part03
+public import FiniteTopologyThreeRoofWideBase0343From0000
+public import FiniteTopologyThreeRoofWideBase0346From0000
+public import FiniteTopologyThreeMaximalRoutedB028Part06
+public import FiniteTopologyThreeMaximalRoutedB022Part01
+public import FiniteTopologyThreeMaximalRoutedB029Part06
+public import FiniteTopologyThreeMaximalRoutedB028Part04
+public import FiniteTopologyThreeMaximalRoutedB028Part01
+public import FiniteTopologyThreeMaximalRoutedB027Part02
+public import FiniteTopologyThreeRoofWideBase0494From0000
+public import FiniteTopologyThreeMaximalRoutedB013Part00
+public import FiniteTopologyThreeMaximalRoutedB029Part03
+public import FiniteTopologyThreeMaximalRoutedB029Part00
+public import FiniteTopologyThreeMaximalRoutedB028Part03
+public import FiniteTopologyThreeMaximalRoutedB027Part06
+public import FiniteTopologyThreeMaximalRoutedB027Part04
+public import FiniteTopologyThreeMaximalRoutedB029Part01
+public import FiniteTopologyThreeMaximalRoutedB027Part03
+public import FiniteTopologyThreeRoofWideBase0816From0000
+
+@[expose] public section
+
+namespace FiniteTopology.ExposedUpBeats
+
+open MaximalCensusReferee R865OriginalElevenRoofFour
+universe u
+set_option maxHeartbeats 0
+set_option maxRecDepth 72000
+
+theorem tier4_routed : ∀ s ∈ tier4, Slice s Routed.{u} := by
+  intro s h
+  simp only [tier4, List.mem_cons, List.not_mem_nil, or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact routed_0046
+  · exact routed_0047
+  · exact routed_0048
+  · exact routed_0049
+  · exact routed_0050
+  · exact routed_0051
+  · exact routed_0061
+  · exact routed_0062
+  · exact routed_0075
+  · exact routed_0076
+  · exact routed_0105
+  · exact routed_0106
+  · exact routed_0107
+  · exact routed_0108
+  · exact routed_0109
+  · exact routed_0111
+  · exact routed_0112
+  · exact routed_0113
+  · exact routed_0126
+  · exact routed_0127
+  · exact routed_0128
+  · exact routed_0129
+  · exact routed_0140
+  · exact routed_0141
+  · exact routed_0143
+  · exact routed_0144
+  · exact routed_0145
+  · exact routed_0147
+  · exact routed_0149
+  · exact routed_0150
+  · exact routed_0151
+  · exact routed_0152
+  · exact routed_0153
+  · exact routed_0154
+  · exact routed_0155
+  · exact routed_0156
+  · exact routed_0157
+  · exact routed_0159
+  · exact routed_0162
+  · exact routed_0163
+  · exact routed_0164
+  · exact routed_0165
+  · exact routed_0166
+  · exact routed_0167
+  · exact routed_0168
+  · exact routed_0170
+  · exact routed_0171
+  · exact routed_0173
+  · exact routed_0174
+  · exact routed_0175
+  · exact routed_0176
+  · exact routed_0192
+  · exact routed_0193
+  · exact routed_0194
+  · exact routed_0195
+  · exact routed_0196
+  · exact routed_0197
+  · exact routed_0198
+  · exact routed_0199
+  · exact routed_0200
+  · exact routed_0201
+  · exact routed_0202
+  · exact routed_0203
+  · exact routed_0204
+  · exact routed_0207
+  · exact routed_0208
+  · exact routed_0211
+  · exact routed_0212
+  · exact routed_0214
+  · exact routed_0215
+  · exact routed_0216
+  · exact routed_0217
+  · exact routed_0218
+  · exact routed_0219
+  · exact routed_0220
+  · exact routed_0221
+  · exact routed_0222
+  · exact routed_0255
+  · exact routed_0256
+  · exact routed_0258
+  · exact routed_0259
+  · exact routed_0260
+  · exact routed_0261
+  · exact routed_0262
+  · exact routed_0263
+  · exact routed_0264
+  · exact routed_0267
+  · exact routed_0268
+  · exact routed_0269
+  · exact routed_0272
+  · exact routed_0273
+  · exact routed_0274
+  · exact routed_0275
+  · exact routed_0276
+  · exact routed_0277
+  · exact routed_0289
+  · exact routed_0290
+  · exact routed_0308
+  · exact routed_0309
+  · exact routed_0310
+  · exact routed_0311
+  · exact routed_0312
+  · exact routed_0313
+  · exact routed_0314
+  · exact routed_0315
+  · exact routed_0316
+  · exact routed_0317
+  · exact routed_0328
+  · exact routed_0330
+  · exact routed_0331
+  · exact routed_0332
+  · exact routed_0333
+  · exact routed_0334
+  · exact routed_0335
+  · exact routed_0338
+  · exact routed_0339
+  · exact routed_0340
+  · exact routed_0341
+  · exact routed_0342
+  · exact routed_0343
+  · exact routed_0344
+  · exact routed_0345
+  · exact routed_0346
+  · exact routed_0347
+  · exact routed_0348
+  · exact routed_0349
+  · exact routed_0359
+  · exact routed_0360
+  · exact routed_0361
+  · exact routed_0362
+  · exact routed_0365
+  · exact routed_0368
+  · exact routed_0369
+  · exact routed_0370
+  · exact routed_0371
+  · exact routed_0372
+  · exact routed_0377
+  · exact routed_0378
+  · exact routed_0379
+  · exact routed_0380
+  · exact routed_0381
+  · exact routed_0382
+  · exact routed_0383
+  · exact routed_0384
+  · exact routed_0385
+  · exact routed_0390
+  · exact routed_0391
+  · exact routed_0393
+  · exact routed_0394
+  · exact routed_0395
+  · exact routed_0398
+  · exact routed_0402
+  · exact routed_0430
+  · exact routed_0431
+  · exact routed_0432
+  · exact routed_0433
+  · exact routed_0435
+  · exact routed_0437
+  · exact routed_0438
+  · exact routed_0439
+  · exact routed_0440
+  · exact routed_0453
+  · exact routed_0454
+  · exact routed_0455
+  · exact routed_0472
+  · exact routed_0474
+  · exact routed_0476
+  · exact routed_0478
+  · exact routed_0479
+  · exact routed_0481
+  · exact routed_0483
+  · exact routed_0485
+  · exact routed_0486
+  · exact routed_0487
+  · exact routed_0488
+  · exact routed_0489
+  · exact routed_0491
+  · exact routed_0492
+  · exact routed_0494
+  · exact routed_0496
+  · exact routed_0501
+  · exact routed_0502
+  · exact routed_0503
+  · exact routed_0504
+  · exact routed_0505
+  · exact routed_0506
+  · exact routed_0508
+  · exact routed_0510
+  · exact routed_0512
+  · exact routed_0514
+  · exact routed_0517
+  · exact routed_0518
+  · exact routed_0519
+  · exact routed_0521
+  · exact routed_0549
+  · exact routed_0550
+  · exact routed_0551
+  · exact routed_0553
+  · exact routed_0554
+  · exact routed_0558
+  · exact routed_0559
+  · exact routed_0563
+  · exact routed_0565
+  · exact routed_0567
+  · exact routed_0574
+  · exact routed_0575
+  · exact routed_0576
+  · exact routed_0577
+  · exact routed_0578
+  · exact routed_0585
+  · exact routed_0586
+  · exact routed_0587
+  · exact routed_0591
+  · exact routed_0592
+  · exact routed_0593
+  · exact routed_0628
+  · exact routed_0632
+  · exact routed_0635
+  · exact routed_0639
+  · exact routed_0644
+  · exact routed_0645
+  · exact routed_0648
+  · exact routed_0649
+  · exact routed_0651
+  · exact routed_0657
+  · exact routed_0670
+  · exact routed_0671
+  · exact routed_0672
+  · exact routed_0673
+  · exact routed_0674
+  · exact routed_0676
+  · exact routed_0677
+  · exact routed_0678
+  · exact routed_0681
+  · exact routed_0683
+  · exact routed_0685
+  · exact routed_0691
+  · exact routed_0693
+  · exact routed_0695
+  · exact routed_0697
+  · exact routed_0708
+  · exact routed_0709
+  · exact routed_0711
+  · exact routed_0712
+  · exact routed_0713
+  · exact routed_0715
+  · exact routed_0717
+  · exact routed_0718
+  · exact routed_0719
+  · exact routed_0721
+  · exact routed_0722
+  · exact routed_0723
+  · exact routed_0725
+  · exact routed_0727
+  · exact routed_0732
+  · exact routed_0733
+  · exact routed_0735
+  · exact routed_0736
+  · exact routed_0737
+  · exact routed_0739
+  · exact routed_0741
+  · exact routed_0744
+  · exact routed_0745
+  · exact routed_0747
+  · exact routed_0748
+  · exact routed_0752
+  · exact routed_0753
+  · exact routed_0755
+  · exact routed_0756
+  · exact routed_0757
+  · exact routed_0759
+  · exact routed_0761
+  · exact routed_0807
+  · exact routed_0808
+  · exact routed_0809
+  · exact routed_0810
+  · exact routed_0811
+  · exact routed_0812
+  · exact routed_0814
+  · exact routed_0816
+  · exact routed_0817
+  · exact routed_0818
+  · exact routed_0819
+  · exact routed_0820
+  · exact routed_0821
+  · exact routed_0822
+  · exact routed_0823
+  · exact routed_0824
+  · exact routed_0826
+  · exact routed_0828
+  · exact routed_0829
+  · exact routed_0831
+  · exact routed_0832
+  · exact routed_0833
+  · exact routed_0834
+  · exact routed_0835
+  · exact routed_0836
+  · exact routed_0837
+  · exact routed_0839
+  · exact routed_0841
+  · exact routed_0880
+  · exact routed_0881
+  · exact routed_0882
+  · exact routed_0883
+  · exact routed_0885
+  · exact routed_0886
+  · exact routed_0888
+  · exact routed_0889
+  · exact routed_0891
+  · exact routed_0892
+  · exact routed_0893
+  · exact routed_0894
+  · exact routed_0896
+  · exact routed_0897
+  · exact routed_0899
+  · exact routed_0900
+  · exact routed_0984
+  · exact routed_0985
+  · exact routed_0987
+
+#print axioms tier4_routed
+end FiniteTopology.ExposedUpBeats

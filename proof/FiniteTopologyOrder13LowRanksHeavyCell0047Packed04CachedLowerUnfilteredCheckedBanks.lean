@@ -1,0 +1,33 @@
+module
+
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitnessGroup000
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitnessGroup001
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredWitnessGroup002
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredUpperGroup000
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredUpperGroup001
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredUpperGroup002
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredUpperGroup003
+public import FiniteTopologyOrder13LowRanksHeavyCell0047Packed04CachedLowerUnfilteredUpperGroup004
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksHeavyCell0047CachedLowerUnfiltered
+
+theorem checkedWitnesses : witnessBank.all
+    (fun item => checkWeakIncidenceCertificate 13 Order13.certificates item.1 item.2) = true := by
+  simp only [witnessBank, List.all_append, witnessGroup000_checked, witnessGroup001_checked, witnessGroup002_checked, Bool.true_and]
+
+theorem checkedUppers : upperBank.all (checkUnfilteredWeightedOrbitCertificate 13 3 middle options euler rows) = true := by
+  simp only [upperBank, List.all_append, upperGroup000_checked, upperGroup001_checked, upperGroup002_checked, upperGroup003_checked, upperGroup004_checked, Bool.true_and]
+
+#print axioms checkedWitnesses
+#print axioms checkedUppers
+
+end Order13LowRanksHeavyCell0047CachedLowerUnfiltered
+
+end FiniteTopology

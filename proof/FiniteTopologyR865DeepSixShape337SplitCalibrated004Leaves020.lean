@@ -1,0 +1,44 @@
+module
+
+public import FiniteTopologyR865DeepSixShape337SplitCalibrated004Columns
+
+@[expose] public section
+
+namespace FiniteTopology.R865DeepSixThreshold.Shape337
+
+open WeakDeletionAddSixNoBeat
+
+set_option maxRecDepth 60000
+set_option maxHeartbeats 0
+
+theorem checked_004_01_06 : subtreeCheck 4 [column004 1, column004 6] 5 = true := by
+  decide +kernel
+
+#print axioms checked_004_01_06
+
+theorem checked_004_01_07 : subtreeCheck 4 [column004 1, column004 7] 5 = true := by
+  decide +kernel
+
+#print axioms checked_004_01_07
+
+theorem checked_004_01_08 : subtreeCheck 4 [column004 1, column004 8] 5 = true := by
+  decide +kernel
+
+#print axioms checked_004_01_08
+
+theorem checked_004_02_02_02_02 : subtreeCheck 4 [column004 2, column004 2, column004 2, column004 2] 3 = true := by
+  decide +kernel
+
+#print axioms checked_004_02_02_02_02
+
+theorem checked_004_02_02_02_03 : subtreeCheck 4 [column004 2, column004 2, column004 2, column004 3] 3 = true := by
+  decide +kernel
+
+#print axioms checked_004_02_02_02_03
+
+theorem checked_004_02_02_02_04 : subtreeCheck 4 [column004 2, column004 2, column004 2, column004 4] 3 = true := by
+  decide +kernel
+
+#print axioms checked_004_02_02_02_04
+
+end FiniteTopology.R865DeepSixThreshold.Shape337

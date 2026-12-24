@@ -1,0 +1,17 @@
+module
+
+public import FiniteTopologyOrder13RankSevenHeavyCell0275Packed04StaticPinnedUpper000Part00
+public import FiniteTopologyOrder13RankSevenHeavyCell0275Packed04StaticPinnedUpper000Part01
+public import FiniteTopologyOrder13RankSevenHeavyCell0275Packed04StaticPinnedUpper000Part02
+public import FiniteTopologyOrder13RankSevenHeavyCell0275Packed04StaticPinnedUpper000Part03
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+
+
+end FiniteTopology

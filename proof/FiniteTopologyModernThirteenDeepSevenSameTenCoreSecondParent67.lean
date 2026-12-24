@@ -1,0 +1,107 @@
+module
+
+public import FiniteTopologyModernThirteenDeepSevenSameTenCoreSecondLookup
+
+@[expose] public section
+
+namespace FiniteTopology.MarkedOrder.ThirteenDeepSevenSame.TenCoreSecondRoute
+
+open DeepEightSeedForms DeepEightCatalogue
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+namespace Parent67
+
+def rows : Rows := [2040, 2040, 2040, 0, 0, 0, 0, 0, 0, 0, 8]
+
+def indices0 : List Nat := [36496, 36515, 36552, 36574, 36553, 36575, 36632, 36689, 36554, 36576, 36633, 36690, 36634, 36691, 36752, 36828, 36555, 36577, 36635, 36692, 36636, 36693, 36753, 36829, 36637, 36694, 36754, 36830, 36755, 36831, 36884, 36947, 36556, 36578, 36638, 36695, 36639, 36696, 36756, 36832, 36640, 36697, 36757, 36833, 36758, 36834, 36885, 36948, 36641, 36698, 36759, 36835, 36760, 36836, 36886, 36949, 36761, 36837, 36887, 36950, 36888, 36951, 36992, 37026, 36557, 36579, 36642, 36699, 36643, 36700, 36762, 36838, 36644, 36701, 36763, 36839, 36764, 36840, 36889, 36952, 36645, 36702, 36765, 36841, 36766, 36842, 36890, 36953, 36767, 36843, 36891, 36954, 36892, 36955, 36993, 37027, 36646, 36703, 36768, 36844, 36769, 36845, 36893, 36956, 36770, 36846, 36894, 36957, 36895, 36958, 36994, 37028, 36771, 36847, 36896, 36959, 36897, 36960, 36995, 37029, 36898, 36961, 36996, 37030, 36997, 37031, 37044, 22601, 37060, 37088, 37089, 37140, 37090, 37141, 37142, 37216, 37091, 37143, 37144, 37217, 37145, 37218, 37219, 37288, 37092, 37146, 37147, 37220, 37148, 37221, 37222, 37289, 37149, 37223, 37224, 37290, 37225, 37291, 37292, 37336, 37093, 37150, 37151, 37226, 37152, 37227, 37228, 37293, 37153, 37229, 37230, 37294, 37231, 37295, 37296, 37337, 37154, 37232, 37233, 37297, 37234, 37298, 37299, 37338, 37235, 37300, 37301, 37339, 37302, 37340, 37341, 35395, 35376]
+
+theorem at0 : (beatInsertionDescriptorsAt 11 rows 0).map (appendDownUp 11 rows) =
+    inputRows indices0 := by decide +kernel
+
+def indices1 : List Nat := [36481, 36513, 36534, 36566, 36535, 36567, 36607, 36671, 36536, 36568, 36608, 36672, 36609, 36673, 36724, 36804, 36537, 36569, 36610, 36674, 36611, 36675, 36725, 36805, 36612, 36676, 36726, 36806, 36727, 36807, 36863, 36927, 36538, 36570, 36613, 36677, 36614, 36678, 36728, 36808, 36615, 36679, 36729, 36809, 36730, 36810, 36864, 36928, 36616, 36680, 36731, 36811, 36732, 36812, 36865, 36929, 36733, 36813, 36866, 36930, 36867, 36931, 36982, 37014, 36539, 36571, 36617, 36681, 36618, 36682, 36734, 36814, 36619, 36683, 36735, 36815, 36736, 36816, 36868, 36932, 36620, 36684, 36737, 36817, 36738, 36818, 36869, 36933, 36739, 36819, 36870, 36934, 36871, 36935, 36983, 37015, 36621, 36685, 36740, 36820, 36741, 36821, 36872, 36936, 36742, 36822, 36873, 36937, 36874, 36938, 36984, 37016, 36743, 36823, 36875, 36939, 36876, 36940, 36985, 37017, 36877, 36941, 36986, 37018, 36987, 37019, 37041, 22600, 37057, 37078, 37079, 37119, 37080, 37120, 37121, 37188, 37081, 37122, 37123, 37189, 37124, 37190, 37191, 37263, 37082, 37125, 37126, 37192, 37127, 37193, 37194, 37264, 37128, 37195, 37196, 37265, 37197, 37266, 37267, 37318, 37083, 37129, 37130, 37198, 37131, 37199, 37200, 37268, 37132, 37201, 37202, 37269, 37203, 37270, 37271, 37319, 37133, 37204, 37205, 37272, 37206, 37273, 37274, 37320, 37207, 37275, 37276, 37321, 37277, 37322, 37323, 35380, 35377]
+
+theorem at1 : (beatInsertionDescriptorsAt 11 rows 1).map (appendDownUp 11 rows) =
+    inputRows indices1 := by decide +kernel
+
+def indices2 : List Nat := [36480, 36512, 36528, 36560, 36529, 36561, 36592, 36656, 36530, 36562, 36593, 36657, 36594, 36658, 36704, 36784, 36531, 36563, 36595, 36659, 36596, 36660, 36705, 36785, 36597, 36661, 36706, 36786, 36707, 36787, 36848, 36912, 36532, 36564, 36598, 36662, 36599, 36663, 36708, 36788, 36600, 36664, 36709, 36789, 36710, 36790, 36849, 36913, 36601, 36665, 36711, 36791, 36712, 36792, 36850, 36914, 36713, 36793, 36851, 36915, 36852, 36916, 36976, 37008, 36533, 36565, 36602, 36666, 36603, 36667, 36714, 36794, 36604, 36668, 36715, 36795, 36716, 36796, 36853, 36917, 36605, 36669, 36717, 36797, 36718, 36798, 36854, 36918, 36719, 36799, 36855, 36919, 36856, 36920, 36977, 37009, 36606, 36670, 36720, 36800, 36721, 36801, 36857, 36921, 36722, 36802, 36858, 36922, 36859, 36923, 36978, 37010, 36723, 36803, 36860, 36924, 36861, 36925, 36979, 37011, 36862, 36926, 36980, 37012, 36981, 37013, 37040, 22599, 37056, 37072, 37073, 37104, 37074, 37105, 37106, 37168, 37075, 37107, 37108, 37169, 37109, 37170, 37171, 37248, 37076, 37110, 37111, 37172, 37112, 37173, 37174, 37249, 37113, 37175, 37176, 37250, 37177, 37251, 37252, 37312, 37077, 37114, 37115, 37178, 37116, 37179, 37180, 37253, 37117, 37181, 37182, 37254, 37183, 37255, 37256, 37313, 37118, 37184, 37185, 37257, 37186, 37258, 37259, 37314, 37187, 37260, 37261, 37315, 37262, 37316, 37317, 35379, 35378]
+
+theorem at2 : (beatInsertionDescriptorsAt 11 rows 2).map (appendDownUp 11 rows) =
+    inputRows indices2 := by decide +kernel
+
+def indices3 : List Nat := [51682, 35312, 36515, 36513, 42051, 36512, 42050, 42048, 51648, 51681]
+
+theorem at3 : (beatInsertionDescriptorsAt 11 rows 3).map (appendDownUp 11 rows) =
+    inputRows indices3 := by decide +kernel
+
+def indices4 : List Nat := [51675, 35328, 36552, 36534, 42088, 36528, 42082, 42064, 51664]
+
+theorem at4 : (beatInsertionDescriptorsAt 11 rows 4).map (appendDownUp 11 rows) =
+    inputRows indices4 := by decide +kernel
+
+def indices5 : List Nat := [51674, 35329, 36553, 36535, 42089, 36529, 42083, 42065, 51665]
+
+theorem at5 : (beatInsertionDescriptorsAt 11 rows 5).map (appendDownUp 11 rows) =
+    inputRows indices5 := by decide +kernel
+
+def indices6 : List Nat := [51673, 35330, 36554, 36536, 42090, 36530, 42084, 42066, 51666]
+
+theorem at6 : (beatInsertionDescriptorsAt 11 rows 6).map (appendDownUp 11 rows) =
+    inputRows indices6 := by decide +kernel
+
+def indices7 : List Nat := [51672, 35331, 36555, 36537, 42091, 36531, 42085, 42067, 51667]
+
+theorem at7 : (beatInsertionDescriptorsAt 11 rows 7).map (appendDownUp 11 rows) =
+    inputRows indices7 := by decide +kernel
+
+def indices8 : List Nat := [51671, 35332, 36556, 36538, 42092, 36532, 42086, 42068, 51668]
+
+theorem at8 : (beatInsertionDescriptorsAt 11 rows 8).map (appendDownUp 11 rows) =
+    inputRows indices8 := by decide +kernel
+
+def indices9 : List Nat := [51670, 35333, 36557, 36539, 42093, 36533, 42087, 42069, 51669]
+
+theorem at9 : (beatInsertionDescriptorsAt 11 rows 9).map (appendDownUp 11 rows) =
+    inputRows indices9 := by decide +kernel
+
+def indices10 : List Nat := [51696, 51681, 35360, 37060, 37057, 42100, 37056, 42099, 42096, 51680]
+
+theorem at10 : (beatInsertionDescriptorsAt 11 rows 10).map (appendDownUp 11 rows) =
+    inputRows indices10 := by decide +kernel
+
+
+def indices : Fin 11 → List Nat := (#v[indices0, indices1, indices2, indices3, indices4, indices5, indices6, indices7, indices8, indices9, indices10] : Vector (List Nat) 11).get
+
+theorem complete (w : Fin 11) :
+    (beatInsertionDescriptorsAt 11 rows w).map (appendDownUp 11 rows) = inputRows (indices w) := by
+  fin_cases w
+  · exact at0
+  · exact at1
+  · exact at2
+  · exact at3
+  · exact at4
+  · exact at5
+  · exact at6
+  · exact at7
+  · exact at8
+  · exact at9
+  · exact at10
+
+def audited : VerifiedParent := ⟨rows,indices,complete⟩
+
+end Parent67
+
+#print axioms Parent67.at0
+#print axioms Parent67.at1
+#print axioms Parent67.at2
+#print axioms Parent67.at3
+#print axioms Parent67.at4
+#print axioms Parent67.at5
+#print axioms Parent67.at6
+#print axioms Parent67.at7
+#print axioms Parent67.at8
+#print axioms Parent67.at9
+#print axioms Parent67.at10
+
+end FiniteTopology.MarkedOrder.ThirteenDeepSevenSame.TenCoreSecondRoute

@@ -1,0 +1,171 @@
+module
+
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Seed0
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Seed1
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Seed2
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Seed3
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window000To008
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window008To016
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window016To024
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window024To032
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window032To040
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window040To048
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window048To056
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window056To064
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window064To072
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window072To080
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window080To088
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window088To096
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window096To104
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window104To112
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window112To120
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window120To128
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window128To136
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window136To144
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window144To152
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window152To160
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window160To168
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window168To176
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window176To184
+public import FiniteTopologyR865ElevenRoofThreeOriginalPadding00Window184To190
+public import FiniteTopologyR865CensusExtractMembership
+
+@[expose] public section
+
+namespace FiniteTopology.ThirteenElevenActualUncoveredThreeRoofMaximalOrdinaryThreePadding00
+
+open Topology ThirteenExceptionalTenCoreMarkCheck
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+
+
+private theorem validPaddingRow {row : Rows} (member : row ∈ rows1) :
+    orderCheck 12 row = true ∧ markedCutCheck 12 markedRows row = true := by
+  obtain ⟨index, bound, aligned⟩ := Array.mem_iff_getElem.mp member
+  have stop : index < 190 := by simpa only [countPaddingRows] using bound
+  by_cases before8 : index < 8
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows000To008 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 0) (stop := 8) (by omega) (by omega)))
+  by_cases before16 : index < 16
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows008To016 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 8) (stop := 16) (by omega) (by omega)))
+  by_cases before24 : index < 24
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows016To024 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 16) (stop := 24) (by omega) (by omega)))
+  by_cases before32 : index < 32
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows024To032 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 24) (stop := 32) (by omega) (by omega)))
+  by_cases before40 : index < 40
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows032To040 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 32) (stop := 40) (by omega) (by omega)))
+  by_cases before48 : index < 48
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows040To048 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 40) (stop := 48) (by omega) (by omega)))
+  by_cases before56 : index < 56
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows048To056 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 48) (stop := 56) (by omega) (by omega)))
+  by_cases before64 : index < 64
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows056To064 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 56) (stop := 64) (by omega) (by omega)))
+  by_cases before72 : index < 72
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows064To072 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 64) (stop := 72) (by omega) (by omega)))
+  by_cases before80 : index < 80
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows072To080 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 72) (stop := 80) (by omega) (by omega)))
+  by_cases before88 : index < 88
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows080To088 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 80) (stop := 88) (by omega) (by omega)))
+  by_cases before96 : index < 96
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows088To096 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 88) (stop := 96) (by omega) (by omega)))
+  by_cases before104 : index < 104
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows096To104 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 96) (stop := 104) (by omega) (by omega)))
+  by_cases before112 : index < 112
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows104To112 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 104) (stop := 112) (by omega) (by omega)))
+  by_cases before120 : index < 120
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows112To120 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 112) (stop := 120) (by omega) (by omega)))
+  by_cases before128 : index < 128
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows120To128 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 120) (stop := 128) (by omega) (by omega)))
+  by_cases before136 : index < 136
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows128To136 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 128) (stop := 136) (by omega) (by omega)))
+  by_cases before144 : index < 144
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows136To144 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 136) (stop := 144) (by omega) (by omega)))
+  by_cases before152 : index < 152
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows144To152 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 144) (stop := 152) (by omega) (by omega)))
+  by_cases before160 : index < 160
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows152To160 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 152) (stop := 160) (by omega) (by omega)))
+  by_cases before168 : index < 168
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows160To168 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 160) (stop := 168) (by omega) (by omega)))
+  by_cases before176 : index < 176
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows168To176 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 168) (stop := 176) (by omega) (by omega)))
+  by_cases before184 : index < 184
+  · exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows176To184 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 176) (stop := 184) (by omega) (by omega)))
+  exact Bool.and_eq_true_iff.mp (Array.all_eq_true'.mp originalPaddingRows184To190 row
+      (MaximalCensusReferee.member_in_census_extract index bound aligned
+        (start := 184) (stop := 190) (by omega) (by omega)))
+
+private theorem checked : checkBeatRowStage 11 seeds rows1 certificates = true := by
+  refine Bool.and_eq_true_iff.mpr ⟨Array.all_eq_true'.mpr (fun row listed => (validPaddingRow listed).1), ?_⟩
+  refine Bool.and_eq_true_iff.mpr ⟨by simp only [countSeeds, countPaddingCertificates, beq_self_eq_true], ?_⟩
+  refine Array.all_eq_true'.mpr ?_
+  intro index registered
+  have within : index < seeds.size := Array.mem_range.mp registered
+  have certified : index < certificates.size := by simpa only [countSeeds, countPaddingCertificates] using within
+  rw [Array.getElem?_eq_getElem within, Array.getElem?_eq_getElem certified]
+  have cases : index = 0 ∨ index = 1 ∨ index = 2 ∨ index = 3 := by rw [countSeeds] at within; omega
+  rcases cases with rfl | rfl | rfl | rfl
+  · exact originalPaddingSeed0
+  · exact originalPaddingSeed1
+  · exact originalPaddingSeed2
+  · exact originalPaddingSeed3
+
+theorem stages : CheckedBeatRowStages 11 seeds 1 rows1 :=
+  .append .done certificates checked
+
+theorem seedsChecked : seeds.all (markedCutCheck 11 markedRows) = true := by
+  rw [← Array.all_toList]
+  decide +kernel
+
+theorem rows1Checked : rows1.all (markedCutCheck 12 markedRows) = true :=
+  Array.all_eq_true'.mpr (fun row listed => (validPaddingRow listed).2)
+
+#print axioms stages
+#print axioms seedsChecked
+#print axioms rows1Checked
+
+end FiniteTopology.ThirteenElevenActualUncoveredThreeRoofMaximalOrdinaryThreePadding00

@@ -1,0 +1,31 @@
+module
+
+public import FiniteTopologyR865TenSplitMixed025_108Block000To001
+public import FiniteTopologyR865TenSplitMixed025_108Block002
+public import FiniteTopologyR865TenSplitMixed025_108Block003
+public import FiniteTopologyR865TenSplitMixed025_108Block004To005
+public import FiniteTopologyR865TenSplitMixed025_108Block006To007
+public import FiniteTopologyR865TenSplitMixed025_108Block008
+public import FiniteTopologyR865TenSplitMixed025_108Block009To010
+public import FiniteTopologyR865TenSplitMixed025_108Block011To012
+public import FiniteTopologyR865TenSplitMixed025_108Block013
+public import FiniteTopologyR865TenSplitMixed025_108Block014
+public import FiniteTopologyR865TenSplitMixed025_108Block015
+public import FiniteTopologyR865TenSplitMixed025_108Block016To017
+public import FiniteTopologyR865TenSplitMixed025_108Block018To019
+public import FiniteTopologyR865TenSplitMixed025_108Block020To021
+public import FiniteTopologyR865TenSplitMixed025_108Block022
+
+@[expose] public section
+namespace FiniteTopology.R865TenTargetReplay.SplitMixed025_108
+open Topology HomologyRowCertificate
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 55000
+
+theorem all_fixed_blockers :
+    fixedBlockers.all (FirstCoverCocycleBlocker.check originalOrder facets) = true := by
+  simp only [fixedBlockers, List.all_append, Bool.true_and, block_000_checked, block_001_checked, block_002_checked, block_003_checked, block_004_checked, block_005_checked, block_006_checked, block_007_checked, block_008_checked, block_009_checked, block_010_checked, block_011_checked, block_012_checked, block_013_checked, block_014_checked, block_015_checked, block_016_checked, block_017_checked, block_018_checked, block_019_checked, block_020_checked, block_021_checked, block_022_checked]
+
+#print axioms all_fixed_blockers
+end FiniteTopology.R865TenTargetReplay.SplitMixed025_108

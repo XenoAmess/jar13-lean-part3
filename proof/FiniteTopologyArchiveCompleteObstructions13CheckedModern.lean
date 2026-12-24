@@ -1,0 +1,34 @@
+module
+
+public import FiniteTopologyOrder13OrientedCoordinateComplete
+public import FiniteTopologyLSComputedThrough13AfterComplete12
+public import FiniteTopologyOrder13CoordinateCoverageRank1
+public import FiniteTopologyOrder13CoordinateCoverageRank2
+public import FiniteTopologyOrder13CoordinateCoverageRank3
+public import FiniteTopologyOrder13CoordinateCoverageRank4
+public import FiniteTopologyOrder13CoordinateCoverageRank5
+public import FiniteTopologyOrder13CoordinateCoverageRank6
+public import FiniteTopologyOrder13CoordinateCoverageRankSevenGrouped
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+theorem archivedOrder13ExpectedCoordinates_covered :
+    CoveredOrder13Coordinates archivedOrder13ExpectedCoordinates := by
+  simpa only [archivedOrder13ExpectedCoordinates, List.append_assoc] using
+    CoveredOrder13Coordinates.append (CoveredOrder13Coordinates.append (CoveredOrder13Coordinates.append (CoveredOrder13Coordinates.append (CoveredOrder13Coordinates.append (CoveredOrder13Coordinates.append (archivedOrder13ExpectedCoordinates1_covered) archivedOrder13ExpectedCoordinates2_covered) archivedOrder13ExpectedCoordinates3_covered) archivedOrder13ExpectedCoordinates4_covered) archivedOrder13ExpectedCoordinates5_covered) archivedOrder13ExpectedCoordinates6_covered) archivedOrder13ExpectedCoordinates7_covered
+
+theorem ArchiveClassificationCompatible.completeObstructions13 :
+    WeakObstructionComplete 13 Order13.certificates := by
+  apply completeObstructions13_of_checked_oriented_coordinates
+  rw [archivedOrder13ExpectedCoordinates_exact]
+  exact archivedOrder13ExpectedCoordinates_covered
+
+#print axioms archivedOrder13ExpectedCoordinates_covered
+#print axioms ArchiveClassificationCompatible.completeObstructions13
+
+end FiniteTopology

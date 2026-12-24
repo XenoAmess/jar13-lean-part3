@@ -1,0 +1,30 @@
+module
+
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock048Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock049Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock050Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock051Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock052Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock053Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock054Static
+public import FiniteTopologyOrder13LowRanksCell0113UpperBlock055Static
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0113.UpperBlockCover
+
+def group006 : List Rows := Order13LowRanksCell0113.UpperBlock048Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock049Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock050Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock051Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock052Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock053Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock054Static.bottomRoster ++ Order13LowRanksCell0113.UpperBlock055Static.bottomRoster
+
+theorem group006_covered : CoveredWeakLocalOrbitBank 13 5 3 Order13.certificates Order13LowRanksCell0113.blockMiddle group006 := by
+  simpa only [group006, List.append_assoc] using CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (CoveredWeakLocalOrbitBank.append (Order13LowRanksCell0113.UpperBlock048Static.covered) Order13LowRanksCell0113.UpperBlock049Static.covered) Order13LowRanksCell0113.UpperBlock050Static.covered) Order13LowRanksCell0113.UpperBlock051Static.covered) Order13LowRanksCell0113.UpperBlock052Static.covered) Order13LowRanksCell0113.UpperBlock053Static.covered) Order13LowRanksCell0113.UpperBlock054Static.covered) Order13LowRanksCell0113.UpperBlock055Static.covered
+
+#print axioms group006_covered
+
+end Order13LowRanksCell0113.UpperBlockCover
+
+end FiniteTopology

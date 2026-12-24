@@ -1,0 +1,415 @@
+module
+
+public import FiniteTopologyR865ElevenRoofFiveCertifiedModelTree
+public import FiniteTopologyR865ElevenRoofFiveOriginalPairBaseTwoLookupKey00660
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt01377To01385
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00913To00921
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02822To02834
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00777To00785
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00577To00585
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00969To00977
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt01401To01409
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03146To03158
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03930To03938
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03370To03382
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00021To00025
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03670To03682
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00129To00137
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02954To02966
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt01297To01305
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03322To03334
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02458To02466
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00145To00153
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt04050To04058
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02650To02658
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00313To00321
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02906To02918
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00825To00833
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02810To02822
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00169To00177
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03898To03906
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt01177To01185
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03742To03754
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03014To03026
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02378To02386
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03110To03122
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02426To02434
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02966To02978
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00081To00089
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02846To02858
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02658To02666
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03206To03218
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03430To03442
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02137To02145
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02602To02610
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03538To03550
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02450To02458
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02362To02370
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02129To02137
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02990To03002
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00073To00081
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00849To00857
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03334To03346
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02666To02674
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03906To03914
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02858To02870
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00009To00017
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02870To02882
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03754To03766
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02194To02202
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02610To02618
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02017To02025
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00289To00297
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00465To00473
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03298To03310
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt04146To04154
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03514To03526
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02918To02930
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03050To03062
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03730To03742
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03086To03098
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03890To03898
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02738To02750
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00569To00577
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02930To02942
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02750To02762
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03062To03074
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03394To03406
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02306To02314
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03418To03430
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02370To02378
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02394To02402
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02434To02442
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02466To02474
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03550To03562
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02282To02290
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02178To02186
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02786To02798
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02314To02322
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03218To03230
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02258To02266
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02202To02210
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02298To02306
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02290To02298
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02530To02538
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt03134To03146
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02226To02234
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02354To02362
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02894To02906
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02242To02250
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02322To02330
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02714To02726
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt00537To00545
+public import FiniteTopologyR865ElevenOldRoof5OriginalFirstCoversAt02522To02530
+
+@[expose] public section
+
+namespace FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoDispositionAt00660To00661
+
+open Topology R865TallRoofPermutationRoute PairBaseFourComplete
+universe u
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 50000
+
+def bank : CertifiedModelTree :=
+  (.node 3680 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00016.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00016.first_cover)
+    (.node 2467 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02429.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02429.first_cover)
+    (.node 1813 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01303.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01303.first_cover)
+    (.node 915 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03932.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03932.first_cover)
+    (.node 771 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00582.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00582.first_cover)
+    (.node 750 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02829.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02829.first_cover)
+    (.node 549 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00916.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00916.first_cover)
+    (.node 542 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01377.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01377.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 758 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00784.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00784.first_cover)
+    .empty
+    .empty))
+    (.node 873 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01408.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01408.first_cover)
+    (.node 866 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00974.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00974.first_cover)
+    .empty
+    .empty)
+    (.node 914 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03152.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03152.first_cover)
+    .empty
+    .empty)))
+    (.node 1735 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02964.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02964.first_cover)
+    (.node 1591 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03681.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03681.first_cover)
+    (.node 1588 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00023.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00023.first_cover)
+    (.node 922 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03372.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03372.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 1598 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00135.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00135.first_cover)
+    .empty
+    .empty))
+    (.node 1803 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03326.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03326.first_cover)
+    (.node 1746 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01298.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01298.first_cover)
+    .empty
+    .empty)
+    (.node 1806 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02458.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02458.first_cover)
+    .empty
+    .empty))))
+    (.node 2387 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02655.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02655.first_cover)
+    (.node 2062 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02909.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02909.first_cover)
+    (.node 2018 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02651.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02651.first_cover)
+    (.node 1827 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart04050.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart04050.first_cover)
+    (.node 1822 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00147.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00147.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 2024 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00320.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00320.first_cover)
+    .empty
+    .empty))
+    (.node 2192 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02820.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02820.first_cover)
+    (.node 2068 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00826.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00826.first_cover)
+    .empty
+    .empty)
+    (.node 2198 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00173.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00173.first_cover)
+    .empty
+    .empty)))
+    (.node 2424 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03744.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03744.first_cover)
+    (.node 2408 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02656.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02656.first_cover)
+    (.node 2394 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03904.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03904.first_cover)
+    .empty
+    .empty)
+    (.node 2410 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01179.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart01179.first_cover)
+    .empty
+    .empty))
+    (.node 2461 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02385.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02385.first_cover)
+    (.node 2427 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03024.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03024.first_cover)
+    .empty
+    .empty)
+    (.node 2462 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03119.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03119.first_cover)
+    .empty
+    .empty)))))
+    (.node 3322 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02606.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02606.first_cover)
+    (.node 2712 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02430.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02430.first_cover)
+    (.node 2619 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02659.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02659.first_cover)
+    (.node 2580 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00084.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00084.first_cover)
+    (.node 2574 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02464.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02464.first_cover)
+    (.node 2572 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02973.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02973.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 2610 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02854.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02854.first_cover)
+    .empty
+    .empty))
+    (.node 2705 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03431.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03431.first_cover)
+    (.node 2703 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03212.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03212.first_cover)
+    .empty
+    .empty)
+    (.node 2711 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02137.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02137.first_cover)
+    .empty
+    .empty)))
+    (.node 2746 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02369.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02369.first_cover)
+    (.node 2737 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03540.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03540.first_cover)
+    (.node 2731 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02603.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02603.first_cover)
+    .empty
+    .empty)
+    (.node 2745 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02452.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02452.first_cover)
+    .empty
+    .empty))
+    (.node 3289 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02993.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02993.first_cover)
+    (.node 2748 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02133.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02133.first_cover)
+    .empty
+    .empty)
+    (.node 3291 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00075.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00075.first_cover)
+    .empty
+    .empty))))
+    (.node 3491 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00012.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00012.first_cover)
+    (.node 3458 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02864.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02864.first_cover)
+    (.node 3432 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02667.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02667.first_cover)
+    (.node 3430 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03339.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03339.first_cover)
+    (.node 3326 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00855.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00855.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 3434 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03910.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03910.first_cover)
+    .empty
+    .empty))
+    (.node 3487 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02867.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02867.first_cover)
+    (.node 3465 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03340.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03340.first_cover)
+    .empty
+    .empty)
+    (.node 3489 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02868.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02868.first_cover)
+    .empty
+    .empty)))
+    (.node 3604 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02611.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02611.first_cover)
+    (.node 3593 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03758.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03758.first_cover)
+    (.node 3587 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02873.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02873.first_cover)
+    .empty
+    .empty)
+    (.node 3601 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02200.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02200.first_cover)
+    .empty
+    .empty))
+    (.node 3639 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02877.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02877.first_cover)
+    (.node 3634 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02196.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02196.first_cover)
+    .empty
+    .empty)
+    (.node 3678 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02614.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02614.first_cover)
+    .empty
+    .empty))))))
+    (.node 3770 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02316.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02316.first_cover)
+    (.node 3753 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03062.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03062.first_cover)
+    (.node 3745 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03740.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03740.first_cover)
+    (.node 3741 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart04153.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart04153.first_cover)
+    (.node 3739 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00466.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00466.first_cover)
+    (.node 3738 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00289.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00289.first_cover)
+    (.node 3737 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02019.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02019.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 3740 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03302.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03302.first_cover)
+    .empty
+    .empty))
+    (.node 3743 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02929.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02929.first_cover)
+    (.node 3742 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03514.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03514.first_cover)
+    .empty
+    .empty)
+    (.node 3744 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03061.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03061.first_cover)
+    .empty
+    .empty)))
+    (.node 3749 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02955.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02955.first_cover)
+    (.node 3747 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03895.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03895.first_cover)
+    (.node 3746 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03090.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03090.first_cover)
+    .empty
+    .empty)
+    (.node 3748 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02740.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02740.first_cover)
+    .empty
+    .empty))
+    (.node 3751 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02937.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02937.first_cover)
+    (.node 3750 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00571.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00571.first_cover)
+    .empty
+    .empty)
+    (.node 3752 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02756.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02756.first_cover)
+    .empty
+    .empty))))
+    (.node 3762 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02671.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02671.first_cover)
+    (.node 3758 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03425.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03425.first_cover)
+    (.node 3756 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02313.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02313.first_cover)
+    (.node 3755 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03399.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03399.first_cover)
+    (.node 3754 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03063.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03063.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 3757 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02934.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02934.first_cover)
+    .empty
+    .empty))
+    (.node 3760 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02401.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02401.first_cover)
+    (.node 3759 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02372.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02372.first_cover)
+    .empty
+    .empty)
+    (.node 3761 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02441.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02441.first_cover)
+    .empty
+    .empty)))
+    (.node 3766 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02615.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02615.first_cover)
+    (.node 3764 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03560.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03560.first_cover)
+    (.node 3763 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02470.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02470.first_cover)
+    .empty
+    .empty)
+    (.node 3765 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02289.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02289.first_cover)
+    .empty
+    .empty))
+    (.node 3768 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02181.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02181.first_cover)
+    (.node 3767 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03151.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03151.first_cover)
+    .empty
+    .empty)
+    (.node 3769 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02794.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02794.first_cover)
+    .empty
+    .empty)))))
+    (.node 3787 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02879.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02879.first_cover)
+    (.node 3779 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02299.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02299.first_cover)
+    (.node 3775 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02263.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02263.first_cover)
+    (.node 3773 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00572.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00572.first_cover)
+    (.node 3772 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02317.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02317.first_cover)
+    (.node 3771 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03220.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03220.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 3774 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02788.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02788.first_cover)
+    .empty
+    .empty))
+    (.node 3777 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02203.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02203.first_cover)
+    (.node 3776 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02436.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02436.first_cover)
+    .empty
+    .empty)
+    (.node 3778 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02198.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02198.first_cover)
+    .empty
+    .empty)))
+    (.node 3783 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02321.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02321.first_cover)
+    (.node 3781 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02291.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02291.first_cover)
+    (.node 3780 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02438.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02438.first_cover)
+    .empty
+    .empty)
+    (.node 3782 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02533.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02533.first_cover)
+    .empty
+    .empty))
+    (.node 3785 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02182.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02182.first_cover)
+    (.node 3784 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03221.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03221.first_cover)
+    .empty
+    .empty)
+    (.node 3786 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00085.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00085.first_cover)
+    .empty
+    .empty))))
+    (.node 3800 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02199.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02199.first_cover)
+    (.node 3792 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02264.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02264.first_cover)
+    (.node 3790 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00015.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00015.first_cover)
+    (.node 3789 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02616.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02616.first_cover)
+    (.node 3788 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03136.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart03136.first_cover)
+    .empty
+    .empty)
+    .empty)
+    (.node 3791 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02231.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02231.first_cover)
+    .empty
+    .empty))
+    (.node 3794 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02894.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02894.first_cover)
+    (.node 3793 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02356.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02356.first_cover)
+    .empty
+    .empty)
+    (.node 3795 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00086.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00086.first_cover)
+    .empty
+    .empty)))
+    (.node 3807 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02723.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02723.first_cover)
+    (.node 3805 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02322.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02322.first_cover)
+    (.node 3804 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02245.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02245.first_cover)
+    .empty
+    .empty)
+    (.node 3806 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02362.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02362.first_cover)
+    .empty
+    .empty))
+    (.node 3809 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02232.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02232.first_cover)
+    (.node 3808 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00537.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart00537.first_cover)
+    .empty
+    .empty)
+    (.node 3810 FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02529.rows (.firstCover FiniteTopology.R865ElevenArchivedFirstCovers.Roof5OldChart02529.first_cover)
+    .empty
+    .empty)))))))
+
+theorem exact_dispositions : DispositionBank
+    (FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoLookupKey00660.links.map (fun entry => (entry.1, entry.2.model))) :=
+  CertifiedModelTree.covers_models (tree := bank) (by decide +kernel)
+
+theorem excludes_at_actual_original_window
+    {P : Type u} [PartialOrder P] [Fintype P] [DecidableEq P] {x : P}
+    (weak : IsWeakPoint x)
+    (firstCover : HasCategoricalOpenCover (WithLowerSet (IteratedSubdivision P 1)) 2)
+    (missing : ¬ HasCategoricalOpenCover
+      (WithLowerSet (IteratedSubdivision {z : P // z ≠ x} 1)) 2)
+    {t : Finset {z : P // z ≠ x}} (path : BeatDeletionPath Finset.univ t)
+    {row : Rows} (listed : row ∈ FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoLookupKey00660.part.targets)
+    (order : StrictOrder 11 row) (labels : CategoryOrder order ≃o t) : False := by
+  rw [FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoLookupKey00660.bank_targets] at listed
+  obtain ⟨entry, present, rfl⟩ := List.mem_map.mp listed
+  have permutation := List.all_eq_true.mp FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoLookupKey00660.checked_links entry present
+  have modelPresent : (entry.1, entry.2.model) ∈
+      FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoLookupKey00660.links.map (fun entry => (entry.1, entry.2.model)) :=
+    List.mem_map.mpr ⟨entry, present, rfl⟩
+  exact KnownRoute.excludes ⟨entry, permutation, exact_dispositions modelPresent⟩
+    weak firstCover missing path order labels
+
+#print axioms exact_dispositions
+#print axioms excludes_at_actual_original_window
+
+end FiniteTopology.R865OriginalElevenRoofCovers.PairBaseTwoDispositionAt00660To00661

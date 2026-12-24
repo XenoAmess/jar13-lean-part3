@@ -1,0 +1,54 @@
+module
+
+public import FiniteTopologySharpRise435InitialPartition
+public import FiniteTopologySharpRise435GeometryBlock128
+public import FiniteTopologySharpRise435GeometryBlock129
+public import FiniteTopologySharpRise435GeometryBlock130
+public import FiniteTopologySharpRise435GeometryBlock131
+public import FiniteTopologySharpRise435GeometryBlock132
+public import FiniteTopologySharpRise435GeometryBlock133
+public import FiniteTopologySharpRise435GeometryBlock134
+public import FiniteTopologySharpRise435GeometryBlock135
+public import FiniteTopologySharpRise435GeometryBlock136
+public import FiniteTopologySharpRise435GeometryBlock137
+public import FiniteTopologySharpRise435GeometryBlock138
+public import FiniteTopologySharpRise435GeometryBlock139
+public import FiniteTopologySharpRise435GeometryBlock140
+public import FiniteTopologySharpRise435GeometryBlock141
+public import FiniteTopologySharpRise435GeometryBlock142
+public import FiniteTopologySharpRise435GeometryBlock143
+public import FiniteTopologySharpRise435GeometryBlock144
+public import FiniteTopologySharpRise435GeometryBlock145
+public import FiniteTopologySharpRise435GeometryBlock146
+public import FiniteTopologySharpRise435GeometryBlock147
+public import FiniteTopologySharpRise435GeometryBlock148
+public import FiniteTopologySharpRise435GeometryBlock149
+public import FiniteTopologySharpRise435GeometryBlock150
+public import FiniteTopologySharpRise435GeometryBlock151
+public import FiniteTopologySharpRise435GeometryBlock152
+public import FiniteTopologySharpRise435GeometryBlock153
+public import FiniteTopologySharpRise435GeometryBlock154
+public import FiniteTopologySharpRise435GeometryBlock155
+public import FiniteTopologySharpRise435GeometryBlock156
+
+@[expose] public section
+
+namespace FiniteTopology.SortedLayerCatalogue.Shape435
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace FirstMiddle14
+
+def initials : List Rows := [
+  Block128.initial, Block129.initial, Block130.initial, Block131.initial, Block132.initial, Block133.initial, Block134.initial, Block135.initial,
+  Block136.initial, Block137.initial, Block138.initial, Block139.initial, Block140.initial, Block141.initial, Block142.initial, Block143.initial,
+  Block144.initial, Block145.initial, Block146.initial, Block147.initial, Block148.initial, Block149.initial, Block150.initial, Block151.initial,
+  Block152.initial, Block153.initial, Block154.initial, Block155.initial, Block156.initial
+]
+
+theorem initials_exact : initial435WithFirstMiddleMask 14 = initials := by decide +kernel
+
+end FirstMiddle14
+
+end FiniteTopology.SortedLayerCatalogue.Shape435

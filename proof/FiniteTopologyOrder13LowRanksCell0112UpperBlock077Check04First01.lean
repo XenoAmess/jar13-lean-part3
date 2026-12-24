@@ -1,0 +1,36 @@
+module
+
+public import FiniteTopologyOrder13LowRanksCell0112UpperBlock077Check04Record
+
+@[expose] public section
+
+namespace FiniteTopology
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+namespace Order13LowRanksCell0112.UpperBlock077
+
+open Order13LowRanksCell0112
+
+theorem routePatchFirst07 :
+    pinnedWeightIncidenceRosterFirstOfRecord blockMiddle blockOptions routePatchRecord 4 3 7 = [[7, 7, 25, 29], [7, 7, 25, 27], [7, 9, 19, 29], [7, 9, 21, 27], [7, 9, 23, 25], [7, 10, 19, 29], [7, 10, 21, 29], [7, 10, 21, 27], [7, 10, 23, 25], [7, 10, 25, 29], [7, 11, 19, 29], [7, 11, 21, 29], [7, 11, 21, 27], [7, 11, 23, 25], [7, 11, 25, 29], [7, 12, 19, 29], [7, 12, 19, 27], [7, 12, 21, 27], [7, 12, 23, 25], [7, 12, 25, 27], [7, 13, 19, 25], [7, 14, 19, 29], [7, 14, 19, 27], [7, 14, 21, 29], [7, 14, 21, 27], [7, 14, 23, 25], [7, 14, 25, 29], [7, 14, 25, 27], [7, 15, 19, 25], [7, 15, 21, 25], [7, 15, 25, 25]] := by
+  decide +kernel
+
+#print axioms routePatchFirst07
+
+theorem routePatchFirst09 :
+    pinnedWeightIncidenceRosterFirstOfRecord blockMiddle blockOptions routePatchRecord 4 3 9 = [[9, 10, 21, 23], [9, 11, 21, 23], [9, 12, 19, 23], [9, 14, 19, 29], [9, 14, 19, 23], [9, 14, 21, 27], [9, 14, 21, 23], [9, 14, 23, 25], [9, 15, 19, 21]] := by
+  decide +kernel
+
+#print axioms routePatchFirst09
+
+theorem routePatchFirst10 :
+    pinnedWeightIncidenceRosterFirstOfRecord blockMiddle blockOptions routePatchRecord 4 3 10 = [[10, 11, 21, 29], [10, 11, 21, 23], [10, 13, 19, 21], [10, 15, 19, 21], [10, 15, 21, 25], [10, 15, 21, 21]] := by
+  decide +kernel
+
+#print axioms routePatchFirst10
+
+end Order13LowRanksCell0112.UpperBlock077
+
+end FiniteTopology

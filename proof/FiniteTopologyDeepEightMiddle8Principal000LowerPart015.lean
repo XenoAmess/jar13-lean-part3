@@ -1,0 +1,22 @@
+module
+
+public import FiniteTopologyDeepEightFirstInsertionAudit
+public import FiniteTopologyDeepEightMiddle8Principal000Data
+
+@[expose] public section
+
+namespace FiniteTopology.DeepEightCatalogue.Middle8Principal000LowerPart015
+
+open DeepEightSeedForms
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 0
+
+
+def items : List DownUpDescriptor := [⟨2048, 1680⟩, ⟨2048, 1684⟩, ⟨2048, 1688⟩, ⟨2048, 1692⟩, ⟨2048, 1696⟩, ⟨2048, 1700⟩, ⟨2048, 1704⟩, ⟨2048, 1708⟩, ⟨2048, 1712⟩, ⟨2048, 1716⟩, ⟨2048, 1720⟩, ⟨2048, 1724⟩, ⟨2048, 1728⟩, ⟨2048, 1732⟩, ⟨2048, 1736⟩, ⟨2048, 1740⟩, ⟨2048, 1744⟩, ⟨2048, 1748⟩, ⟨2048, 1752⟩, ⟨2048, 1756⟩, ⟨2048, 1760⟩, ⟨2048, 1764⟩, ⟨2048, 1768⟩, ⟨2048, 1772⟩, ⟨2048, 1776⟩, ⟨2048, 1780⟩, ⟨2048, 1784⟩, ⟨2048, 1788⟩]
+
+theorem checked : items.all Middle8Principal000Data.check = true := by decide +kernel
+
+#print axioms checked
+
+end FiniteTopology.DeepEightCatalogue.Middle8Principal000LowerPart015
